@@ -6,28 +6,28 @@ poner `✅ PEDIDA dd/mm/aaaa` en su encabezado. Límite: 10 peticiones al día p
 Propiedad: `https://www.clinicahispanans4.com/`, cuenta **clinicamolina04@gmail.com** (confirmada por el usuario, 2026-10-05). Token `pasadena` reautorizado el 2026-09-25 (app de Cloud ya en producción).
 
 <!-- tandas:auto -->
-**Estado (actualizado 2026-11-29; URL Inspection API, datos ANTIGUOS del 2026-11-23: antiguos (2026-11-23): --sin-fetch):** 62 de 106 URLs del sitemap indexadas · 44 sin indexar (42 rastreada sin indexar · 2 sin datos).
+**Estado (actualizado 2026-11-30; URL Inspection API, datos de hoy 2026-11-30):** 64 de 106 URLs del sitemap indexadas · 42 sin indexar (42 rastreada sin indexar).
 
 **Orden** (`playbook/toolkit/indexacion-tandas.py`): primero las 5 páginas cambiadas en git después del último rastreo de Google y no pedidas desde el cambio; después las 3 no indexadas no pedidas en los últimos 14 días.
 Español antes que inglés y, a igualdad, más impresiones primero. Las indexadas sin cambios no entran; las tandas fijas (`📨 ENVIADA`, "cambios del …") van primero tal cual y las `✅ PEDIDA` pasan al historial.
-24 no indexadas pedidas hace menos de 14 días quedan fuera hasta que se cumpla el plazo (la primera vuelve el 2026-12-03).
+25 no indexadas pedidas hace menos de 14 días quedan fuera hasta que se cumpla el plazo (la primera vuelve el 2026-12-03).
 <!-- /tandas:auto -->
 
-## Tanda 69 — cambios del 2026-11-18 (textos §9: equipo médico, sin plazos ni precio fijo)
+## Tanda 69 — cambios del 2026-11-18 (textos §9: equipo médico, sin plazos ni precio fijo)  📨 ENVIADA 30/11/2026
 
 - [ ] https://www.clinicahispanans4.com/services/sueros-vitaminados  — cambiada 2026-11-18
 - [ ] https://www.clinicahispanans4.com/en/services/sueros-vitaminados  — cambiada 2026-11-18
 - [ ] https://www.clinicahispanans4.com/services/suturas-heridas  — cambiada 2026-11-18
 - [ ] https://www.clinicahispanans4.com/en/services/suturas-heridas  — cambiada 2026-11-18
-
-## Tanda 70 — cambios del 2026-11-18 (textos §9: equipo médico, sin plazos ni precio fijo)
-
 - [ ] https://www.clinicahispanans4.com/services/ultrasonido  — cambiada 2026-11-18
 - [ ] https://www.clinicahispanans4.com/en/services/ultrasonido  — cambiada 2026-11-18
 - [ ] https://www.clinicahispanans4.com/services/unas-encarnadas  — cambiada 2026-11-18
 - [ ] https://www.clinicahispanans4.com/en/services/unas-encarnadas  — cambiada 2026-11-18
 - [ ] https://www.clinicahispanans4.com/services/vacunas  — cambiada 2026-11-18
 - [ ] https://www.clinicahispanans4.com/en/services/vacunas  — cambiada 2026-11-18
+
+## Tanda 70 — cambios del 2026-11-18 (textos §9: equipo médico, sin plazos ni precio fijo)
+
 - [ ] https://www.clinicahispanans4.com/blog/atencion-medica-sin-seguro-pasadena  — cambiada 2026-11-18
 - [ ] https://www.clinicahispanans4.com/en/blog/atencion-medica-sin-seguro-pasadena  — cambiada 2026-11-18
 
@@ -54,24 +54,11 @@ Español antes que inglés y, a igualdad, más impresiones primero. Las indexada
 - [ ] https://www.clinicahispanans4.com/services/tiroides  — cambiada 2026-11-27
 - [ ] https://www.clinicahispanans4.com/en/services/tiroides  — cambiada 2026-11-27
 
-## Tanda 79 — cambios del 2026-11-27 (aviso I-693 pausado)  📨 ENVIADA 29/11/2026  ✅ PEDIDA 29/11/2026
-
-- [x] https://www.clinicahispanans4.com/services/examenes-inmigracion  — cambiada 2026-11-27
-- [x] https://www.clinicahispanans4.com/en/services/examenes-inmigracion  — cambiada 2026-11-27
-- [x] https://www.clinicahispanans4.com/  — cambiada 2026-11-27
-- [x] https://www.clinicahispanans4.com/en  — cambiada 2026-11-27
-- [x] https://www.clinicahispanans4.com/blog/chorro-debil-goteo-orinar-hombre-pasadena  — cambiada 2026-11-27 (post del blog semanal)
-- [x] https://www.clinicahispanans4.com/en/blog/chorro-debil-goteo-orinar-hombre-pasadena  — cambiada 2026-11-27 (post del blog semanal)
-- [x] https://www.clinicahispanans4.com/services/prueba-strep  — cambiada 2026-11-18
-- [x] https://www.clinicahispanans4.com/en/services/prueba-strep  — cambiada 2026-11-18
-- [x] https://www.clinicahispanans4.com/services/salud-hombre  — cambiada 2026-11-18
-- [x] https://www.clinicahispanans4.com/en/services/salud-hombre  — cambiada 2026-11-18
-
 ## Tanda 80
 
 - [ ] https://www.clinicahispanans4.com/en/promociones  — cambiada 2026-10-05 · rastreada 2026-09-26 · indexada · pedida 2026-09-25 · 62 impr.
-- [ ] https://www.clinicahispanans4.com/en/services/alergias  — cambiada 2026-09-12 · rastreada 2026-07-05 · rastreada sin indexar · 15 impr.
-- [ ] https://www.clinicahispanans4.com/en/walk-in  — cambiada 2026-10-05 · rastreada 2026-07-08 · rastreada sin indexar · 14 impr.
+- [ ] https://www.clinicahispanans4.com/en/services/alergias  — cambiada 2026-09-12 · rastreada 2026-07-05 · rastreada sin indexar · 12 impr.
+- [ ] https://www.clinicahispanans4.com/en/walk-in  — cambiada 2026-10-05 · rastreada 2026-07-08 · rastreada sin indexar · 11 impr.
 - [ ] https://www.clinicahispanans4.com/en/services/prueba-tuberculosis  — cambiada 2026-09-12 · rastreada 2026-07-17 · rastreada sin indexar · 9 impr.
 - [ ] https://www.clinicahispanans4.com/en/blog/salud-hombre-pasadena-chequeos-preventivos  — cambiada 2026-09-12 · rastreada 2026-07-24 · rastreada sin indexar · 0 impr.
 - [ ] https://www.clinicahispanans4.com/services/prueba-tuberculosis  — cambiada 2026-09-12 · rastreada 2026-07-16 · rastreada sin indexar · pedida 2026-10-11 · 6 impr.
@@ -288,3 +275,16 @@ Español antes que inglés y, a igualdad, más impresiones primero. Las indexada
 - [x] https://www.clinicahispanans4.com/en/services/drenaje-abscesos  — cambiada 2026-11-18
 - [x] https://www.clinicahispanans4.com/services/electrocardiograma  — cambiada 2026-11-18
 - [x] https://www.clinicahispanans4.com/en/services/electrocardiograma  — cambiada 2026-11-18
+
+## Tanda 79 — cambios del 2026-11-27 (aviso I-693 pausado)  📨 ENVIADA 29/11/2026  ✅ PEDIDA 29/11/2026
+
+- [x] https://www.clinicahispanans4.com/services/examenes-inmigracion  — cambiada 2026-11-27
+- [x] https://www.clinicahispanans4.com/en/services/examenes-inmigracion  — cambiada 2026-11-27
+- [x] https://www.clinicahispanans4.com/  — cambiada 2026-11-27
+- [x] https://www.clinicahispanans4.com/en  — cambiada 2026-11-27
+- [x] https://www.clinicahispanans4.com/blog/chorro-debil-goteo-orinar-hombre-pasadena  — cambiada 2026-11-27 (post del blog semanal)
+- [x] https://www.clinicahispanans4.com/en/blog/chorro-debil-goteo-orinar-hombre-pasadena  — cambiada 2026-11-27 (post del blog semanal)
+- [x] https://www.clinicahispanans4.com/services/prueba-strep  — cambiada 2026-11-18
+- [x] https://www.clinicahispanans4.com/en/services/prueba-strep  — cambiada 2026-11-18
+- [x] https://www.clinicahispanans4.com/services/salud-hombre  — cambiada 2026-11-18
+- [x] https://www.clinicahispanans4.com/en/services/salud-hombre  — cambiada 2026-11-18
