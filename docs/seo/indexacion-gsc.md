@@ -6,25 +6,12 @@ poner `✅ PEDIDA dd/mm/aaaa` en su encabezado. Límite: 10 peticiones al día p
 Propiedad: `https://www.clinicahispanans4.com/`, cuenta **clinicamolina04@gmail.com** (confirmada por el usuario, 2026-10-05). Token `pasadena` reautorizado el 2026-09-25 (app de Cloud ya en producción).
 
 <!-- tandas:auto -->
-**Estado (actualizado 2026-11-30; URL Inspection API, datos de hoy 2026-11-30):** 64 de 106 URLs del sitemap indexadas · 42 sin indexar (42 rastreada sin indexar).
+**Estado (actualizado 2026-12-01; URL Inspection API, datos ANTIGUOS del 2026-11-30: antiguos (2026-11-30): --sin-fetch):** 64 de 106 URLs del sitemap indexadas · 42 sin indexar (42 rastreada sin indexar).
 
-**Orden** (`playbook/toolkit/indexacion-tandas.py`): primero las 5 páginas cambiadas en git después del último rastreo de Google y no pedidas desde el cambio; después las 3 no indexadas no pedidas en los últimos 14 días.
+**Orden** (`playbook/toolkit/indexacion-tandas.py`): primero las 5 páginas cambiadas en git después del último rastreo de Google y no pedidas desde el cambio; después las 1 no indexadas no pedidas en los últimos 14 días.
 Español antes que inglés y, a igualdad, más impresiones primero. Las indexadas sin cambios no entran; las tandas fijas (`📨 ENVIADA`, "cambios del …") van primero tal cual y las `✅ PEDIDA` pasan al historial.
-25 no indexadas pedidas hace menos de 14 días quedan fuera hasta que se cumpla el plazo (la primera vuelve el 2026-12-03).
+22 no indexadas pedidas hace menos de 14 días quedan fuera hasta que se cumpla el plazo (la primera vuelve el 2026-12-03).
 <!-- /tandas:auto -->
-
-## Tanda 69 — cambios del 2026-11-18 (textos §9: equipo médico, sin plazos ni precio fijo)  📨 ENVIADA 30/11/2026
-
-- [ ] https://www.clinicahispanans4.com/services/sueros-vitaminados  — cambiada 2026-11-18
-- [ ] https://www.clinicahispanans4.com/en/services/sueros-vitaminados  — cambiada 2026-11-18
-- [ ] https://www.clinicahispanans4.com/services/suturas-heridas  — cambiada 2026-11-18
-- [ ] https://www.clinicahispanans4.com/en/services/suturas-heridas  — cambiada 2026-11-18
-- [ ] https://www.clinicahispanans4.com/services/ultrasonido  — cambiada 2026-11-18
-- [ ] https://www.clinicahispanans4.com/en/services/ultrasonido  — cambiada 2026-11-18
-- [ ] https://www.clinicahispanans4.com/services/unas-encarnadas  — cambiada 2026-11-18
-- [ ] https://www.clinicahispanans4.com/en/services/unas-encarnadas  — cambiada 2026-11-18
-- [ ] https://www.clinicahispanans4.com/services/vacunas  — cambiada 2026-11-18
-- [ ] https://www.clinicahispanans4.com/en/services/vacunas  — cambiada 2026-11-18
 
 ## Tanda 70 — cambios del 2026-11-18 (textos §9: equipo médico, sin plazos ni precio fijo)
 
@@ -54,15 +41,26 @@ Español antes que inglés y, a igualdad, más impresiones primero. Las indexada
 - [ ] https://www.clinicahispanans4.com/services/tiroides  — cambiada 2026-11-27
 - [ ] https://www.clinicahispanans4.com/en/services/tiroides  — cambiada 2026-11-27
 
-## Tanda 80
+## Tanda 81 — cambios del 2026-12-01 (rastreadas sin indexar en español (validación nueva 30/11))
+
+- [ ] https://www.clinicahispanans4.com/services/prueba-tuberculosis  — cambiada 2026-12-01
+- [ ] https://www.clinicahispanans4.com/services/drenaje-abscesos  — cambiada 2026-12-01
+- [ ] https://www.clinicahispanans4.com/services/prueba-embarazo  — cambiada 2026-12-01
+- [ ] https://www.clinicahispanans4.com/services/extraccion-implantes  — cambiada 2026-12-01
+- [ ] https://www.clinicahispanans4.com/services/curacion-heridas  — cambiada 2026-12-01
+- [ ] https://www.clinicahispanans4.com/services/farmacia  — cambiada 2026-12-01
+- [ ] https://www.clinicahispanans4.com/services/examen-alcohol-drogas  — cambiada 2026-12-01
+- [ ] https://www.clinicahispanans4.com/services/examen-heces  — cambiada 2026-12-01
+- [ ] https://www.clinicahispanans4.com/services/electrocardiograma  — cambiada 2026-12-01
+- [ ] https://www.clinicahispanans4.com/services/anticonceptivos  — cambiada 2026-12-01
+
+## Tanda 82
 
 - [ ] https://www.clinicahispanans4.com/en/promociones  — cambiada 2026-10-05 · rastreada 2026-09-26 · indexada · pedida 2026-09-25 · 62 impr.
 - [ ] https://www.clinicahispanans4.com/en/services/alergias  — cambiada 2026-09-12 · rastreada 2026-07-05 · rastreada sin indexar · 12 impr.
 - [ ] https://www.clinicahispanans4.com/en/walk-in  — cambiada 2026-10-05 · rastreada 2026-07-08 · rastreada sin indexar · 11 impr.
 - [ ] https://www.clinicahispanans4.com/en/services/prueba-tuberculosis  — cambiada 2026-09-12 · rastreada 2026-07-17 · rastreada sin indexar · 9 impr.
 - [ ] https://www.clinicahispanans4.com/en/blog/salud-hombre-pasadena-chequeos-preventivos  — cambiada 2026-09-12 · rastreada 2026-07-24 · rastreada sin indexar · 0 impr.
-- [ ] https://www.clinicahispanans4.com/services/prueba-tuberculosis  — cambiada 2026-09-12 · rastreada 2026-07-16 · rastreada sin indexar · pedida 2026-10-11 · 6 impr.
-- [ ] https://www.clinicahispanans4.com/services/examen-alcohol-drogas  — cambiada 2026-09-12 · rastreada 2026-07-08 · rastreada sin indexar · pedida 2026-10-11 · 0 impr.
 - [ ] https://www.clinicahispanans4.com/en/services  — cambiada 2026-10-05 · rastreada 2026-09-20 · rastreada sin indexar · pedida 2026-11-03 · 9 impr.
 
 ## Historial (tandas pedidas)
@@ -249,6 +247,19 @@ Español antes que inglés y, a igualdad, más impresiones primero. Las indexada
 - [x] https://www.clinicahispanans4.com/en/services/farmacia  — cambiada 2026-11-18
 - [x] https://www.clinicahispanans4.com/services/prueba-embarazo  — cambiada 2026-11-18
 - [x] https://www.clinicahispanans4.com/en/services/prueba-embarazo  — cambiada 2026-11-18
+
+## Tanda 69 — cambios del 2026-11-18 (textos §9: equipo médico, sin plazos ni precio fijo)  📨 ENVIADA 30/11/2026  ✅ PEDIDA 30/11/2026
+
+- [x] https://www.clinicahispanans4.com/services/sueros-vitaminados  — cambiada 2026-11-18
+- [x] https://www.clinicahispanans4.com/en/services/sueros-vitaminados  — cambiada 2026-11-18
+- [x] https://www.clinicahispanans4.com/services/suturas-heridas  — cambiada 2026-11-18
+- [x] https://www.clinicahispanans4.com/en/services/suturas-heridas  — cambiada 2026-11-18
+- [x] https://www.clinicahispanans4.com/services/ultrasonido  — cambiada 2026-11-18
+- [x] https://www.clinicahispanans4.com/en/services/ultrasonido  — cambiada 2026-11-18
+- [x] https://www.clinicahispanans4.com/services/unas-encarnadas  — cambiada 2026-11-18
+- [x] https://www.clinicahispanans4.com/en/services/unas-encarnadas  — cambiada 2026-11-18
+- [x] https://www.clinicahispanans4.com/services/vacunas  — cambiada 2026-11-18
+- [x] https://www.clinicahispanans4.com/en/services/vacunas  — cambiada 2026-11-18
 
 ## Tanda 74 — cambios del 2026-11-19 (Promos de los anuncios activos (mujer $79, hombre $89 y $69) y FAQ digestiva de la home)  📨 ENVIADA 19/11/2026  ✅ PEDIDA 20/11/2026
 
