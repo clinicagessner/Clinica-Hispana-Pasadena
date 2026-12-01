@@ -28,6 +28,7 @@ import { cn } from "@/lib/utils";
 import { routing } from "@/i18n/routing";
 import type { Locale } from "@/types";
 import { AvisoPausaI693 } from "@/components/ui/aviso-pausa";
+import { getAllPosts } from "@/lib/blog";
 import { I693_SERVICE_SLUGS } from "@/lib/pausas";
 
 export function generateStaticParams() {
@@ -96,6 +97,12 @@ export default async function ServiceDetailPage({
       categoryLabel: getCategoryLabel(rl.category, loc),
     };
   });
+
+  // Enlace inverso post → servicio: sin esto, los posts (sobre todo en inglés)
+  // solo se enlazaban desde /blog y Google los dejaba en «rastreada sin indexar».
+  const relatedPosts = getAllPosts(loc)
+    .filter((p) => p.relatedServices?.includes(slug))
+    .slice(0, 3);
 
   const url = absoluteUrl(`/services/${slug}`, loc);
 
@@ -235,6 +242,32 @@ export default async function ServiceDetailPage({
             </div>
 
             <MedicalReview updated={service.dateModified ?? SERVICES_LAST_MODIFIED} />
+
+            {relatedPosts.length > 0 && (
+              <nav
+                aria-labelledby="related-posts-heading"
+                className="mt-12 rounded-3xl border border-blue-deep/10 bg-sand-bg p-6 sm:p-8"
+              >
+                <h2
+                  id="related-posts-heading"
+                  className="font-heading text-xl font-bold text-ink"
+                >
+                  {t("relatedPostsTitle")}
+                </h2>
+                <ul className="mt-4 space-y-3">
+                  {relatedPosts.map((p) => (
+                    <li key={p.slug}>
+                      <Link
+                        href={`/blog/${p.slug}`}
+                        className="font-medium text-blue-dark underline underline-offset-2 hover:text-blue-deep"
+                      >
+                        {p.title}
+                      </Link>
+                    </li>
+                  ))}
+                </ul>
+              </nav>
+            )}
 
             {/* FAQ */}
             {faqs.length > 0 && (
