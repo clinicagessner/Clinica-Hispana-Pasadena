@@ -84,6 +84,7 @@ export const SOCIAL_LINKS = {
   instagram: "https://www.instagram.com/clinicahispanansaludpasadena",
   youtube: "https://www.youtube.com/@NuevaSaludPasadena",
   tiktok: "https://www.tiktok.com/@clinica.hispana.n",
+  yelp: "https://www.yelp.com/biz/clinica-hispana-nueva-salud-pasadena-south-houston",
 } as const;
 
 // Fallback de build para rating/reseñas. La data en vivo la trae
