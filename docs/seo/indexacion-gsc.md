@@ -6,9 +6,9 @@ poner `✅ PEDIDA dd/mm/aaaa` en su encabezado. Límite: 10 peticiones al día p
 Propiedad: `https://www.clinicahispanans4.com/`, cuenta **clinicamolina04@gmail.com** (confirmada por el usuario, 2026-10-05). Token `pasadena` reautorizado el 2026-09-25 (app de Cloud ya en producción).
 
 <!-- tandas:auto -->
-**Estado (actualizado 2026-12-01; URL Inspection API, datos ANTIGUOS del 2026-11-30: antiguos (2026-11-30): --sin-fetch):** 64 de 106 URLs del sitemap indexadas · 42 sin indexar (42 rastreada sin indexar).
+**Estado (actualizado 2026-12-02; URL Inspection API, datos ANTIGUOS del 2026-11-30: antiguos (2026-11-30): --sin-fetch):** 64 de 106 URLs del sitemap indexadas · 42 sin indexar (42 rastreada sin indexar).
 
-**Orden** (`playbook/toolkit/indexacion-tandas.py`): primero las 7 páginas cambiadas en git después del último rastreo de Google y no pedidas desde el cambio; después las 1 no indexadas no pedidas en los últimos 14 días.
+**Orden** (`playbook/toolkit/indexacion-tandas.py`): primero las 5 páginas cambiadas en git después del último rastreo de Google y no pedidas desde el cambio; después las 1 no indexadas no pedidas en los últimos 14 días.
 Español antes que inglés y, a igualdad, más impresiones primero. Las indexadas sin cambios no entran; las tandas fijas (`📨 ENVIADA`, "cambios del …") van primero tal cual y las `✅ PEDIDA` pasan al historial.
 22 no indexadas pedidas hace menos de 14 días quedan fuera hasta que se cumpla el plazo (la primera vuelve el 2026-12-03).
 <!-- /tandas:auto -->
@@ -41,8 +41,15 @@ Español antes que inglés y, a igualdad, más impresiones primero. Las indexada
 - [ ] https://www.clinicahispanans4.com/services/tiroides  — cambiada 2026-11-27
 - [ ] https://www.clinicahispanans4.com/en/services/tiroides  — cambiada 2026-11-27
 
-## Tanda 81 — cambios del 2026-12-01 (rastreadas sin indexar en español (validación nueva 30/11))  📨 ENVIADA 01/12/2026
+## Tanda 81 — cambios del 2026-12-01 (rastreadas sin indexar en español (validación nueva 30/11))
 
+- [ ] https://www.clinicahispanans4.com/services/electrocardiograma  — cambiada 2026-12-01
+- [ ] https://www.clinicahispanans4.com/services/anticonceptivos  — cambiada 2026-12-01
+
+## Tanda 83 — cambios del 2026-12-01 (Nextdoor en el pie, 01/12 por la noche)  📨 ENVIADA 02/12/2026
+
+- [ ] https://www.clinicahispanans4.com  — cambiada 2026-12-01
+- [ ] https://www.clinicahispanans4.com/en  — cambiada 2026-12-01
 - [ ] https://www.clinicahispanans4.com/services/prueba-tuberculosis  — cambiada 2026-12-01
 - [ ] https://www.clinicahispanans4.com/services/drenaje-abscesos  — cambiada 2026-12-01
 - [ ] https://www.clinicahispanans4.com/services/prueba-embarazo  — cambiada 2026-12-01
@@ -51,13 +58,9 @@ Español antes que inglés y, a igualdad, más impresiones primero. Las indexada
 - [ ] https://www.clinicahispanans4.com/services/farmacia  — cambiada 2026-12-01
 - [ ] https://www.clinicahispanans4.com/services/examen-alcohol-drogas  — cambiada 2026-12-01
 - [ ] https://www.clinicahispanans4.com/services/examen-heces  — cambiada 2026-12-01
-- [ ] https://www.clinicahispanans4.com/services/electrocardiograma  — cambiada 2026-12-01
-- [ ] https://www.clinicahispanans4.com/services/anticonceptivos  — cambiada 2026-12-01
 
-## Tanda 82
+## Tanda 84
 
-- [ ] https://www.clinicahispanans4.com  — cambiada 2026-12-01 · rastreada 2026-11-29 · indexada · pedida 2026-11-29 · 12083 impr.
-- [ ] https://www.clinicahispanans4.com/en  — cambiada 2026-12-01 · rastreada 2026-11-29 · indexada · pedida 2026-11-29 · 7009 impr.
 - [ ] https://www.clinicahispanans4.com/en/promociones  — cambiada 2026-10-05 · rastreada 2026-09-26 · indexada · pedida 2026-09-25 · 62 impr.
 - [ ] https://www.clinicahispanans4.com/en/services/alergias  — cambiada 2026-09-12 · rastreada 2026-07-05 · rastreada sin indexar · 12 impr.
 - [ ] https://www.clinicahispanans4.com/en/walk-in  — cambiada 2026-10-05 · rastreada 2026-07-08 · rastreada sin indexar · 11 impr.
