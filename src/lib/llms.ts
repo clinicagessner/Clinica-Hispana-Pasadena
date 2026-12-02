@@ -102,7 +102,7 @@ export function buildLlmsTxt(): string {
     const q = getLocalizedFaq(f, "en");
     L.push(`Q: ${q.question}`, `A: ${q.answer}`, "");
   }
-  L.push("## Social media", "", `- [Facebook](${SOCIAL_LINKS.facebook})`, `- [Instagram](${SOCIAL_LINKS.instagram})`, `- [YouTube](${SOCIAL_LINKS.youtube})`, `- [TikTok](${SOCIAL_LINKS.tiktok})`, `- [Yelp](${SOCIAL_LINKS.yelp})`, `- [Pinterest](${SOCIAL_LINKS.pinterest})`, `- [Nextdoor](${SOCIAL_LINKS.nextdoor})`, "");
+  L.push("## Social media", "", `- [Facebook](${SOCIAL_LINKS.facebook})`, `- [Instagram](${SOCIAL_LINKS.instagram})`, `- [YouTube](${SOCIAL_LINKS.youtube})`, `- [TikTok](${SOCIAL_LINKS.tiktok})`, `- [Yelp](${SOCIAL_LINKS.yelp})`, `- [Pinterest](${SOCIAL_LINKS.pinterest})`, `- [Nextdoor](${SOCIAL_LINKS.nextdoor})`, `- [X](${SOCIAL_LINKS.x})`, "");
   L.push("## Full descriptions", "", `- [llms-full.txt](${url("/llms-full.txt")}): every service in Spanish and English with its FAQ, promotions and guides`, "");
   L.push(`Last updated: ${lastUpdated()}`, "");
   return L.join("\n");

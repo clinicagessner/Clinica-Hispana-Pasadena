@@ -2,7 +2,7 @@ import { useLocale, useTranslations } from "next-intl";
 import { Mail, MapPin, Phone, Clock } from "lucide-react";
 import {
   FacebookLogo,
-  House, InstagramLogo, PinterestLogo, TiktokLogo, YoutubeLogo,
+  House, InstagramLogo, PinterestLogo, TiktokLogo, XLogo, YoutubeLogo,
 } from "@phosphor-icons/react/dist/ssr";
 import { Link } from "@/i18n/navigation";
 import { Logo } from "@/components/shared/logo";
@@ -122,6 +122,17 @@ export function Footer() {
                       className="inline-flex h-9 w-9 items-center justify-center rounded-lg bg-white/10 ring-1 ring-white/10 transition-colors hover:bg-teal hover:text-blue-deep"
                     >
                       <PinterestLogo className="h-4 w-4" weight="fill" />
+                    </a>
+                  )}
+                  {SOCIAL_LINKS.x && (
+                    <a
+                      href={SOCIAL_LINKS.x}
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      aria-label="X"
+                      className="inline-flex h-9 w-9 items-center justify-center rounded-lg bg-white/10 ring-1 ring-white/10 transition-colors hover:bg-teal hover:text-blue-deep"
+                    >
+                      <XLogo className="h-4 w-4" weight="fill" />
                     </a>
                   )}
                   {/* Nextdoor usa la casa (decisión de Randy, 23-nov). */}
