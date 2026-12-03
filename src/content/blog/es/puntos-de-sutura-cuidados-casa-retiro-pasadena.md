@@ -1,10 +1,10 @@
 ---
 title: "Puntos de sutura: cuidados en casa y cuándo se quitan"
 relatedServices: ["suturas-heridas", "curacion-heridas", "cirugias-menores", "vacunas"]
-metaTitle: "Puntos de sutura en Pasadena: cuidados y retiro"
-description: "Ya te cosieron la herida: cómo bañarte, cambiar el vendaje, qué evitar, qué señales de infección vigilar y cuándo volver a quitar los puntos."
+metaTitle: "¿Se pueden mojar los puntos de sutura? Cuidados y retiro"
+description: "¿Se pueden mojar los puntos? Ducha sí, tina no. Cómo limpiarlos, qué señales de infección vigilar y por qué no quitarlos en casa. Retiro sin cita en Pasadena."
 date: "2026-11-13"
-dateModified: "2026-11-13"
+dateModified: "2026-12-03"
 author: "Equipo Clínica Hispana Nueva Salud Pasadena"
 category: "Salud"
 cover: "/images/services/suturas-heridas.webp"
@@ -13,6 +13,7 @@ keywords:
   - "cuidados de puntos de sutura en casa"
   - "cuando se quitan los puntos"
   - "puedo bañarme con puntos"
+  - "se pueden mojar los puntos de sutura"
   - "puntos infectados señales"
   - "retiro de puntos pasadena 77587"
 ---
@@ -39,7 +40,7 @@ Durante los primeros días, la venda que te pusieron en la clínica protege la h
 
 MedlinePlus, el sitio de información de salud de la Biblioteca Nacional de Medicina de EE. UU., aconseja no usar alcohol, agua oxigenada ni yodo sobre la herida cosida, a menos que te lo hayan indicado: pueden irritar la piel nueva y retrasar la cicatrización. El agua y el jabón suave casi siempre bastan.
 
-## ¿Me puedo bañar con puntos?
+## ¿Se pueden mojar los puntos? Cómo bañarte
 
 Sí, en la mayoría de los casos, pero con dos condiciones. La primera: espera a que te den permiso para mojar la herida. La segunda: ducha sí, remojo no.
 
