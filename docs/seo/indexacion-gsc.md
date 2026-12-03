@@ -46,8 +46,9 @@ Español antes que inglés y, a igualdad, más impresiones primero. Las indexada
 - [ ] https://www.clinicahispanans4.com/services/electrocardiograma  — cambiada 2026-12-01
 - [ ] https://www.clinicahispanans4.com/services/anticonceptivos  — cambiada 2026-12-01
 
-## Tanda 83 — cambios del 2026-12-01 (Nextdoor en el pie, 01/12 por la noche)  📨 ENVIADA 02/12/2026
+## Tanda 85 — cambios del 2026-12-03 (análisis diario: título y meta del post de puntos de sutura; con 9 de la tanda 83, enviada el 02/12 sin confirmar)  📨 ENVIADA 03/12/2026
 
+- [ ] https://www.clinicahispanans4.com/blog/puntos-de-sutura-cuidados-casa-retiro-pasadena  — cambiada 2026-12-03
 - [ ] https://www.clinicahispanans4.com  — cambiada 2026-12-01
 - [ ] https://www.clinicahispanans4.com/en  — cambiada 2026-12-01
 - [ ] https://www.clinicahispanans4.com/services/prueba-tuberculosis  — cambiada 2026-12-01
@@ -57,6 +58,9 @@ Español antes que inglés y, a igualdad, más impresiones primero. Las indexada
 - [ ] https://www.clinicahispanans4.com/services/curacion-heridas  — cambiada 2026-12-01
 - [ ] https://www.clinicahispanans4.com/services/farmacia  — cambiada 2026-12-01
 - [ ] https://www.clinicahispanans4.com/services/examen-alcohol-drogas  — cambiada 2026-12-01
+
+## Tanda 83 — cambios del 2026-12-01 (Nextdoor en el pie, 01/12 por la noche; el resto pasó a la tanda 85)
+
 - [ ] https://www.clinicahispanans4.com/services/examen-heces  — cambiada 2026-12-01
 
 ## Tanda 84
