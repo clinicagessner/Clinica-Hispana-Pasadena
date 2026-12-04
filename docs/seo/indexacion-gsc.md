@@ -6,20 +6,17 @@ poner `✅ PEDIDA dd/mm/aaaa` en su encabezado. Límite: 10 peticiones al día p
 Propiedad: `https://www.clinicahispanans4.com/`, cuenta **clinicamolina04@gmail.com** (confirmada por el usuario, 2026-10-05). Token `pasadena` reautorizado el 2026-09-25 (app de Cloud ya en producción).
 
 <!-- tandas:auto -->
-**Estado (actualizado 2026-12-03; URL Inspection API, datos de hoy 2026-12-03):** 64 de 106 URLs del sitemap indexadas · 42 sin indexar (42 rastreada sin indexar).
+**Estado (actualizado 2026-12-04; URL Inspection API, datos ANTIGUOS del 2026-12-03: antiguos (2026-12-03): --sin-fetch):** 64 de 106 URLs del sitemap indexadas · 42 sin indexar (42 rastreada sin indexar).
 
 **Orden** (`playbook/toolkit/indexacion-tandas.py`): primero las 5 páginas cambiadas en git después del último rastreo de Google y no pedidas desde el cambio; después las 5 no indexadas no pedidas en los últimos 14 días.
 Español antes que inglés y, a igualdad, más impresiones primero. Las indexadas sin cambios no entran; las tandas fijas (`📨 ENVIADA`, "cambios del …") van primero tal cual y las `✅ PEDIDA` pasan al historial.
-18 no indexadas pedidas hace menos de 14 días quedan fuera hasta que se cumpla el plazo (la primera vuelve el 2026-12-05).
+25 no indexadas pedidas hace menos de 14 días quedan fuera hasta que se cumpla el plazo (la primera vuelve el 2026-12-05).
 <!-- /tandas:auto -->
 
-## Tanda 70 — cambios del 2026-11-18 (textos §9: equipo médico, sin plazos ni precio fijo)
+## Tanda 70 — cambios del 2026-11-18 (textos §9: equipo médico, sin plazos ni precio fijo)  📨 ENVIADA 04/12/2026
 
 - [ ] https://www.clinicahispanans4.com/blog/atencion-medica-sin-seguro-pasadena  — cambiada 2026-11-18
 - [ ] https://www.clinicahispanans4.com/en/blog/atencion-medica-sin-seguro-pasadena  — cambiada 2026-11-18
-
-## Tanda 71 — cambios del 2026-11-18 (textos §9: equipo médico, sin plazos ni precio fijo)
-
 - [ ] https://www.clinicahispanans4.com/blog/control-diabetes-pasadena-guia-pacientes  — cambiada 2026-11-18
 - [ ] https://www.clinicahispanans4.com/en/blog/control-diabetes-pasadena-guia-pacientes  — cambiada 2026-11-18
 - [ ] https://www.clinicahispanans4.com/blog/examen-dot-cdl-camioneros-pasadena  — cambiada 2026-11-18
@@ -28,6 +25,9 @@ Español antes que inglés y, a igualdad, más impresiones primero. Las indexada
 - [ ] https://www.clinicahispanans4.com/en/blog/guia-examen-medico-inmigracion-i693-pasadena  — cambiada 2026-11-18
 - [ ] https://www.clinicahispanans4.com/blog/laboratorio-clinico-pasadena-analisis-sangre  — cambiada 2026-11-18
 - [ ] https://www.clinicahispanans4.com/en/blog/laboratorio-clinico-pasadena-analisis-sangre  — cambiada 2026-11-18
+
+## Tanda 71 — cambios del 2026-11-18 (textos §9: equipo médico, sin plazos ni precio fijo)
+
 - [ ] https://www.clinicahispanans4.com/blog/vitamina-b12-beneficios-inyecciones-pasadena  — cambiada 2026-11-18
 - [ ] https://www.clinicahispanans4.com/en/blog/vitamina-b12-beneficios-inyecciones-pasadena  — cambiada 2026-11-18
 
@@ -45,19 +45,6 @@ Español antes que inglés y, a igualdad, más impresiones primero. Las indexada
 
 - [ ] https://www.clinicahispanans4.com/services/electrocardiograma  — cambiada 2026-12-01
 - [ ] https://www.clinicahispanans4.com/services/anticonceptivos  — cambiada 2026-12-01
-
-## Tanda 85 — cambios del 2026-12-03 (análisis diario: título y meta del post de puntos de sutura; con 9 de la tanda 83, enviada el 02/12 sin confirmar)  📨 ENVIADA 03/12/2026  ✅ PEDIDA 03/12/2026
-
-- [x] https://www.clinicahispanans4.com/blog/puntos-de-sutura-cuidados-casa-retiro-pasadena  — cambiada 2026-12-03
-- [x] https://www.clinicahispanans4.com  — cambiada 2026-12-01
-- [x] https://www.clinicahispanans4.com/en  — cambiada 2026-12-01
-- [x] https://www.clinicahispanans4.com/services/prueba-tuberculosis  — cambiada 2026-12-01
-- [x] https://www.clinicahispanans4.com/services/drenaje-abscesos  — cambiada 2026-12-01
-- [x] https://www.clinicahispanans4.com/services/prueba-embarazo  — cambiada 2026-12-01
-- [x] https://www.clinicahispanans4.com/services/extraccion-implantes  — cambiada 2026-12-01
-- [x] https://www.clinicahispanans4.com/services/curacion-heridas  — cambiada 2026-12-01
-- [x] https://www.clinicahispanans4.com/services/farmacia  — cambiada 2026-12-01
-- [x] https://www.clinicahispanans4.com/services/examen-alcohol-drogas  — cambiada 2026-12-01
 
 ## Tanda 83 — cambios del 2026-12-01 (Nextdoor en el pie, 01/12 por la noche; el resto pasó a la tanda 85)
 
@@ -312,3 +299,16 @@ Español antes que inglés y, a igualdad, más impresiones primero. Las indexada
 - [x] https://www.clinicahispanans4.com/en/services/prueba-strep  — cambiada 2026-11-18
 - [x] https://www.clinicahispanans4.com/services/salud-hombre  — cambiada 2026-11-18
 - [x] https://www.clinicahispanans4.com/en/services/salud-hombre  — cambiada 2026-11-18
+
+## Tanda 85 — cambios del 2026-12-03 (análisis diario: título y meta del post de puntos de sutura; con 9 de la tanda 83, enviada el 02/12 sin confirmar)  📨 ENVIADA 03/12/2026  ✅ PEDIDA 03/12/2026
+
+- [x] https://www.clinicahispanans4.com/blog/puntos-de-sutura-cuidados-casa-retiro-pasadena  — cambiada 2026-12-03
+- [x] https://www.clinicahispanans4.com  — cambiada 2026-12-01
+- [x] https://www.clinicahispanans4.com/en  — cambiada 2026-12-01
+- [x] https://www.clinicahispanans4.com/services/prueba-tuberculosis  — cambiada 2026-12-01
+- [x] https://www.clinicahispanans4.com/services/drenaje-abscesos  — cambiada 2026-12-01
+- [x] https://www.clinicahispanans4.com/services/prueba-embarazo  — cambiada 2026-12-01
+- [x] https://www.clinicahispanans4.com/services/extraccion-implantes  — cambiada 2026-12-01
+- [x] https://www.clinicahispanans4.com/services/curacion-heridas  — cambiada 2026-12-01
+- [x] https://www.clinicahispanans4.com/services/farmacia  — cambiada 2026-12-01
+- [x] https://www.clinicahispanans4.com/services/examen-alcohol-drogas  — cambiada 2026-12-01
