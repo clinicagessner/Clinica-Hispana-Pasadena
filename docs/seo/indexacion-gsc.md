@@ -13,18 +13,18 @@ Español antes que inglés y, a igualdad, más impresiones primero. Las indexada
 25 no indexadas pedidas hace menos de 14 días quedan fuera hasta que se cumpla el plazo (la primera vuelve el 2026-12-05).
 <!-- /tandas:auto -->
 
-## Tanda 70 — cambios del 2026-11-18 (textos §9: equipo médico, sin plazos ni precio fijo)  📨 ENVIADA 04/12/2026
+## Tanda 70 — cambios del 2026-11-18 (textos §9: equipo médico, sin plazos ni precio fijo)  📨 ENVIADA 04/12/2026  ✅ PEDIDA 04/12/2026
 
-- [ ] https://www.clinicahispanans4.com/blog/caminar-despues-de-comer-bajar-azucar-pasadena  — cambiada 2026-12-04 (post del blog semanal)
-- [ ] https://www.clinicahispanans4.com/en/blog/caminar-despues-de-comer-bajar-azucar-pasadena  — cambiada 2026-12-04 (post del blog semanal)
-- [ ] https://www.clinicahispanans4.com/blog/atencion-medica-sin-seguro-pasadena  — cambiada 2026-11-18
-- [ ] https://www.clinicahispanans4.com/en/blog/atencion-medica-sin-seguro-pasadena  — cambiada 2026-11-18
-- [ ] https://www.clinicahispanans4.com/blog/control-diabetes-pasadena-guia-pacientes  — cambiada 2026-11-18
-- [ ] https://www.clinicahispanans4.com/en/blog/control-diabetes-pasadena-guia-pacientes  — cambiada 2026-11-18
-- [ ] https://www.clinicahispanans4.com/blog/examen-dot-cdl-camioneros-pasadena  — cambiada 2026-11-18
-- [ ] https://www.clinicahispanans4.com/en/blog/examen-dot-cdl-camioneros-pasadena  — cambiada 2026-11-18
-- [ ] https://www.clinicahispanans4.com/blog/guia-examen-medico-inmigracion-i693-pasadena  — cambiada 2026-11-18
-- [ ] https://www.clinicahispanans4.com/en/blog/guia-examen-medico-inmigracion-i693-pasadena  — cambiada 2026-11-18
+- [x] https://www.clinicahispanans4.com/blog/caminar-despues-de-comer-bajar-azucar-pasadena  — cambiada 2026-12-04 (post del blog semanal)
+- [x] https://www.clinicahispanans4.com/en/blog/caminar-despues-de-comer-bajar-azucar-pasadena  — cambiada 2026-12-04 (post del blog semanal)
+- [x] https://www.clinicahispanans4.com/blog/atencion-medica-sin-seguro-pasadena  — cambiada 2026-11-18
+- [x] https://www.clinicahispanans4.com/en/blog/atencion-medica-sin-seguro-pasadena  — cambiada 2026-11-18
+- [x] https://www.clinicahispanans4.com/blog/control-diabetes-pasadena-guia-pacientes  — cambiada 2026-11-18
+- [x] https://www.clinicahispanans4.com/en/blog/control-diabetes-pasadena-guia-pacientes  — cambiada 2026-11-18
+- [x] https://www.clinicahispanans4.com/blog/examen-dot-cdl-camioneros-pasadena  — cambiada 2026-11-18
+- [x] https://www.clinicahispanans4.com/en/blog/examen-dot-cdl-camioneros-pasadena  — cambiada 2026-11-18
+- [x] https://www.clinicahispanans4.com/blog/guia-examen-medico-inmigracion-i693-pasadena  — cambiada 2026-11-18
+- [x] https://www.clinicahispanans4.com/en/blog/guia-examen-medico-inmigracion-i693-pasadena  — cambiada 2026-11-18
 
 ## Tanda 71 — cambios del 2026-11-18 (textos §9: equipo médico, sin plazos ni precio fijo)
 
