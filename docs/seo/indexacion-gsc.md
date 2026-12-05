@@ -6,56 +6,31 @@ poner `✅ PEDIDA dd/mm/aaaa` en su encabezado. Límite: 10 peticiones al día p
 Propiedad: `https://www.clinicahispanans4.com/`, cuenta **clinicamolina04@gmail.com** (confirmada por el usuario, 2026-10-05). Token `pasadena` reautorizado el 2026-09-25 (app de Cloud ya en producción).
 
 <!-- tandas:auto -->
-**Estado (actualizado 2026-12-04; URL Inspection API, datos ANTIGUOS del 2026-12-03: antiguos (2026-12-03): --sin-fetch):** 64 de 106 URLs del sitemap indexadas · 42 sin indexar (42 rastreada sin indexar).
+**Estado (actualizado 2026-12-05; URL Inspection API, datos ANTIGUOS del 2026-12-03: antiguos (2026-12-03): --sin-fetch):** 64 de 108 URLs del sitemap indexadas · 44 sin indexar (42 rastreada sin indexar · 2 sin datos).
 
-**Orden** (`playbook/toolkit/indexacion-tandas.py`): primero las 5 páginas cambiadas en git después del último rastreo de Google y no pedidas desde el cambio; después las 5 no indexadas no pedidas en los últimos 14 días.
+**Orden** (`playbook/toolkit/indexacion-tandas.py`): primero las 5 páginas cambiadas en git después del último rastreo de Google y no pedidas desde el cambio; después las 8 no indexadas no pedidas en los últimos 14 días.
 Español antes que inglés y, a igualdad, más impresiones primero. Las indexadas sin cambios no entran; las tandas fijas (`📨 ENVIADA`, "cambios del …") van primero tal cual y las `✅ PEDIDA` pasan al historial.
-25 no indexadas pedidas hace menos de 14 días quedan fuera hasta que se cumpla el plazo (la primera vuelve el 2026-12-05).
+28 no indexadas pedidas hace menos de 14 días quedan fuera hasta que se cumpla el plazo (la primera vuelve el 2026-12-08).
 <!-- /tandas:auto -->
 
-## Tanda 70 — cambios del 2026-11-18 (textos §9: equipo médico, sin plazos ni precio fijo)  📨 ENVIADA 04/12/2026  ✅ PEDIDA 04/12/2026
-
-- [x] https://www.clinicahispanans4.com/blog/caminar-despues-de-comer-bajar-azucar-pasadena  — cambiada 2026-12-04 (post del blog semanal)
-- [x] https://www.clinicahispanans4.com/en/blog/caminar-despues-de-comer-bajar-azucar-pasadena  — cambiada 2026-12-04 (post del blog semanal)
-- [x] https://www.clinicahispanans4.com/blog/atencion-medica-sin-seguro-pasadena  — cambiada 2026-11-18
-- [x] https://www.clinicahispanans4.com/en/blog/atencion-medica-sin-seguro-pasadena  — cambiada 2026-11-18
-- [x] https://www.clinicahispanans4.com/blog/control-diabetes-pasadena-guia-pacientes  — cambiada 2026-11-18
-- [x] https://www.clinicahispanans4.com/en/blog/control-diabetes-pasadena-guia-pacientes  — cambiada 2026-11-18
-- [x] https://www.clinicahispanans4.com/blog/examen-dot-cdl-camioneros-pasadena  — cambiada 2026-11-18
-- [x] https://www.clinicahispanans4.com/en/blog/examen-dot-cdl-camioneros-pasadena  — cambiada 2026-11-18
-- [x] https://www.clinicahispanans4.com/blog/guia-examen-medico-inmigracion-i693-pasadena  — cambiada 2026-11-18
-- [x] https://www.clinicahispanans4.com/en/blog/guia-examen-medico-inmigracion-i693-pasadena  — cambiada 2026-11-18
-
-## Tanda 71 — cambios del 2026-11-18 (textos §9: equipo médico, sin plazos ni precio fijo)
+## Tanda 71 — cambios del 2026-11-18 (textos §9: equipo médico, sin plazos ni precio fijo)  📨 ENVIADA 05/12/2026
 
 - [ ] https://www.clinicahispanans4.com/blog/vitamina-b12-beneficios-inyecciones-pasadena  — cambiada 2026-11-18
 - [ ] https://www.clinicahispanans4.com/en/blog/vitamina-b12-beneficios-inyecciones-pasadena  — cambiada 2026-11-18
-
-## Tanda 72 — cambios del 2026-11-18 (textos §9: equipo médico, sin plazos ni precio fijo)
-
 - [ ] https://www.clinicahispanans4.com/blog/medicos-autorizados-uscis-pasadena-civil-surgeon  — cambiada 2026-11-18
 - [ ] https://www.clinicahispanans4.com/en/blog/medicos-autorizados-uscis-pasadena-civil-surgeon  — cambiada 2026-11-18
-
-## Tanda 78 — cambios del 2026-11-27 (devueltas de la tanda 69 por el post del blog semanal)
-
 - [ ] https://www.clinicahispanans4.com/services/tiroides  — cambiada 2026-11-27
 - [ ] https://www.clinicahispanans4.com/en/services/tiroides  — cambiada 2026-11-27
-
-## Tanda 81 — cambios del 2026-12-01 (rastreadas sin indexar en español (validación nueva 30/11))
-
 - [ ] https://www.clinicahispanans4.com/services/electrocardiograma  — cambiada 2026-12-01
 - [ ] https://www.clinicahispanans4.com/services/anticonceptivos  — cambiada 2026-12-01
-
-## Tanda 83 — cambios del 2026-12-01 (Nextdoor en el pie, 01/12 por la noche; el resto pasó a la tanda 85)
-
 - [ ] https://www.clinicahispanans4.com/services/examen-heces  — cambiada 2026-12-01
+- [ ] https://www.clinicahispanans4.com/blog/laboratorio-clinico-pasadena-analisis-sangre  — cambiada 2026-12-04
 
 ## Tanda 87 — cambios del 2026-12-04 (devueltas de la tanda de hoy por el post del blog semanal)
 
-- [ ] https://www.clinicahispanans4.com/blog/laboratorio-clinico-pasadena-analisis-sangre  — cambiada 2026-12-04
 - [ ] https://www.clinicahispanans4.com/en/blog/laboratorio-clinico-pasadena-analisis-sangre  — cambiada 2026-12-04
 
-## Tanda 86
+## Tanda 88
 
 - [ ] https://www.clinicahispanans4.com/en/promociones  — cambiada 2026-10-05 · rastreada 2026-09-26 · indexada · pedida 2026-09-25 · 6 impr.
 - [ ] https://www.clinicahispanans4.com/en/services/prueba-tuberculosis  — cambiada 2026-09-12 · rastreada 2026-07-17 · rastreada sin indexar · 3 impr.
@@ -63,8 +38,14 @@ Español antes que inglés y, a igualdad, más impresiones primero. Las indexada
 - [ ] https://www.clinicahispanans4.com/en/services/alergias  — cambiada 2026-09-12 · rastreada 2026-07-05 · rastreada sin indexar · 1 impr.
 - [ ] https://www.clinicahispanans4.com/en/blog/salud-hombre-pasadena-chequeos-preventivos  — cambiada 2026-09-12 · rastreada 2026-07-24 · rastreada sin indexar · 0 impr.
 - [ ] https://www.clinicahispanans4.com/services/cirugias-menores  — cambiada 2026-11-18 · rastreada 2026-06-25 · rastreada sin indexar · pedida 2026-11-19 · 0 impr.
+- [ ] https://www.clinicahispanans4.com/en/services/drenaje-abscesos  — cambiada 2026-11-18 · rastreada 2026-07-08 · rastreada sin indexar · pedida 2026-11-21 · 1 impr.
 - [ ] https://www.clinicahispanans4.com/en/services  — cambiada 2026-10-05 · rastreada 2026-09-20 · rastreada sin indexar · pedida 2026-11-03 · 0 impr.
 - [ ] https://www.clinicahispanans4.com/en/services/anticonceptivos  — cambiada 2026-11-18 · rastreada 2026-07-10 · rastreada sin indexar · pedida 2026-11-19 · 0 impr.
+- [ ] https://www.clinicahispanans4.com/en/services/curacion-heridas  — cambiada 2026-11-18 · rastreada 2026-07-21 · rastreada sin indexar · pedida 2026-11-21 · 0 impr.
+
+## Tanda 89
+
+- [ ] https://www.clinicahispanans4.com/en/services/electrocardiograma  — cambiada 2026-11-18 · rastreada 2026-07-10 · rastreada sin indexar · pedida 2026-11-21 · 0 impr.
 - [ ] https://www.clinicahispanans4.com/en/services/ginecologia  — cambiada 2026-11-19 · rastreada 2026-07-08 · rastreada sin indexar · pedida 2026-11-19 · 0 impr.
 - [ ] https://www.clinicahispanans4.com/en/services/infecciones-urinarias  — cambiada 2026-11-19 · rastreada 2026-09-22 · rastreada sin indexar · pedida 2026-11-19 · 0 impr.
 
@@ -265,6 +246,19 @@ Español antes que inglés y, a igualdad, más impresiones primero. Las indexada
 - [x] https://www.clinicahispanans4.com/en/services/unas-encarnadas  — cambiada 2026-11-18
 - [x] https://www.clinicahispanans4.com/services/vacunas  — cambiada 2026-11-18
 - [x] https://www.clinicahispanans4.com/en/services/vacunas  — cambiada 2026-11-18
+
+## Tanda 70 — cambios del 2026-11-18 (textos §9: equipo médico, sin plazos ni precio fijo)  📨 ENVIADA 04/12/2026  ✅ PEDIDA 04/12/2026
+
+- [x] https://www.clinicahispanans4.com/blog/caminar-despues-de-comer-bajar-azucar-pasadena  — cambiada 2026-12-04 (post del blog semanal)
+- [x] https://www.clinicahispanans4.com/en/blog/caminar-despues-de-comer-bajar-azucar-pasadena  — cambiada 2026-12-04 (post del blog semanal)
+- [x] https://www.clinicahispanans4.com/blog/atencion-medica-sin-seguro-pasadena  — cambiada 2026-11-18
+- [x] https://www.clinicahispanans4.com/en/blog/atencion-medica-sin-seguro-pasadena  — cambiada 2026-11-18
+- [x] https://www.clinicahispanans4.com/blog/control-diabetes-pasadena-guia-pacientes  — cambiada 2026-11-18
+- [x] https://www.clinicahispanans4.com/en/blog/control-diabetes-pasadena-guia-pacientes  — cambiada 2026-11-18
+- [x] https://www.clinicahispanans4.com/blog/examen-dot-cdl-camioneros-pasadena  — cambiada 2026-11-18
+- [x] https://www.clinicahispanans4.com/en/blog/examen-dot-cdl-camioneros-pasadena  — cambiada 2026-11-18
+- [x] https://www.clinicahispanans4.com/blog/guia-examen-medico-inmigracion-i693-pasadena  — cambiada 2026-11-18
+- [x] https://www.clinicahispanans4.com/en/blog/guia-examen-medico-inmigracion-i693-pasadena  — cambiada 2026-11-18
 
 ## Tanda 74 — cambios del 2026-11-19 (Promos de los anuncios activos (mujer $79, hombre $89 y $69) y FAQ digestiva de la home)  📨 ENVIADA 19/11/2026  ✅ PEDIDA 20/11/2026
 
