@@ -13,18 +13,18 @@ Español antes que inglés y, a igualdad, más impresiones primero. Las indexada
 28 no indexadas pedidas hace menos de 14 días quedan fuera hasta que se cumpla el plazo (la primera vuelve el 2026-12-08).
 <!-- /tandas:auto -->
 
-## Tanda 71 — cambios del 2026-11-18 (textos §9: equipo médico, sin plazos ni precio fijo)  📨 ENVIADA 06/12/2026
+## Tanda 71 — cambios del 2026-11-18 (textos §9: equipo médico, sin plazos ni precio fijo)  📨 ENVIADA 06/12/2026  ✅ PEDIDA 06/12/2026
 
-- [ ] https://www.clinicahispanans4.com/blog/vitamina-b12-beneficios-inyecciones-pasadena  — cambiada 2026-11-18
-- [ ] https://www.clinicahispanans4.com/en/blog/vitamina-b12-beneficios-inyecciones-pasadena  — cambiada 2026-11-18
-- [ ] https://www.clinicahispanans4.com/blog/medicos-autorizados-uscis-pasadena-civil-surgeon  — cambiada 2026-11-18
-- [ ] https://www.clinicahispanans4.com/en/blog/medicos-autorizados-uscis-pasadena-civil-surgeon  — cambiada 2026-11-18
-- [ ] https://www.clinicahispanans4.com/services/tiroides  — cambiada 2026-11-27
-- [ ] https://www.clinicahispanans4.com/en/services/tiroides  — cambiada 2026-11-27
-- [ ] https://www.clinicahispanans4.com/services/electrocardiograma  — cambiada 2026-12-01
-- [ ] https://www.clinicahispanans4.com/services/anticonceptivos  — cambiada 2026-12-01
-- [ ] https://www.clinicahispanans4.com/services/examen-heces  — cambiada 2026-12-01
-- [ ] https://www.clinicahispanans4.com/blog/laboratorio-clinico-pasadena-analisis-sangre  — cambiada 2026-12-04
+- [x] https://www.clinicahispanans4.com/blog/vitamina-b12-beneficios-inyecciones-pasadena  — cambiada 2026-11-18
+- [x] https://www.clinicahispanans4.com/en/blog/vitamina-b12-beneficios-inyecciones-pasadena  — cambiada 2026-11-18
+- [x] https://www.clinicahispanans4.com/blog/medicos-autorizados-uscis-pasadena-civil-surgeon  — cambiada 2026-11-18
+- [x] https://www.clinicahispanans4.com/en/blog/medicos-autorizados-uscis-pasadena-civil-surgeon  — cambiada 2026-11-18
+- [x] https://www.clinicahispanans4.com/services/tiroides  — cambiada 2026-11-27
+- [x] https://www.clinicahispanans4.com/en/services/tiroides  — cambiada 2026-11-27
+- [x] https://www.clinicahispanans4.com/services/electrocardiograma  — cambiada 2026-12-01
+- [x] https://www.clinicahispanans4.com/services/anticonceptivos  — cambiada 2026-12-01
+- [x] https://www.clinicahispanans4.com/services/examen-heces  — cambiada 2026-12-01
+- [x] https://www.clinicahispanans4.com/blog/laboratorio-clinico-pasadena-analisis-sangre  — cambiada 2026-12-04
 
 ## Tanda 87 — cambios del 2026-12-04 (devueltas de la tanda de hoy por el post del blog semanal)
 
