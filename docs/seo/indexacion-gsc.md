@@ -6,28 +6,19 @@ poner `✅ PEDIDA dd/mm/aaaa` en su encabezado. Límite: 10 peticiones al día p
 Propiedad: `https://www.clinicahispanans4.com/`, cuenta **clinicamolina04@gmail.com** (confirmada por el usuario, 2026-10-05). Token `pasadena` reautorizado el 2026-09-25 (app de Cloud ya en producción).
 
 <!-- tandas:auto -->
-**Estado (actualizado 2026-12-08; URL Inspection API, datos ANTIGUOS del 2026-12-07: antiguos (2026-12-07): --sin-fetch):** 70 de 108 URLs del sitemap indexadas · 38 sin indexar (38 rastreada sin indexar).
+**Estado (actualizado 2026-12-09; URL Inspection API, datos ANTIGUOS del 2026-12-07: antiguos (2026-12-07): --sin-fetch):** 70 de 108 URLs del sitemap indexadas · 38 sin indexar (38 rastreada sin indexar).
 
 **Orden** (`playbook/toolkit/indexacion-tandas.py`): primero las 0 páginas cambiadas en git después del último rastreo de Google y no pedidas desde el cambio; después las 9 no indexadas no pedidas en los últimos 14 días.
 Español antes que inglés y, a igualdad, más impresiones primero. Las indexadas sin cambios no entran; las tandas fijas (`📨 ENVIADA`, "cambios del …") van primero tal cual y las `✅ PEDIDA` pasan al historial.
-20 no indexadas pedidas hace menos de 14 días quedan fuera hasta que se cumpla el plazo (la primera vuelve el 2026-12-10).
+29 no indexadas pedidas hace menos de 14 días quedan fuera hasta que se cumpla el plazo (la primera vuelve el 2026-12-10).
 <!-- /tandas:auto -->
 
-## Tanda 87 — cambios del 2026-12-04 (devueltas de la tanda de hoy por el post del blog semanal)  📨 ENVIADA 08/12/2026  ✅ PEDIDA 08/12/2026
+## Tanda 88  📨 ENVIADA 09/12/2026
 
-- [x] https://www.clinicahispanans4.com/en/blog/laboratorio-clinico-pasadena-analisis-sangre  — cambiada 2026-12-04
-- [x] https://www.clinicahispanans4.com/en/promociones  — cambiada 2026-10-05 · rastreada 2026-09-26 · indexada · pedida 2026-09-25 · 64 impr.
-- [x] https://www.clinicahispanans4.com/en/services/alergias  — cambiada 2026-09-12 · rastreada 2026-07-05 · rastreada sin indexar · 12 impr.
-- [x] https://www.clinicahispanans4.com/en/walk-in  — cambiada 2026-10-05 · rastreada 2026-07-08 · rastreada sin indexar · 10 impr.
-- [x] https://www.clinicahispanans4.com/en/services/prueba-tuberculosis  — cambiada 2026-09-12 · rastreada 2026-07-17 · rastreada sin indexar · 9 impr.
-- [x] https://www.clinicahispanans4.com/en/blog/salud-hombre-pasadena-chequeos-preventivos  — cambiada 2026-09-12 · rastreada 2026-07-24 · rastreada sin indexar · 0 impr.
-- [x] https://www.clinicahispanans4.com/en/services/examen-dot  — cambiada 2026-11-18 · rastreada 2026-07-15 · rastreada sin indexar · pedida 2026-11-24 · 6 impr.
-- [x] https://www.clinicahispanans4.com/en/services/enfermedades-transmision-sexual  — cambiada 2026-11-18 · rastreada 2026-07-10 · rastreada sin indexar · pedida 2026-11-24 · 3 impr.
-- [x] https://www.clinicahispanans4.com/en/services/examen-fisico-escolar  — cambiada 2026-11-18 · rastreada 2026-07-10 · rastreada sin indexar · pedida 2026-11-24 · 2 impr.
-- [x] https://www.clinicahispanans4.com/en/services/anticonceptivos  — cambiada 2026-11-18 · rastreada 2026-07-10 · rastreada sin indexar · pedida 2026-11-19 · 1 impr.
-
-## Tanda 88
-
+- [ ] https://www.clinicahispanans4.com/services/cirugias-menores  — cambiada 2026-11-18 · rastreada 2026-06-25 · rastreada sin indexar · pedida 2026-11-19 · 4 impr.
+- [ ] https://www.clinicahispanans4.com/en/services  — cambiada 2026-10-05 · rastreada 2026-09-20 · rastreada sin indexar · pedida 2026-11-03 · 9 impr.
+- [ ] https://www.clinicahispanans4.com/en/services/drenaje-abscesos  — cambiada 2026-11-18 · rastreada 2026-07-08 · rastreada sin indexar · pedida 2026-11-21 · 2 impr.
+- [ ] https://www.clinicahispanans4.com/en/services/infecciones-urinarias  — cambiada 2026-11-19 · rastreada 2026-09-22 · rastreada sin indexar · pedida 2026-11-19 · 2 impr.
 - [ ] https://www.clinicahispanans4.com/en/services/curacion-heridas  — cambiada 2026-11-18 · rastreada 2026-07-21 · rastreada sin indexar · pedida 2026-11-21 · 1 impr.
 - [ ] https://www.clinicahispanans4.com/en/services/electrocardiograma  — cambiada 2026-11-18 · rastreada 2026-07-10 · rastreada sin indexar · pedida 2026-11-21 · 1 impr.
 - [ ] https://www.clinicahispanans4.com/en/services/enfermedades-respiratorias  — cambiada 2026-11-18 · rastreada 2026-07-13 · rastreada sin indexar · pedida 2026-11-24 · 0 impr.
@@ -309,3 +300,16 @@ Español antes que inglés y, a igualdad, más impresiones primero. Las indexada
 - [x] https://www.clinicahispanans4.com/services/curacion-heridas  — cambiada 2026-12-01
 - [x] https://www.clinicahispanans4.com/services/farmacia  — cambiada 2026-12-01
 - [x] https://www.clinicahispanans4.com/services/examen-alcohol-drogas  — cambiada 2026-12-01
+
+## Tanda 87 — cambios del 2026-12-04 (devueltas de la tanda de hoy por el post del blog semanal)  📨 ENVIADA 08/12/2026  ✅ PEDIDA 08/12/2026
+
+- [x] https://www.clinicahispanans4.com/en/blog/laboratorio-clinico-pasadena-analisis-sangre  — cambiada 2026-12-04
+- [x] https://www.clinicahispanans4.com/en/promociones  — cambiada 2026-10-05 · rastreada 2026-09-26 · indexada · pedida 2026-09-25 · 64 impr.
+- [x] https://www.clinicahispanans4.com/en/services/alergias  — cambiada 2026-09-12 · rastreada 2026-07-05 · rastreada sin indexar · 12 impr.
+- [x] https://www.clinicahispanans4.com/en/walk-in  — cambiada 2026-10-05 · rastreada 2026-07-08 · rastreada sin indexar · 10 impr.
+- [x] https://www.clinicahispanans4.com/en/services/prueba-tuberculosis  — cambiada 2026-09-12 · rastreada 2026-07-17 · rastreada sin indexar · 9 impr.
+- [x] https://www.clinicahispanans4.com/en/blog/salud-hombre-pasadena-chequeos-preventivos  — cambiada 2026-09-12 · rastreada 2026-07-24 · rastreada sin indexar · 0 impr.
+- [x] https://www.clinicahispanans4.com/en/services/examen-dot  — cambiada 2026-11-18 · rastreada 2026-07-15 · rastreada sin indexar · pedida 2026-11-24 · 6 impr.
+- [x] https://www.clinicahispanans4.com/en/services/enfermedades-transmision-sexual  — cambiada 2026-11-18 · rastreada 2026-07-10 · rastreada sin indexar · pedida 2026-11-24 · 3 impr.
+- [x] https://www.clinicahispanans4.com/en/services/examen-fisico-escolar  — cambiada 2026-11-18 · rastreada 2026-07-10 · rastreada sin indexar · pedida 2026-11-24 · 2 impr.
+- [x] https://www.clinicahispanans4.com/en/services/anticonceptivos  — cambiada 2026-11-18 · rastreada 2026-07-10 · rastreada sin indexar · pedida 2026-11-19 · 1 impr.
