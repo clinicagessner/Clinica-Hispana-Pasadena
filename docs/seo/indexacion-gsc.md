@@ -13,21 +13,21 @@ Español antes que inglés y, a igualdad, más impresiones primero. Las indexada
 5 no indexadas pedidas hace menos de 14 días quedan fuera hasta que se cumpla el plazo (la primera vuelve el 2026-12-13).
 <!-- /tandas:auto -->
 
-## Tanda 89 — cambios del 2026-12-11 (promo chequeos en familia)
+## Tanda 89 — cambios del 2026-12-11 (promo chequeos en familia)  📨 ENVIADA 11/12/2026
 
 - [ ] https://www.clinicahispanans4.com/  — cambiada 2026-12-11
 - [ ] https://www.clinicahispanans4.com/en  — cambiada 2026-12-11
 - [ ] https://www.clinicahispanans4.com/promociones  — cambiada 2026-12-11
 - [ ] https://www.clinicahispanans4.com/en/promociones  — cambiada 2026-12-11
-
-## Tanda 90
-
 - [ ] https://www.clinicahispanans4.com/en/services/examen-alcohol-drogas  — cambiada 2026-09-12 · rastreada 2026-07-08 · indexada · 1 impr.
 - [ ] https://www.clinicahispanans4.com/en/blog/antivirales-gripe-consultar-primeros-dias  — cambiada 2026-10-09 · sin datos de inspección · 0 impr.
 - [ ] https://www.clinicahispanans4.com/blog/antivirales-gripe-consultar-primeros-dias  — cambiada 2026-10-09 · sin datos de inspección · pedida 2026-10-30 · 0 impr.
 - [ ] https://www.clinicahispanans4.com/blog/chequeo-antes-de-buscar-embarazo-pasadena  — cambiada 2026-11-20 · sin datos de inspección · pedida 2026-11-21 · 0 impr.
 - [ ] https://www.clinicahispanans4.com/blog/dolor-de-barriga-estrenimiento-ninos-pasadena  — cambiada 2026-11-06 · sin datos de inspección · pedida 2026-11-06 · 0 impr.
 - [ ] https://www.clinicahispanans4.com/blog/orinar-a-cada-rato-causas-pasadena  — cambiada 2026-11-16 · sin datos de inspección · pedida 2026-11-16 · 0 impr.
+
+## Tanda 90
+
 - [ ] https://www.clinicahispanans4.com/blog/sindrome-metabolico-cintura-corazon-pasadena  — cambiada 2026-10-30 · sin datos de inspección · pedida 2026-10-31 · 0 impr.
 - [ ] https://www.clinicahispanans4.com/blog/ultrasonido-rinones-vejiga-infecciones-pasadena  — cambiada 2026-10-23 · sin datos de inspección · pedida 2026-10-24 · 0 impr.
 - [ ] https://www.clinicahispanans4.com/en/blog/bienvenidos-clinica-hispana-nueva-salud  — cambiada 2026-11-02 · rastreada 2026-09-27 · rastreada sin indexar · pedida 2026-11-03 · 111 impr.
