@@ -93,6 +93,10 @@ export interface Promotion {
   blurbEn: string;
   includesEn: string[];
   altEn: string;
+  /** Último día de la promo (AAAA-MM-DD, hora de Houston). Pasado ese día deja de mostrarse en el próximo build. */
+  validUntil?: string;
+  /** Botón de WhatsApp del diálogo: número E.164 sin "+", texto prellenado y etiqueta del botón. */
+  whatsapp?: { number: string; text: string; label: string; labelEn: string };
 }
 
 /** DTO ligero de promoción ya localizado (seguro de serializar al cliente). */
@@ -104,6 +108,8 @@ export interface PromotionCardData {
   blurb: string;
   includes: string[];
   alt: string;
+  /** Botón de WhatsApp del diálogo (null si la promo no lo lleva). */
+  whatsapp: { url: string; label: string } | null;
 }
 
 export interface ServiceFaq {

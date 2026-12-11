@@ -17,5 +17,11 @@ export function getPromotionCardData(locale: Locale): PromotionCardData[] {
     blurb: isEn ? p.blurbEn : p.blurb,
     includes: isEn ? p.includesEn : p.includes,
     alt: isEn ? p.altEn : p.alt,
+    whatsapp: p.whatsapp
+      ? {
+          url: `https://wa.me/${p.whatsapp.number}?text=${encodeURIComponent(p.whatsapp.text)}`,
+          label: isEn ? p.whatsapp.labelEn : p.whatsapp.label,
+        }
+      : null,
   }));
 }

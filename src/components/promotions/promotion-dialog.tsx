@@ -2,7 +2,7 @@
 
 import { useEffect, useId, useRef } from "react";
 import Image from "next/image";
-import { Check, MapPin, Phone, SquarePen, X } from "lucide-react";
+import { Check, MapPin, Phone, SquarePen, X, MessageCircle } from "lucide-react";
 import { ctaButton } from "@/lib/button-styles";
 import { cn } from "@/lib/utils";
 import type { PromotionCardData } from "@/types";
@@ -139,6 +139,18 @@ export function PromotionDialog({
 
           {/* 3 CTAs contextuales */}
           <div className="flex flex-col gap-2.5 border-t border-blue-deep/10 pt-5">
+            {promo.whatsapp && (
+              <a
+                href={promo.whatsapp.url}
+                target="_blank"
+                rel="noopener noreferrer"
+                aria-label={`${promo.whatsapp.label} — ${promo.title}`}
+                className={cn(ctaButton({ variant: "red", size: "md" }), "w-full bg-[#1A7F45] hover:bg-[#156B3A] focus-visible:ring-[#1A7F45]")}
+              >
+                <MessageCircle className="h-5 w-5" aria-hidden="true" />
+                {promo.whatsapp.label}
+              </a>
+            )}
             <a
               href={`tel:${contact.phone}`}
               aria-label={`${labels.ctaCall} ${contact.phoneFormatted} — ${promo.title}`}
