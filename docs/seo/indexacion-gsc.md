@@ -6,47 +6,21 @@ poner `✅ PEDIDA dd/mm/aaaa` en su encabezado. Límite: 10 peticiones al día p
 Propiedad: `https://www.clinicahispanans4.com/`, cuenta **clinicamolina04@gmail.com** (confirmada por el usuario, 2026-10-05). Token `pasadena` reautorizado el 2026-09-25 (app de Cloud ya en producción).
 
 <!-- tandas:auto -->
-**Estado (actualizado 2026-12-11; URL Inspection API, datos ANTIGUOS del 2026-09-30: antiguos (2026-09-30): --sin-fetch):** 87 de 108 URLs del sitemap indexadas · 21 sin indexar (18 sin datos · 3 rastreada sin indexar).
+**Estado (actualizado 2026-12-12; URL Inspection API, datos ANTIGUOS del 2026-12-07: antiguos (2026-12-07): --sin-fetch):** 70 de 110 URLs del sitemap indexadas · 40 sin indexar (38 rastreada sin indexar · 2 sin datos).
 
-**Orden** (`playbook/toolkit/indexacion-tandas.py`): primero las 2 páginas cambiadas en git después del último rastreo de Google y no pedidas desde el cambio; después las 15 no indexadas no pedidas en los últimos 14 días.
+**Orden** (`playbook/toolkit/indexacion-tandas.py`): primero las 0 páginas cambiadas en git después del último rastreo de Google y no pedidas desde el cambio; después las 4 no indexadas no pedidas en los últimos 14 días.
 Español antes que inglés y, a igualdad, más impresiones primero. Las indexadas sin cambios no entran; las tandas fijas (`📨 ENVIADA`, "cambios del …") van primero tal cual y las `✅ PEDIDA` pasan al historial.
-5 no indexadas pedidas hace menos de 14 días quedan fuera hasta que se cumpla el plazo (la primera vuelve el 2026-12-13).
+34 no indexadas pedidas hace menos de 14 días quedan fuera hasta que se cumpla el plazo (la primera vuelve el 2026-12-13).
 <!-- /tandas:auto -->
 
-## Tanda 92 — cambios del 2026-12-11 (post del blog semanal)  📨 ENVIADA 11/12/2026
+## Tanda 92 — cambios del 2026-12-11 (post del blog semanal)  📨 ENVIADA 12/12/2026
 
 - [ ] https://www.clinicahispanans4.com/blog/tiroides-lenta-sintomas-analisis-tsh-pasadena  — cambiada 2026-12-11
 - [ ] https://www.clinicahispanans4.com/en/blog/tiroides-lenta-sintomas-analisis-tsh-pasadena  — cambiada 2026-12-11
-
-## Tanda 89 — cambios del 2026-12-11 (promo chequeos en familia)  📨 ENVIADA 11/12/2026  ✅ PEDIDA 11/12/2026
-
-- [x] https://www.clinicahispanans4.com/  — cambiada 2026-12-11
-- [x] https://www.clinicahispanans4.com/en  — cambiada 2026-12-11
-- [x] https://www.clinicahispanans4.com/promociones  — cambiada 2026-12-11
-- [x] https://www.clinicahispanans4.com/en/promociones  — cambiada 2026-12-11
-- [x] https://www.clinicahispanans4.com/en/services/examen-alcohol-drogas  — cambiada 2026-09-12 · rastreada 2026-07-08 · indexada · 1 impr.
-- [x] https://www.clinicahispanans4.com/en/blog/antivirales-gripe-consultar-primeros-dias  — cambiada 2026-10-09 · sin datos de inspección · 0 impr.
-- [x] https://www.clinicahispanans4.com/blog/antivirales-gripe-consultar-primeros-dias  — cambiada 2026-10-09 · sin datos de inspección · pedida 2026-10-30 · 0 impr.
-- [x] https://www.clinicahispanans4.com/blog/chequeo-antes-de-buscar-embarazo-pasadena  — cambiada 2026-11-20 · sin datos de inspección · pedida 2026-11-21 · 0 impr.
-- [x] https://www.clinicahispanans4.com/blog/dolor-de-barriga-estrenimiento-ninos-pasadena  — cambiada 2026-11-06 · sin datos de inspección · pedida 2026-11-06 · 0 impr.
-- [x] https://www.clinicahispanans4.com/blog/orinar-a-cada-rato-causas-pasadena  — cambiada 2026-11-16 · sin datos de inspección · pedida 2026-11-16 · 0 impr.
-
-## Tanda 90
-
-- [ ] https://www.clinicahispanans4.com/blog/sindrome-metabolico-cintura-corazon-pasadena  — cambiada 2026-10-30 · sin datos de inspección · pedida 2026-10-31 · 0 impr.
-- [ ] https://www.clinicahispanans4.com/blog/ultrasonido-rinones-vejiga-infecciones-pasadena  — cambiada 2026-10-23 · sin datos de inspección · pedida 2026-10-24 · 0 impr.
-- [ ] https://www.clinicahispanans4.com/en/blog/bienvenidos-clinica-hispana-nueva-salud  — cambiada 2026-11-02 · rastreada 2026-09-27 · rastreada sin indexar · pedida 2026-11-03 · 111 impr.
-- [ ] https://www.clinicahispanans4.com/en/services/cirugias-menores  — cambiada 2026-11-18 · rastreada 2026-07-17 · rastreada sin indexar · pedida 2026-11-19 · 12 impr.
-
-## Tanda 91
-
-- [ ] https://www.clinicahispanans4.com/en/blog/salud-mujer-pasadena-servicios-ginecologia  — cambiada 2026-09-12 · rastreada 2026-09-28 · rastreada sin indexar · 5 impr.
-- [ ] https://www.clinicahispanans4.com/en/blog/chequeo-antes-de-buscar-embarazo-pasadena  — cambiada 2026-11-20 · sin datos de inspección · pedida 2026-11-21 · 0 impr.
-- [ ] https://www.clinicahispanans4.com/en/blog/dolor-de-barriga-estrenimiento-ninos-pasadena  — cambiada 2026-11-06 · sin datos de inspección · pedida 2026-11-06 · 0 impr.
-- [ ] https://www.clinicahispanans4.com/en/blog/orinar-a-cada-rato-causas-pasadena  — cambiada 2026-10-23 · sin datos de inspección · pedida 2026-10-25 · 0 impr.
-- [ ] https://www.clinicahispanans4.com/en/blog/puntos-de-sutura-cuidados-casa-retiro-pasadena  — cambiada 2026-11-13 · sin datos de inspección · pedida 2026-11-14 · 0 impr.
-- [ ] https://www.clinicahispanans4.com/en/blog/sindrome-metabolico-cintura-corazon-pasadena  — cambiada 2026-10-30 · sin datos de inspección · pedida 2026-10-31 · 0 impr.
-- [ ] https://www.clinicahispanans4.com/en/blog/ultrasonido-rinones-vejiga-infecciones-pasadena  — cambiada 2026-10-23 · sin datos de inspección · pedida 2026-10-24 · 0 impr.
+- [ ] https://www.clinicahispanans4.com/en/services/examenes-sangre  — cambiada 2026-11-18 · rastreada 2026-07-08 · rastreada sin indexar · pedida 2026-11-26 · 5 impr.
+- [ ] https://www.clinicahispanans4.com/en/services/extraccion-implantes  — cambiada 2026-11-18 · rastreada 2026-10-05 · rastreada sin indexar · pedida 2026-11-26 · 3 impr.
+- [ ] https://www.clinicahispanans4.com/en/services/farmacia  — cambiada 2026-11-18 · rastreada 2026-07-22 · rastreada sin indexar · pedida 2026-11-26 · 2 impr.
+- [ ] https://www.clinicahispanans4.com/en/services/prueba-embarazo  — cambiada 2026-11-18 · rastreada 2026-07-08 · rastreada sin indexar · pedida 2026-11-26 · 1 impr.
 
 ## Historial (tandas pedidas)
 
@@ -348,3 +322,16 @@ Español antes que inglés y, a igualdad, más impresiones primero. Las indexada
 - [x] https://www.clinicahispanans4.com/en/services/enfermedades-respiratorias  — cambiada 2026-11-18 · rastreada 2026-07-13 · rastreada sin indexar · pedida 2026-11-24 · 0 impr.
 - [x] https://www.clinicahispanans4.com/en/services/examen-heces  — cambiada 2026-11-18 · rastreada 2026-07-21 · rastreada sin indexar · pedida 2026-11-24 · 0 impr.
 - [x] https://www.clinicahispanans4.com/en/services/ginecologia  — cambiada 2026-11-19 · rastreada 2026-07-08 · rastreada sin indexar · pedida 2026-11-19 · 0 impr.
+
+## Tanda 89 — cambios del 2026-12-11 (promo chequeos en familia)  📨 ENVIADA 11/12/2026  ✅ PEDIDA 11/12/2026
+
+- [x] https://www.clinicahispanans4.com/  — cambiada 2026-12-11
+- [x] https://www.clinicahispanans4.com/en  — cambiada 2026-12-11
+- [x] https://www.clinicahispanans4.com/promociones  — cambiada 2026-12-11
+- [x] https://www.clinicahispanans4.com/en/promociones  — cambiada 2026-12-11
+- [x] https://www.clinicahispanans4.com/en/services/examen-alcohol-drogas  — cambiada 2026-09-12 · rastreada 2026-07-08 · indexada · 1 impr.
+- [x] https://www.clinicahispanans4.com/en/blog/antivirales-gripe-consultar-primeros-dias  — cambiada 2026-10-09 · sin datos de inspección · 0 impr.
+- [x] https://www.clinicahispanans4.com/blog/antivirales-gripe-consultar-primeros-dias  — cambiada 2026-10-09 · sin datos de inspección · pedida 2026-10-30 · 0 impr.
+- [x] https://www.clinicahispanans4.com/blog/chequeo-antes-de-buscar-embarazo-pasadena  — cambiada 2026-11-20 · sin datos de inspección · pedida 2026-11-21 · 0 impr.
+- [x] https://www.clinicahispanans4.com/blog/dolor-de-barriga-estrenimiento-ninos-pasadena  — cambiada 2026-11-06 · sin datos de inspección · pedida 2026-11-06 · 0 impr.
+- [x] https://www.clinicahispanans4.com/blog/orinar-a-cada-rato-causas-pasadena  — cambiada 2026-11-16 · sin datos de inspección · pedida 2026-11-16 · 0 impr.
