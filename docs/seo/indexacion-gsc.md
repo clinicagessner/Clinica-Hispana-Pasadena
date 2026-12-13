@@ -13,14 +13,14 @@ Español antes que inglés y, a igualdad, más impresiones primero. Las indexada
 34 no indexadas pedidas hace menos de 14 días quedan fuera hasta que se cumpla el plazo (la primera vuelve el 2026-12-13).
 <!-- /tandas:auto -->
 
-## Tanda 92 — cambios del 2026-12-11 (post del blog semanal)  📨 ENVIADA 12/12/2026
+## Tanda 92 — cambios del 2026-12-11 (post del blog semanal)  📨 ENVIADA 12/12/2026  ✅ PEDIDA 12/12/2026
 
-- [ ] https://www.clinicahispanans4.com/blog/tiroides-lenta-sintomas-analisis-tsh-pasadena  — cambiada 2026-12-11
-- [ ] https://www.clinicahispanans4.com/en/blog/tiroides-lenta-sintomas-analisis-tsh-pasadena  — cambiada 2026-12-11
-- [ ] https://www.clinicahispanans4.com/en/services/examenes-sangre  — cambiada 2026-11-18 · rastreada 2026-07-08 · rastreada sin indexar · pedida 2026-11-26 · 5 impr.
-- [ ] https://www.clinicahispanans4.com/en/services/extraccion-implantes  — cambiada 2026-11-18 · rastreada 2026-10-05 · rastreada sin indexar · pedida 2026-11-26 · 3 impr.
-- [ ] https://www.clinicahispanans4.com/en/services/farmacia  — cambiada 2026-11-18 · rastreada 2026-07-22 · rastreada sin indexar · pedida 2026-11-26 · 2 impr.
-- [ ] https://www.clinicahispanans4.com/en/services/prueba-embarazo  — cambiada 2026-11-18 · rastreada 2026-07-08 · rastreada sin indexar · pedida 2026-11-26 · 1 impr.
+- [x] https://www.clinicahispanans4.com/blog/tiroides-lenta-sintomas-analisis-tsh-pasadena  — cambiada 2026-12-11
+- [x] https://www.clinicahispanans4.com/en/blog/tiroides-lenta-sintomas-analisis-tsh-pasadena  — cambiada 2026-12-11
+- [x] https://www.clinicahispanans4.com/en/services/examenes-sangre  — cambiada 2026-11-18 · rastreada 2026-07-08 · rastreada sin indexar · pedida 2026-11-26 · 5 impr.
+- [x] https://www.clinicahispanans4.com/en/services/extraccion-implantes  — cambiada 2026-11-18 · rastreada 2026-10-05 · rastreada sin indexar · pedida 2026-11-26 · 3 impr.
+- [x] https://www.clinicahispanans4.com/en/services/farmacia  — cambiada 2026-11-18 · rastreada 2026-07-22 · rastreada sin indexar · pedida 2026-11-26 · 2 impr.
+- [x] https://www.clinicahispanans4.com/en/services/prueba-embarazo  — cambiada 2026-11-18 · rastreada 2026-07-08 · rastreada sin indexar · pedida 2026-11-26 · 1 impr.
 
 ## Historial (tandas pedidas)
 
