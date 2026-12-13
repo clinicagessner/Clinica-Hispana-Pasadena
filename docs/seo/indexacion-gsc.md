@@ -6,21 +6,16 @@ poner `✅ PEDIDA dd/mm/aaaa` en su encabezado. Límite: 10 peticiones al día p
 Propiedad: `https://www.clinicahispanans4.com/`, cuenta **clinicamolina04@gmail.com** (confirmada por el usuario, 2026-10-05). Token `pasadena` reautorizado el 2026-09-25 (app de Cloud ya en producción).
 
 <!-- tandas:auto -->
-**Estado (actualizado 2026-12-12; URL Inspection API, datos ANTIGUOS del 2026-12-07: antiguos (2026-12-07): --sin-fetch):** 70 de 110 URLs del sitemap indexadas · 40 sin indexar (38 rastreada sin indexar · 2 sin datos).
+**Estado (actualizado 2026-12-13; URL Inspection API, datos ANTIGUOS del 2026-12-07: antiguos (2026-12-07): --sin-fetch):** 70 de 110 URLs del sitemap indexadas · 40 sin indexar (38 rastreada sin indexar · 2 sin datos).
 
-**Orden** (`playbook/toolkit/indexacion-tandas.py`): primero las 0 páginas cambiadas en git después del último rastreo de Google y no pedidas desde el cambio; después las 4 no indexadas no pedidas en los últimos 14 días.
+**Orden** (`playbook/toolkit/indexacion-tandas.py`): primero las 0 páginas cambiadas en git después del último rastreo de Google y no pedidas desde el cambio; después las 1 no indexadas no pedidas en los últimos 14 días.
 Español antes que inglés y, a igualdad, más impresiones primero. Las indexadas sin cambios no entran; las tandas fijas (`📨 ENVIADA`, "cambios del …") van primero tal cual y las `✅ PEDIDA` pasan al historial.
-34 no indexadas pedidas hace menos de 14 días quedan fuera hasta que se cumpla el plazo (la primera vuelve el 2026-12-13).
+39 no indexadas pedidas hace menos de 14 días quedan fuera hasta que se cumpla el plazo (la primera vuelve el 2026-12-14).
 <!-- /tandas:auto -->
 
-## Tanda 92 — cambios del 2026-12-11 (post del blog semanal)  📨 ENVIADA 12/12/2026  ✅ PEDIDA 12/12/2026
+## Tanda 93  📨 ENVIADA 13/12/2026
 
-- [x] https://www.clinicahispanans4.com/blog/tiroides-lenta-sintomas-analisis-tsh-pasadena  — cambiada 2026-12-11
-- [x] https://www.clinicahispanans4.com/en/blog/tiroides-lenta-sintomas-analisis-tsh-pasadena  — cambiada 2026-12-11
-- [x] https://www.clinicahispanans4.com/en/services/examenes-sangre  — cambiada 2026-11-18 · rastreada 2026-07-08 · rastreada sin indexar · pedida 2026-11-26 · 5 impr.
-- [x] https://www.clinicahispanans4.com/en/services/extraccion-implantes  — cambiada 2026-11-18 · rastreada 2026-10-05 · rastreada sin indexar · pedida 2026-11-26 · 3 impr.
-- [x] https://www.clinicahispanans4.com/en/services/farmacia  — cambiada 2026-11-18 · rastreada 2026-07-22 · rastreada sin indexar · pedida 2026-11-26 · 2 impr.
-- [x] https://www.clinicahispanans4.com/en/services/prueba-embarazo  — cambiada 2026-11-18 · rastreada 2026-07-08 · rastreada sin indexar · pedida 2026-11-26 · 1 impr.
+- [ ] https://www.clinicahispanans4.com/services/examenes-inmigracion  — cambiada 2026-11-27 · rastreada 2026-07-09 · rastreada sin indexar · pedida 2026-11-29 · 15 impr.
 
 ## Historial (tandas pedidas)
 
@@ -335,3 +330,12 @@ Español antes que inglés y, a igualdad, más impresiones primero. Las indexada
 - [x] https://www.clinicahispanans4.com/blog/chequeo-antes-de-buscar-embarazo-pasadena  — cambiada 2026-11-20 · sin datos de inspección · pedida 2026-11-21 · 0 impr.
 - [x] https://www.clinicahispanans4.com/blog/dolor-de-barriga-estrenimiento-ninos-pasadena  — cambiada 2026-11-06 · sin datos de inspección · pedida 2026-11-06 · 0 impr.
 - [x] https://www.clinicahispanans4.com/blog/orinar-a-cada-rato-causas-pasadena  — cambiada 2026-11-16 · sin datos de inspección · pedida 2026-11-16 · 0 impr.
+
+## Tanda 92 — cambios del 2026-12-11 (post del blog semanal)  📨 ENVIADA 12/12/2026  ✅ PEDIDA 12/12/2026
+
+- [x] https://www.clinicahispanans4.com/blog/tiroides-lenta-sintomas-analisis-tsh-pasadena  — cambiada 2026-12-11
+- [x] https://www.clinicahispanans4.com/en/blog/tiroides-lenta-sintomas-analisis-tsh-pasadena  — cambiada 2026-12-11
+- [x] https://www.clinicahispanans4.com/en/services/examenes-sangre  — cambiada 2026-11-18 · rastreada 2026-07-08 · rastreada sin indexar · pedida 2026-11-26 · 5 impr.
+- [x] https://www.clinicahispanans4.com/en/services/extraccion-implantes  — cambiada 2026-11-18 · rastreada 2026-10-05 · rastreada sin indexar · pedida 2026-11-26 · 3 impr.
+- [x] https://www.clinicahispanans4.com/en/services/farmacia  — cambiada 2026-11-18 · rastreada 2026-07-22 · rastreada sin indexar · pedida 2026-11-26 · 2 impr.
+- [x] https://www.clinicahispanans4.com/en/services/prueba-embarazo  — cambiada 2026-11-18 · rastreada 2026-07-08 · rastreada sin indexar · pedida 2026-11-26 · 1 impr.
