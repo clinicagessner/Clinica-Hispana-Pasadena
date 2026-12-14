@@ -13,13 +13,13 @@ Español antes que inglés y, a igualdad, más impresiones primero. Las indexada
 29 no indexadas pedidas hace menos de 14 días quedan fuera hasta que se cumpla el plazo (la primera vuelve el 2026-12-17).
 <!-- /tandas:auto -->
 
-## Tanda 93  📨 ENVIADA 14/12/2026
+## Tanda 93  📨 ENVIADA 14/12/2026  ✅ PEDIDA 14/12/2026
 
-- [ ] https://www.clinicahispanans4.com/services/examenes-inmigracion  — cambiada 2026-11-27 · rastreada 2026-07-09 · rastreada sin indexar · pedida 2026-11-29 · 15 impr.
-- [ ] https://www.clinicahispanans4.com/services/vacunas  — cambiada 2026-11-18 · rastreada 2026-07-08 · rastreada sin indexar · pedida 2026-11-30 · 7 impr.
-- [ ] https://www.clinicahispanans4.com/en/services/unas-encarnadas  — cambiada 2026-11-18 · rastreada 2026-07-08 · rastreada sin indexar · pedida 2026-11-30 · 2 impr.
-- [ ] https://www.clinicahispanans4.com/en/services/vacunas  — cambiada 2026-11-18 · rastreada 2026-10-12 · rastreada sin indexar · pedida 2026-11-30 · 2 impr.
-- [ ] https://www.clinicahispanans4.com/en/services/ultrasonido  — cambiada 2026-11-18 · rastreada 2026-07-08 · rastreada sin indexar · pedida 2026-11-30 · 1 impr.
+- [x] https://www.clinicahispanans4.com/services/examenes-inmigracion  — cambiada 2026-11-27 · rastreada 2026-07-09 · rastreada sin indexar · pedida 2026-11-29 · 15 impr.
+- [x] https://www.clinicahispanans4.com/services/vacunas  — cambiada 2026-11-18 · rastreada 2026-07-08 · rastreada sin indexar · pedida 2026-11-30 · 7 impr.
+- [x] https://www.clinicahispanans4.com/en/services/unas-encarnadas  — cambiada 2026-11-18 · rastreada 2026-07-08 · rastreada sin indexar · pedida 2026-11-30 · 2 impr.
+- [x] https://www.clinicahispanans4.com/en/services/vacunas  — cambiada 2026-11-18 · rastreada 2026-10-12 · rastreada sin indexar · pedida 2026-11-30 · 2 impr.
+- [x] https://www.clinicahispanans4.com/en/services/ultrasonido  — cambiada 2026-11-18 · rastreada 2026-07-08 · rastreada sin indexar · pedida 2026-11-30 · 1 impr.
 
 ## Historial (tandas pedidas)
 
