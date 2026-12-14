@@ -6,16 +6,20 @@ poner `✅ PEDIDA dd/mm/aaaa` en su encabezado. Límite: 10 peticiones al día p
 Propiedad: `https://www.clinicahispanans4.com/`, cuenta **clinicamolina04@gmail.com** (confirmada por el usuario, 2026-10-05). Token `pasadena` reautorizado el 2026-09-25 (app de Cloud ya en producción).
 
 <!-- tandas:auto -->
-**Estado (actualizado 2026-12-13; URL Inspection API, datos ANTIGUOS del 2026-12-07: antiguos (2026-12-07): --sin-fetch):** 70 de 110 URLs del sitemap indexadas · 40 sin indexar (38 rastreada sin indexar · 2 sin datos).
+**Estado (actualizado 2026-12-14; URL Inspection API, datos de hoy 2026-12-14):** 76 de 110 URLs del sitemap indexadas · 34 sin indexar (34 rastreada sin indexar).
 
-**Orden** (`playbook/toolkit/indexacion-tandas.py`): primero las 0 páginas cambiadas en git después del último rastreo de Google y no pedidas desde el cambio; después las 1 no indexadas no pedidas en los últimos 14 días.
+**Orden** (`playbook/toolkit/indexacion-tandas.py`): primero las 0 páginas cambiadas en git después del último rastreo de Google y no pedidas desde el cambio; después las 4 no indexadas no pedidas en los últimos 14 días.
 Español antes que inglés y, a igualdad, más impresiones primero. Las indexadas sin cambios no entran; las tandas fijas (`📨 ENVIADA`, "cambios del …") van primero tal cual y las `✅ PEDIDA` pasan al historial.
-39 no indexadas pedidas hace menos de 14 días quedan fuera hasta que se cumpla el plazo (la primera vuelve el 2026-12-14).
+29 no indexadas pedidas hace menos de 14 días quedan fuera hasta que se cumpla el plazo (la primera vuelve el 2026-12-17).
 <!-- /tandas:auto -->
 
-## Tanda 93  📨 ENVIADA 13/12/2026
+## Tanda 93  📨 ENVIADA 14/12/2026
 
 - [ ] https://www.clinicahispanans4.com/services/examenes-inmigracion  — cambiada 2026-11-27 · rastreada 2026-07-09 · rastreada sin indexar · pedida 2026-11-29 · 15 impr.
+- [ ] https://www.clinicahispanans4.com/services/vacunas  — cambiada 2026-11-18 · rastreada 2026-07-08 · rastreada sin indexar · pedida 2026-11-30 · 7 impr.
+- [ ] https://www.clinicahispanans4.com/en/services/unas-encarnadas  — cambiada 2026-11-18 · rastreada 2026-07-08 · rastreada sin indexar · pedida 2026-11-30 · 2 impr.
+- [ ] https://www.clinicahispanans4.com/en/services/vacunas  — cambiada 2026-11-18 · rastreada 2026-10-12 · rastreada sin indexar · pedida 2026-11-30 · 2 impr.
+- [ ] https://www.clinicahispanans4.com/en/services/ultrasonido  — cambiada 2026-11-18 · rastreada 2026-07-08 · rastreada sin indexar · pedida 2026-11-30 · 1 impr.
 
 ## Historial (tandas pedidas)
 
