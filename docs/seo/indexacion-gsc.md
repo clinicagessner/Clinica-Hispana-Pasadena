@@ -16,6 +16,11 @@ Nada pendiente: todas las URLs están indexadas y Google ya rastreó los cambios
 
 ## Historial (tandas pedidas)
 
+## Tanda 95 — cambios del 2026-12-18 (post del blog semanal)  📨 ENVIADA 18/12/2026
+
+- [ ] https://www.clinicahispanans4.com/blog/presion-alta-rinones-creatinina-analisis-pasadena  — cambiada 2026-12-18
+- [ ] https://www.clinicahispanans4.com/en/blog/presion-alta-rinones-creatinina-analisis-pasadena  — cambiada 2026-12-18
+
 ## Tanda 1  ✅ PEDIDA 25/09/2026
 
 - [x] https://www.clinicahispanans4.com/blog/control-diabetes-pasadena-guia-pacientes  — rastreada sin indexar · 0 impr.
