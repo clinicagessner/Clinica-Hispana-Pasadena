@@ -13,15 +13,15 @@ Español antes que inglés y, a igualdad, más impresiones primero. Las indexada
 27 no indexadas pedidas hace menos de 14 días quedan fuera hasta que se cumpla el plazo (la primera vuelve el 2026-12-20).
 <!-- /tandas:auto -->
 
-## Tanda 94  📨 ENVIADA 17/12/2026
+## Tanda 94  📨 ENVIADA 17/12/2026  ✅ PEDIDA 18/12/2026
 
-- [ ] https://www.clinicahispanans4.com/services/extraccion-implantes  — cambiada 2026-11-18 · rastreada 2026-07-10 · rastreada sin indexar · pedida 2026-12-03 · 80 impr.
-- [ ] https://www.clinicahispanans4.com/services/curacion-heridas  — cambiada 2026-11-18 · rastreada 2026-07-08 · rastreada sin indexar · pedida 2026-12-03 · 15 impr.
-- [ ] https://www.clinicahispanans4.com/services/prueba-tuberculosis  — cambiada 2026-09-12 · rastreada 2026-07-16 · rastreada sin indexar · pedida 2026-12-03 · 5 impr.
-- [ ] https://www.clinicahispanans4.com/services/prueba-embarazo  — cambiada 2026-11-18 · rastreada 2026-07-10 · rastreada sin indexar · pedida 2026-12-03 · 4 impr.
-- [ ] https://www.clinicahispanans4.com/services/farmacia  — cambiada 2026-11-18 · rastreada 2026-07-08 · rastreada sin indexar · pedida 2026-12-03 · 3 impr.
-- [ ] https://www.clinicahispanans4.com/services/drenaje-abscesos  — cambiada 2026-11-18 · rastreada 2026-07-10 · rastreada sin indexar · pedida 2026-12-03 · 2 impr.
-- [ ] https://www.clinicahispanans4.com/services/examen-alcohol-drogas  — cambiada 2026-09-12 · rastreada 2026-07-08 · rastreada sin indexar · pedida 2026-12-03 · 0 impr.
+- [x] https://www.clinicahispanans4.com/services/extraccion-implantes  — cambiada 2026-11-18 · rastreada 2026-07-10 · rastreada sin indexar · pedida 2026-12-03 · 80 impr.
+- [x] https://www.clinicahispanans4.com/services/curacion-heridas  — cambiada 2026-11-18 · rastreada 2026-07-08 · rastreada sin indexar · pedida 2026-12-03 · 15 impr.
+- [x] https://www.clinicahispanans4.com/services/prueba-tuberculosis  — cambiada 2026-09-12 · rastreada 2026-07-16 · rastreada sin indexar · pedida 2026-12-03 · 5 impr.
+- [x] https://www.clinicahispanans4.com/services/prueba-embarazo  — cambiada 2026-11-18 · rastreada 2026-07-10 · rastreada sin indexar · pedida 2026-12-03 · 4 impr.
+- [x] https://www.clinicahispanans4.com/services/farmacia  — cambiada 2026-11-18 · rastreada 2026-07-08 · rastreada sin indexar · pedida 2026-12-03 · 3 impr.
+- [x] https://www.clinicahispanans4.com/services/drenaje-abscesos  — cambiada 2026-11-18 · rastreada 2026-07-10 · rastreada sin indexar · pedida 2026-12-03 · 2 impr.
+- [x] https://www.clinicahispanans4.com/services/examen-alcohol-drogas  — cambiada 2026-09-12 · rastreada 2026-07-08 · rastreada sin indexar · pedida 2026-12-03 · 0 impr.
 
 ## Historial (tandas pedidas)
 
