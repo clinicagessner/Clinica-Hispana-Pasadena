@@ -13,13 +13,13 @@ Español antes que inglés y, a igualdad, más impresiones primero. Las indexada
 31 no indexadas pedidas hace menos de 14 días quedan fuera hasta que se cumpla el plazo (la primera vuelve el 2026-12-22).
 <!-- /tandas:auto -->
 
-## Tanda 95 — cambios del 2026-12-18 (post del blog semanal)  📨 ENVIADA 20/12/2026
+## Tanda 95 — cambios del 2026-12-18 (post del blog semanal)  📨 ENVIADA 20/12/2026  ✅ PEDIDA 20/12/2026
 
-- [ ] https://www.clinicahispanans4.com/blog/presion-alta-rinones-creatinina-analisis-pasadena  — cambiada 2026-12-18
-- [ ] https://www.clinicahispanans4.com/en/blog/presion-alta-rinones-creatinina-analisis-pasadena  — cambiada 2026-12-18
-- [ ] https://www.clinicahispanans4.com/services/anticonceptivos  — cambiada 2026-11-18 · rastreada 2026-07-05 · rastreada sin indexar · pedida 2026-12-06 · 0 impr.
-- [ ] https://www.clinicahispanans4.com/services/electrocardiograma  — cambiada 2026-11-18 · rastreada 2026-07-08 · rastreada sin indexar · pedida 2026-12-06 · 0 impr.
-- [ ] https://www.clinicahispanans4.com/services/examen-heces  — cambiada 2026-11-18 · rastreada 2026-07-08 · rastreada sin indexar · pedida 2026-12-06 · 0 impr.
+- [x] https://www.clinicahispanans4.com/blog/presion-alta-rinones-creatinina-analisis-pasadena  — cambiada 2026-12-18
+- [x] https://www.clinicahispanans4.com/en/blog/presion-alta-rinones-creatinina-analisis-pasadena  — cambiada 2026-12-18
+- [x] https://www.clinicahispanans4.com/services/anticonceptivos  — cambiada 2026-11-18 · rastreada 2026-07-05 · rastreada sin indexar · pedida 2026-12-06 · 0 impr.
+- [x] https://www.clinicahispanans4.com/services/electrocardiograma  — cambiada 2026-11-18 · rastreada 2026-07-08 · rastreada sin indexar · pedida 2026-12-06 · 0 impr.
+- [x] https://www.clinicahispanans4.com/services/examen-heces  — cambiada 2026-11-18 · rastreada 2026-07-08 · rastreada sin indexar · pedida 2026-12-06 · 0 impr.
 
 ## Historial (tandas pedidas)
 
