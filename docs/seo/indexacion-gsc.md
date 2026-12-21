@@ -6,20 +6,13 @@ poner `✅ PEDIDA dd/mm/aaaa` en su encabezado. Límite: 10 peticiones al día p
 Propiedad: `https://www.clinicahispanans4.com/`, cuenta **clinicamolina04@gmail.com** (confirmada por el usuario, 2026-10-05). Token `pasadena` reautorizado el 2026-09-25 (app de Cloud ya en producción).
 
 <!-- tandas:auto -->
-**Estado (actualizado 2026-12-20; URL Inspection API, datos ANTIGUOS del 2026-12-19: antiguos (2026-12-19): --sin-fetch):** 76 de 112 URLs del sitemap indexadas · 36 sin indexar (34 rastreada sin indexar · 2 desconocida).
+**Estado (actualizado 2026-12-21; URL Inspection API, datos de hoy 2026-12-21):** 78 de 112 URLs del sitemap indexadas · 34 sin indexar (34 rastreada sin indexar).
 
-**Orden** (`playbook/toolkit/indexacion-tandas.py`): primero las 0 páginas cambiadas en git después del último rastreo de Google y no pedidas desde el cambio; después las 3 no indexadas no pedidas en los últimos 14 días.
+**Orden** (`playbook/toolkit/indexacion-tandas.py`): primero las 0 páginas cambiadas en git después del último rastreo de Google y no pedidas desde el cambio; después las 0 no indexadas no pedidas en los últimos 14 días.
 Español antes que inglés y, a igualdad, más impresiones primero. Las indexadas sin cambios no entran; las tandas fijas (`📨 ENVIADA`, "cambios del …") van primero tal cual y las `✅ PEDIDA` pasan al historial.
-31 no indexadas pedidas hace menos de 14 días quedan fuera hasta que se cumpla el plazo (la primera vuelve el 2026-12-22).
+34 no indexadas pedidas hace menos de 14 días quedan fuera hasta que se cumpla el plazo (la primera vuelve el 2026-12-22).
+Nada pendiente: todas las URLs están indexadas y Google ya rastreó los cambios.
 <!-- /tandas:auto -->
-
-## Tanda 95 — cambios del 2026-12-18 (post del blog semanal)  📨 ENVIADA 20/12/2026  ✅ PEDIDA 20/12/2026
-
-- [x] https://www.clinicahispanans4.com/blog/presion-alta-rinones-creatinina-analisis-pasadena  — cambiada 2026-12-18
-- [x] https://www.clinicahispanans4.com/en/blog/presion-alta-rinones-creatinina-analisis-pasadena  — cambiada 2026-12-18
-- [x] https://www.clinicahispanans4.com/services/anticonceptivos  — cambiada 2026-11-18 · rastreada 2026-07-05 · rastreada sin indexar · pedida 2026-12-06 · 0 impr.
-- [x] https://www.clinicahispanans4.com/services/electrocardiograma  — cambiada 2026-11-18 · rastreada 2026-07-08 · rastreada sin indexar · pedida 2026-12-06 · 0 impr.
-- [x] https://www.clinicahispanans4.com/services/examen-heces  — cambiada 2026-11-18 · rastreada 2026-07-08 · rastreada sin indexar · pedida 2026-12-06 · 0 impr.
 
 ## Historial (tandas pedidas)
 
@@ -361,3 +354,11 @@ Español antes que inglés y, a igualdad, más impresiones primero. Las indexada
 - [x] https://www.clinicahispanans4.com/services/farmacia  — cambiada 2026-11-18 · rastreada 2026-07-08 · rastreada sin indexar · pedida 2026-12-03 · 3 impr.
 - [x] https://www.clinicahispanans4.com/services/drenaje-abscesos  — cambiada 2026-11-18 · rastreada 2026-07-10 · rastreada sin indexar · pedida 2026-12-03 · 2 impr.
 - [x] https://www.clinicahispanans4.com/services/examen-alcohol-drogas  — cambiada 2026-09-12 · rastreada 2026-07-08 · rastreada sin indexar · pedida 2026-12-03 · 0 impr.
+
+## Tanda 95 — cambios del 2026-12-18 (post del blog semanal)  📨 ENVIADA 20/12/2026  ✅ PEDIDA 20/12/2026
+
+- [x] https://www.clinicahispanans4.com/blog/presion-alta-rinones-creatinina-analisis-pasadena  — cambiada 2026-12-18
+- [x] https://www.clinicahispanans4.com/en/blog/presion-alta-rinones-creatinina-analisis-pasadena  — cambiada 2026-12-18
+- [x] https://www.clinicahispanans4.com/services/anticonceptivos  — cambiada 2026-11-18 · rastreada 2026-07-05 · rastreada sin indexar · pedida 2026-12-06 · 0 impr.
+- [x] https://www.clinicahispanans4.com/services/electrocardiograma  — cambiada 2026-11-18 · rastreada 2026-07-08 · rastreada sin indexar · pedida 2026-12-06 · 0 impr.
+- [x] https://www.clinicahispanans4.com/services/examen-heces  — cambiada 2026-11-18 · rastreada 2026-07-08 · rastreada sin indexar · pedida 2026-12-06 · 0 impr.
