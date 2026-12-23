@@ -6,14 +6,14 @@ poner `✅ PEDIDA dd/mm/aaaa` en su encabezado. Límite: 10 peticiones al día p
 Propiedad: `https://www.clinicahispanans4.com/`, cuenta **clinicamolina04@gmail.com** (confirmada por el usuario, 2026-10-05). Token `pasadena` reautorizado el 2026-09-25 (app de Cloud ya en producción).
 
 <!-- tandas:auto -->
-**Estado (actualizado 2026-12-22; URL Inspection API, datos ANTIGUOS del 2026-12-21: antiguos (2026-12-21): --sin-fetch):** 78 de 112 URLs del sitemap indexadas · 34 sin indexar (34 rastreada sin indexar).
+**Estado (actualizado 2026-12-23; URL Inspection API, datos ANTIGUOS del 2026-12-21: antiguos (2026-12-21): --sin-fetch):** 78 de 112 URLs del sitemap indexadas · 34 sin indexar (34 rastreada sin indexar).
 
-**Orden** (`playbook/toolkit/indexacion-tandas.py`): primero las 0 páginas cambiadas en git después del último rastreo de Google y no pedidas desde el cambio; después las 6 no indexadas no pedidas en los últimos 14 días.
+**Orden** (`playbook/toolkit/indexacion-tandas.py`): primero las 0 páginas cambiadas en git después del último rastreo de Google y no pedidas desde el cambio; después las 9 no indexadas no pedidas en los últimos 14 días.
 Español antes que inglés y, a igualdad, más impresiones primero. Las indexadas sin cambios no entran; las tandas fijas (`📨 ENVIADA`, "cambios del …") van primero tal cual y las `✅ PEDIDA` pasan al historial.
-28 no indexadas pedidas hace menos de 14 días quedan fuera hasta que se cumpla el plazo (la primera vuelve el 2026-12-23).
+19 no indexadas pedidas hace menos de 14 días quedan fuera hasta que se cumpla el plazo (la primera vuelve el 2026-12-26).
 <!-- /tandas:auto -->
 
-## Tanda 96  📨 ENVIADA 22/12/2026
+## Tanda 96  📨 ENVIADA 23/12/2026
 
 - [ ] https://www.clinicahispanans4.com/en/services/alergias  — cambiada 2026-09-12 · rastreada 2026-07-05 · rastreada sin indexar · pedida 2026-12-08 · 11 impr.
 - [ ] https://www.clinicahispanans4.com/en/services/prueba-tuberculosis  — cambiada 2026-09-12 · rastreada 2026-07-17 · rastreada sin indexar · pedida 2026-12-08 · 7 impr.
@@ -21,6 +21,18 @@ Español antes que inglés y, a igualdad, más impresiones primero. Las indexada
 - [ ] https://www.clinicahispanans4.com/en/services/enfermedades-transmision-sexual  — cambiada 2026-11-18 · rastreada 2026-07-10 · rastreada sin indexar · pedida 2026-12-08 · 3 impr.
 - [ ] https://www.clinicahispanans4.com/en/services/examen-fisico-escolar  — cambiada 2026-11-18 · rastreada 2026-07-10 · rastreada sin indexar · pedida 2026-12-08 · 2 impr.
 - [ ] https://www.clinicahispanans4.com/en/services/anticonceptivos  — cambiada 2026-11-18 · rastreada 2026-07-10 · rastreada sin indexar · pedida 2026-12-08 · 1 impr.
+- [ ] https://www.clinicahispanans4.com/services/cirugias-menores  — cambiada 2026-11-18 · rastreada 2026-06-25 · rastreada sin indexar · pedida 2026-12-09 · 3 impr.
+- [ ] https://www.clinicahispanans4.com/en/services  — cambiada 2026-10-05 · rastreada 2026-09-20 · rastreada sin indexar · pedida 2026-12-09 · 9 impr.
+- [ ] https://www.clinicahispanans4.com/en/services/drenaje-abscesos  — cambiada 2026-11-18 · rastreada 2026-07-08 · rastreada sin indexar · pedida 2026-12-09 · 2 impr.
+- [ ] https://www.clinicahispanans4.com/en/services/infecciones-urinarias  — cambiada 2026-11-19 · rastreada 2026-09-22 · rastreada sin indexar · pedida 2026-12-09 · 2 impr.
+
+## Tanda 97
+
+- [ ] https://www.clinicahispanans4.com/en/services/curacion-heridas  — cambiada 2026-11-18 · rastreada 2026-07-21 · rastreada sin indexar · pedida 2026-12-09 · 1 impr.
+- [ ] https://www.clinicahispanans4.com/en/services/electrocardiograma  — cambiada 2026-11-18 · rastreada 2026-07-10 · rastreada sin indexar · pedida 2026-12-09 · 1 impr.
+- [ ] https://www.clinicahispanans4.com/en/services/enfermedades-respiratorias  — cambiada 2026-11-18 · rastreada 2026-07-13 · rastreada sin indexar · pedida 2026-12-09 · 0 impr.
+- [ ] https://www.clinicahispanans4.com/en/services/examen-heces  — cambiada 2026-11-18 · rastreada 2026-07-21 · rastreada sin indexar · pedida 2026-12-09 · 0 impr.
+- [ ] https://www.clinicahispanans4.com/en/services/ginecologia  — cambiada 2026-11-19 · rastreada 2026-07-08 · rastreada sin indexar · pedida 2026-12-09 · 0 impr.
 
 ## Historial (tandas pedidas)
 
