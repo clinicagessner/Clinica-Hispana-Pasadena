@@ -13,6 +13,11 @@ Español antes que inglés y, a igualdad, más impresiones primero. Las indexada
 29 no indexadas pedidas hace menos de 14 días quedan fuera hasta que se cumpla el plazo (la primera vuelve el 2026-12-26).
 <!-- /tandas:auto -->
 
+## Tanda 98 — cambios del 2026-12-25 (LinkedIn de empresa en el pie y sameAs)
+
+- [ ] https://www.clinicahispanans4.com/  — cambiada 2026-12-25
+- [ ] https://www.clinicahispanans4.com/en  — cambiada 2026-12-25
+
 ## Tanda 97
 
 - [ ] https://www.clinicahispanans4.com/en/services/curacion-heridas  — cambiada 2026-11-18 · rastreada 2026-07-21 · rastreada sin indexar · pedida 2026-12-09 · 1 impr.
