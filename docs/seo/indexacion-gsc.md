@@ -23,6 +23,13 @@ Español antes que inglés y, a igualdad, más impresiones primero. Las indexada
 - [ ] https://www.clinicahispanans4.com/promociones  — cambiada 2026-12-25
 - [ ] https://www.clinicahispanans4.com/en/promociones  — cambiada 2026-12-25
 
+## Tanda 100 — cambios del 2026-12-25 (Textos de servicio con redacción propia)
+
+- [ ] https://www.clinicahispanans4.com/services/condiciones-cronicas  — cambiada 2026-12-25
+- [ ] https://www.clinicahispanans4.com/services/alergias  — cambiada 2026-12-25
+- [ ] https://www.clinicahispanans4.com/en/services/alergias  — cambiada 2026-12-25
+- [ ] https://www.clinicahispanans4.com/services/farmacia  — cambiada 2026-12-25
+
 ## Tanda 97
 
 - [ ] https://www.clinicahispanans4.com/en/services/curacion-heridas  — cambiada 2026-11-18 · rastreada 2026-07-21 · rastreada sin indexar · pedida 2026-12-09 · 1 impr.
