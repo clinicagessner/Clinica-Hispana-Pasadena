@@ -88,6 +88,7 @@ export const SOCIAL_LINKS = {
   pinterest: "https://www.pinterest.com/clinicahispanansaludpasadena/",
   nextdoor: "https://nextdoor.com/page/clinica-hispana-nueva-salud-pasadena-south-houston-tx/",
   x: "https://x.com/NSPasadena",
+  linkedin: "https://www.linkedin.com/company/clinica-hispana-nueva-salud-pasadena/",
 } as const;
 
 // Fallback de build para rating/reseñas. La data en vivo la trae
