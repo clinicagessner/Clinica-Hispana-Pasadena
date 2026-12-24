@@ -16,7 +16,7 @@ export const SERVICE_FAQS: Record<string, ServiceFaq[]> = {
     },
     {
       question: "¿Qué metas de azúcar, presión y colesterol se usan?",
-      answer: "Para la mayoría de los adultos: A1C por debajo de 7 %, presión por debajo de 130/80, colesterol LDL por debajo de 100 y triglicéridos por debajo de 150. El equipo médico las ajusta según tu edad y otras condiciones.",
+      answer: "Como referencia general en adultos se busca una A1C menor de 7 %, una presión menor de 130/80, el LDL por debajo de 100 y los triglicéridos por debajo de 150; tu médico fija tus propias metas según tu edad y tus otras condiciones.",
       questionEn: "Which sugar, blood pressure and cholesterol targets are used?",
       answerEn: "For most adults: A1C under 7%, blood pressure under 130/80, LDL cholesterol under 100 and triglycerides under 150. The medical team adjusts them for your age and other conditions.",
     },
@@ -62,9 +62,9 @@ export const SERVICE_FAQS: Record<string, ServiceFaq[]> = {
     },
     {
       question: "¿Cuándo una reacción alérgica es una emergencia?",
-      answer: "Cuando hay hinchazón de labios, lengua o garganta, dificultad para respirar, mareo o ronchas que se extienden rápido tras comer algo, una picadura o un medicamento. Llama al 911 o ve a emergencias de inmediato.",
+      answer: "Si después de un alimento, una picadura o una medicina se te hinchan los labios, la lengua o la garganta, te cuesta respirar, te mareas o las ronchas se riegan muy rápido, no vengas a la clínica: llama al 911 o ve directo a emergencias.",
       questionEn: "When is an allergic reaction an emergency?",
-      answerEn: "When there is swelling of the lips, tongue or throat, trouble breathing, dizziness or hives spreading fast after eating something, an insect sting or a medication. Call 911 or go to the emergency room right away.",
+      answerEn: "If after a food, a sting or a medicine your lips, tongue or throat swell, you struggle to breathe, you feel dizzy or hives spread very quickly, don't come to the clinic: call 911 or go straight to the emergency room.",
     },
   ],
   "enfermedades-respiratorias": [
@@ -582,7 +582,7 @@ export const SERVICE_FAQS: Record<string, ServiceFaq[]> = {
   "farmacia": [
     {
       question: "¿La clínica tiene farmacia?",
-      answer: "No. Al terminar la consulta, el equipo médico envía tu receta de forma electrónica a la farmacia que prefieras, y la recoges allí cuando te convenga. Solo dinos el nombre y la dirección de la farmacia.",
+      answer: "No hay farmacia dentro de la clínica de Spencer Hwy. Tu receta sale por vía electrónica hacia la farmacia que nos indiques en cuanto termina la consulta, y pasas a recogerla cuando puedas; solo necesitamos saber cuál es y dónde queda.",
       questionEn: "Does the clinic have a pharmacy?",
       answerEn: "No. After your visit, the medical team sends your prescription electronically to the pharmacy you prefer, and you pick it up there when it suits you. Just give us the pharmacy's name and address.",
     },

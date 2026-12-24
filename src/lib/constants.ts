@@ -323,7 +323,7 @@ Somos una clínica hispana y latina: tu centro médico cerca de ti en Pasadena. 
 
 const WHY_EN = `## Why choose Clínica Hispana Nueva Salud Pasadena?
 
-We are a Hispanic, Latino-friendly clinic: your medical center near you in Pasadena. We care for you 100% in Spanish, with no appointment needed and with affordable pricing, no insurance required. We are located at ${CONTACT_INFO.address}, ${CONTACT_INFO.city}, ${CONTACT_INFO.state} ${CONTACT_INFO.zip}, open Monday through Sunday from 9 AM to 9 PM. Our team treats every patient with respect, time and clear explanations.`;
+Families from Pasadena and South Houston come to us because everything happens in Spanish, from check-in to the doctor's explanation. You can walk in without an appointment, and visits are self-pay at affordable prices, so insurance isn't required. Find us at ${CONTACT_INFO.address}, ${CONTACT_INFO.city}, ${CONTACT_INFO.state} ${CONTACT_INFO.zip}, on Spencer Hwy, any day of the week from 9 AM to 9 PM. Our team takes the time to listen and explains each step clearly.`;
 
 const PAYMENT_ES = `## Formas de pago
 
