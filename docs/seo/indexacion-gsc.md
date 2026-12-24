@@ -18,6 +18,11 @@ Español antes que inglés y, a igualdad, más impresiones primero. Las indexada
 - [ ] https://www.clinicahispanans4.com/  — cambiada 2026-12-25
 - [ ] https://www.clinicahispanans4.com/en  — cambiada 2026-12-25
 
+## Tanda 99 — cambios del 2026-12-25 (Texto propio de la promoción de chequeos de año nuevo)
+
+- [ ] https://www.clinicahispanans4.com/promociones  — cambiada 2026-12-25
+- [ ] https://www.clinicahispanans4.com/en/promociones  — cambiada 2026-12-25
+
 ## Tanda 97
 
 - [ ] https://www.clinicahispanans4.com/en/services/curacion-heridas  — cambiada 2026-11-18 · rastreada 2026-07-21 · rastreada sin indexar · pedida 2026-12-09 · 1 impr.
