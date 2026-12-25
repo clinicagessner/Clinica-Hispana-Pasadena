@@ -21,90 +21,132 @@ import type { Locale } from "@/types";
 
 // COPY local bilingüe (sin message keys), propio de esta landing.
 const COPY = {
-  es: {
-    metaTitle: "Clínica Sin Cita en Pasadena - Walk-in en Español",
-    metaDescription:
-      "Atención médica sin cita previa en Pasadena, en español y con precios accesibles, sin necesidad de seguro. Abierto de lunes a domingo de 9 AM a 9 PM.",
-    eyebrow: "Atención sin cita previa",
-    title: "Tu clínica hispana sin cita: te atendemos hoy en español",
-    subtitle:
-      "No necesitas agendar. Llega a Clínica Hispana Nueva Salud Pasadena cuando lo necesites: te recibimos con precios accesibles y sin necesidad de seguro, todos los días de 9 AM a 9 PM.",
-    call: "Llamar ahora",
-    directions: "Cómo llegar",
-    benefitsTitle: "Por qué venir sin cita",
-    benefits: [
-      { title: "Sin cita previa", body: "Llega cuando puedas; te atendemos el mismo día." },
-      { title: "Sin seguro necesario", body: "Precios accesibles y transparentes para todos." },
-      { title: "100% en español", body: "Un equipo que te escucha y te explica en tu idioma." },
-      { title: "Todos los días", body: "Abierto de lunes a domingo, de 9 AM a 9 PM." },
-    ],
-    stepsTitle: "Cómo funciona",
-    steps: [
-      { n: "1", title: "Llega o llama", body: "Ven directamente o llámanos para avisar que vas en camino." },
-      { n: "2", title: "Te evaluamos", body: "Nuestro equipo médico te atiende en español el mismo día." },
-      { n: "3", title: "Recibes tu plan", body: "Diagnóstico, tratamiento y los siguientes pasos, claros." },
-    ],
-    faqTitle: "Preguntas frecuentes",
-    faqs: [
+  "es": {
+    "metaTitle": "Clínica Sin Cita en Pasadena - Walk-in en Español",
+    "metaDescription": "Atención médica sin cita previa en Pasadena, en español y con precios accesibles, sin necesidad de seguro. Abierto de lunes a domingo de 9 AM a 9 PM.",
+    "eyebrow": "South Houston · sin turno",
+    "title": "Atención médica al llegar, en Spencer Hwy",
+    "subtitle": "¿Saliste tarde del trabajo? Clínica Hispana Nueva Salud Pasadena sigue abierta: de lunes a domingo de 9 AM a 9 PM. Llegas sin turno, te atienden en español y no hace falta seguro.",
+    "call": "Llamar ahora",
+    "directions": "Cómo llegar",
+    "benefitsTitle": "Hecha para tu horario",
+    "benefits": [
       {
-        question: "¿De verdad no necesito cita?",
-        answer: "Correcto. Puedes llegar sin cita de lunes a domingo de 9 AM a 9 PM.",
+        "title": "Llegada libre",
+        "body": "Ni llamadas ni aplicaciones."
       },
       {
-        question: "¿Atienden si no tengo seguro?",
-        answer: "Sí. No necesitas seguro médico; manejamos precios accesibles.",
+        "title": "Sin requisito de seguro",
+        "body": "Se paga por visita."
       },
       {
-        question: "¿Qué servicios puedo recibir sin cita?",
-        answer:
-          "Consultas de medicina familiar, laboratorio, exámenes, tratamiento de infecciones y más.",
+        "title": "Trato en español",
+        "body": "Con paciencia y sin prisas."
       },
+      {
+        "title": "Hasta la noche",
+        "body": "Lunes a domingo de 9 AM a 9 PM."
+      }
     ],
-    finalTitle: "Estamos abiertos. Ven cuando nos necesites.",
-    finalBody: "1101 Spencer Hwy Suite H, South Houston, TX 77587",
+    "stepsTitle": "Tres pasos y listo",
+    "steps": [
+      {
+        "n": "1",
+        "title": "Regístrate",
+        "body": "Un minuto en el mostrador."
+      },
+      {
+        "n": "2",
+        "title": "Consulta con el médico",
+        "body": "Te escucha, te revisa y te dice qué sigue."
+      },
+      {
+        "n": "3",
+        "title": "Tratamiento",
+        "body": "Sales con receta o resultados, según el caso."
+      }
+    ],
+    "faqTitle": "Preguntas frecuentes",
+    "faqs": [
+      {
+        "question": "¿Atienden si llego sin avisar?",
+        "answer": "Sí. Así funciona la clínica: por orden de llegada, de lunes a domingo de 9 AM a 9 PM."
+      },
+      {
+        "question": "¿Me piden seguro en la entrada?",
+        "answer": "No. Puedes pagar tu consulta directamente."
+      },
+      {
+        "question": "¿Qué tipo de consultas hacen al momento?",
+        "answer": "Enfermedades comunes, infecciones, exámenes de laboratorio, chequeos y seguimiento de diabetes o hipertensión."
+      }
+    ],
+    "finalTitle": "Sin turno, en South Houston.",
+    "finalBody": "1101 Spencer Hwy Suite H, South Houston, TX 77587"
   },
-  en: {
-    metaTitle: "Walk-in Clinic in Pasadena - No Appointment, Spanish",
-    metaDescription:
-      "Walk-in medical care in Pasadena, in Spanish, with affordable pricing, no insurance required. Open Monday to Sunday, 9 AM to 9 PM.",
-    eyebrow: "Walk-ins welcome",
-    title: "Your Hispanic walk-in clinic—we see you today in Spanish",
-    subtitle:
-      "No need to schedule. Come to Clínica Hispana Nueva Salud Pasadena whenever you need: we see you with affordable pricing and no insurance required, every day from 9 AM to 9 PM.",
-    call: "Call now",
-    directions: "Get directions",
-    benefitsTitle: "Why walk in",
-    benefits: [
-      { title: "No appointment", body: "Come when you can; we see you the same day." },
-      { title: "No insurance needed", body: "Affordable, transparent pricing for everyone." },
-      { title: "100% in Spanish", body: "A team that listens and explains in your language." },
-      { title: "Every day", body: "Open Monday to Sunday, 9 AM to 9 PM." },
-    ],
-    stepsTitle: "How it works",
-    steps: [
-      { n: "1", title: "Walk in or call", body: "Come directly or call to let us know you're on the way." },
-      { n: "2", title: "We evaluate you", body: "Our medical team sees you in Spanish the same day." },
-      { n: "3", title: "Get your plan", body: "Clear diagnosis, treatment and next steps." },
-    ],
-    faqTitle: "Frequently asked questions",
-    faqs: [
+  "en": {
+    "metaTitle": "Walk-in Clinic in Pasadena - No Appointment, Spanish",
+    "metaDescription": "Walk-in medical care in Pasadena, in Spanish, with affordable pricing, no insurance required. Open Monday to Sunday, 9 AM to 9 PM.",
+    "eyebrow": "South Houston · no turn needed",
+    "title": "Medical care on arrival, on Spencer Hwy",
+    "subtitle": "Got off work late? Clínica Hispana Nueva Salud Pasadena is still open: Monday to Sunday from 9 AM to 9 PM. You arrive without a turn, you're seen in Spanish and insurance isn't needed.",
+    "call": "Call now",
+    "directions": "Get directions",
+    "benefitsTitle": "Made for your schedule",
+    "benefits": [
       {
-        question: "Do I really not need an appointment?",
-        answer: "Correct. You can walk in Monday to Sunday from 9 AM to 9 PM.",
+        "title": "Free arrival",
+        "body": "No calls, no apps."
       },
       {
-        question: "Do you see patients without insurance?",
-        answer: "Yes. You don't need insurance; we offer affordable pricing.",
+        "title": "No insurance requirement",
+        "body": "You pay per visit."
       },
       {
-        question: "Which services can I get as a walk-in?",
-        answer:
-          "Family medicine visits, lab work, exams, infection treatment and more.",
+        "title": "Care in Spanish",
+        "body": "Patiently and unhurried."
       },
+      {
+        "title": "Into the evening",
+        "body": "Monday to Sunday from 9 AM to 9 PM."
+      }
     ],
-    finalTitle: "We're open. Come whenever you need us.",
-    finalBody: "1101 Spencer Hwy Suite H, South Houston, TX 77587",
-  },
+    "stepsTitle": "Three steps and done",
+    "steps": [
+      {
+        "n": "1",
+        "title": "Register",
+        "body": "One minute at the counter."
+      },
+      {
+        "n": "2",
+        "title": "See the physician",
+        "body": "They listen, examine you and tell you what's next."
+      },
+      {
+        "n": "3",
+        "title": "Treatment",
+        "body": "You leave with a prescription or results, as the case may be."
+      }
+    ],
+    "faqTitle": "Frequently asked questions",
+    "faqs": [
+      {
+        "question": "Will you see me if I arrive unannounced?",
+        "answer": "Yes. That's how the clinic works: first come, first served, Monday to Sunday from 9 AM to 9 PM."
+      },
+      {
+        "question": "Do you ask for insurance at the door?",
+        "answer": "No. You can pay for your visit directly."
+      },
+      {
+        "question": "What kinds of visits are done on the spot?",
+        "answer": "Common illnesses, infections, lab tests, checkups and diabetes or hypertension follow-up."
+      }
+    ],
+    "finalTitle": "No turn needed, in South Houston.",
+    "finalBody": "1101 Spencer Hwy Suite H, South Houston, TX 77587"
+  }
 } as const;
 
 const BENEFIT_ICONS = [DoorOpen, Wallet, HeartHandshake, Clock];
