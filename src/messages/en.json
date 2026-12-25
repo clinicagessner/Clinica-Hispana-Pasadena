@@ -50,7 +50,7 @@
   "Services": {
     "eyebrow": "Our services",
     "title": "A medical center with everything your family needs",
-    "subtitle": "A wide range of medical services with professional care in your language.",
+    "subtitle": "Medical services at Nueva Salud Pasadena, with professional care in your language.",
     "cta": "View all services",
     "featured": "Featured"
   },
@@ -91,7 +91,7 @@
   "Gynecology": {
     "eyebrow": "Women's health",
     "title": "Gynecology Consultation in Spanish",
-    "body": "We care for your health at every stage with comprehensive gynecological care, with the privacy and respect you deserve. Pap smears, checkups and guidance, all in your language.",
+    "body": "Pap smears, checkups and guidance at Nueva Salud Pasadena. Privacy and respect at every stage, on Spencer Hwy, South Houston and in your language.",
     "point1": "Pap smear and annual checkup",
     "point2": "Family planning and guidance",
     "point3": "Care for infections and discomfort",
@@ -107,7 +107,7 @@
   "Faq": {
     "eyebrow": "Frequently asked questions",
     "title": "We answer your questions",
-    "subtitle": "The things patients ask us most before their first visit."
+    "subtitle": "What people ask Nueva Salud Pasadena before a first visit."
   },
   "Location": {
     "eyebrow": "Visit us",
@@ -124,7 +124,7 @@
   "Contact": {
     "eyebrow": "Contact us",
     "title": "Book your visit or request information",
-    "subtitle": "Leave us your details and we'll get back to you as soon as possible. You can also call us directly.",
+    "subtitle": "Write to Nueva Salud Pasadena and we reply soon, or just call.",
     "nameLabel": "Full name",
     "namePlaceholder": "Your name",
     "phoneLabel": "Phone",
@@ -153,7 +153,7 @@
   "BlogPreview": {
     "eyebrow": "From the blog",
     "title": "Health guides for the Hispanic community",
-    "subtitle": "Clear information about your health and the clinic's services.",
+    "subtitle": "Health explained plainly by Nueva Salud Pasadena.",
     "cta": "View the full blog"
   },
   "Footer": {
@@ -166,7 +166,7 @@
     "privacy": "Privacy policy",
     "rights": "All rights reserved.",
     "developedBy": "Developed by",
-    "disclaimer": "The information on this site is educational and does not replace a medical consultation."
+    "disclaimer": "Educational content from Nueva Salud Pasadena; not a substitute for seeing a clinician."
   },
   "Floating": {
     "call": "Call",
@@ -184,7 +184,7 @@
   "ServiceDetail": {
     "backToServices": "Back to services",
     "ctaTitle": "Ready for your visit?",
-    "ctaBody": "Call or message us. We care for you in Spanish, with affordable pricing.",
+    "ctaBody": "Call or message Nueva Salud Pasadena: Spanish and fair prices on Spencer Hwy, South Houston.",
     "ctaCall": "Call now",
     "ctaContact": "Request information",
     "faqTitle": "Frequently asked questions",
@@ -223,7 +223,7 @@
   "MensHealth": {
     "eyebrow": "Men's health",
     "title": "Men's Health Exams in Spanish",
-    "body": "We care for your health with key men's exams: prostate antigen (PSA), testosterone and a general checkup, with results explained in your language.",
+    "body": "PSA, testosterone and a general checkup at Nueva Salud Pasadena. Results explained in your language, on Spencer Hwy, South Houston.",
     "cta": "See the service",
     "cond1": "Prostate antigen (PSA)",
     "cond2": "Testosterone level",
@@ -242,6 +242,6 @@
     "reviewedBy": "Reviewed by the medical team at Clínica Hispana Nueva Salud Pasadena",
     "published": "Published {date}",
     "updated": "Last reviewed: {date}",
-    "disclaimer": "General health information. It does not replace a visit with a clinician; if you have symptoms, walk in or call the clinic."
+    "disclaimer": "Health information from Nueva Salud Pasadena, not a diagnosis. Symptoms? Come to Spencer Hwy, South Houston or call."
   }
 }
