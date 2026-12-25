@@ -95,7 +95,7 @@ const COPY = {
     "benefitsTitle": "Made for your schedule",
     "benefits": [
       {
-        "title": "Free arrival",
+        "title": "Just walk in",
         "body": "No calls, no apps."
       },
       {
