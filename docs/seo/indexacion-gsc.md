@@ -40,8 +40,6 @@ Español antes que inglés y, a igualdad, más impresiones primero. Las indexada
 - [ ] https://www.clinicahispanans4.com/services/examenes-sangre  — cambiada 2026-12-25
 - [ ] https://www.clinicahispanans4.com/services/ginecologia  — cambiada 2026-12-25
 
-## Tanda 110 — cambios del 2026-12-25 (walk-in en inglés)
-
 ## Tanda 111
 
 - [ ] https://www.clinicahispanans4.com/services/tiroides  — cambiada 2026-12-25 · rastreada 2026-09-18 · indexada · pedida 2026-12-06 · 96 impr.
