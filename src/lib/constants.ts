@@ -357,9 +357,9 @@ export const SERVICES: Service[] = [
     title: "Control de Diabetes, Hipertensión y Colesterol",
     titleEn: "Diabetes, Hypertension & Cholesterol Care",
     shortDescription:
-      "Exámenes y control de diabetes, presión alta y dislipidemias (colesterol y triglicéridos), con seguimiento cercano.",
+      "Control de diabetes, hipertensión y dislipidemias en Spencer Hwy, South Houston. Laboratorio y seguimiento. Consulta sin cita y sin complicaciones.",
     shortDescriptionEn:
-      "Testing and management of diabetes, high blood pressure and dyslipidemia (cholesterol and triglycerides), with close follow-up.",
+      "Diabetes, hypertension and dyslipidemia management on Spencer Hwy, South Houston. Lab work and follow-up. Visits without appointments or hassle.",
     description:
       "Control de diabetes, hipertensión y dislipidemias en Spencer Hwy, South Houston. Laboratorio y seguimiento. Consulta sin cita y sin complicaciones.",
     descriptionEn:
@@ -460,9 +460,9 @@ ${AREAS_EN}`,
     title: "Doctor para la Tiroides: Exámenes y Tratamiento",
     titleEn: "Thyroid Doctor: Testing & Treatment",
     shortDescription:
-      "Diagnóstico y tratamiento de enfermedades de la tiroides (hipotiroidismo e hipertiroidismo) con seguimiento en español.",
+      "Doctor para la tiroides en Pasadena, TX: pruebas TSH, T3 y T4, diagnóstico y tratamiento de hipotiroidismo e hipertiroidismo. En español, sin cita.",
     shortDescriptionEn:
-      "Diagnosis and treatment of thyroid conditions (hypothyroidism and hyperthyroidism) with follow-up in Spanish.",
+      "Thyroid doctor in Pasadena, TX: TSH, T3 and T4 tests, diagnosis and treatment of hypo- and hyperthyroidism. In Spanish, walk-ins welcome.",
     description:
       "Doctor para la tiroides en Pasadena, TX: pruebas TSH, T3 y T4, diagnóstico y tratamiento de hipotiroidismo e hipertiroidismo. En español, sin cita.",
     descriptionEn:
@@ -565,9 +565,9 @@ ${AREAS_EN}`,
     title: "Exámenes y Tratamiento de Alergias",
     titleEn: "Allergy Testing & Treatment",
     shortDescription:
-      "Evaluación y tratamiento de alergias estacionales, respiratorias y de la piel, con atención en español.",
+      "Exámenes y tratamiento de alergias en Spencer Hwy, South Houston. Diagnóstico y manejo.",
     shortDescriptionEn:
-      "Evaluation and treatment of seasonal, respiratory and skin allergies, with care in Spanish.",
+      "Allergy testing and treatment on Spencer Hwy, South Houston. Diagnosis and management.",
     description:
       "Exámenes y tratamiento de alergias en Spencer Hwy, South Houston. Diagnóstico y manejo.",
     descriptionEn:
@@ -668,9 +668,9 @@ ${AREAS_EN}`,
     title: "Pruebas de Flu y COVID y Enfermedades Respiratorias",
     titleEn: "Flu & COVID Testing and Respiratory Illness Care",
     shortDescription:
-      "Pruebas de detección de influenza (flu) y COVID, y tratamiento de gripe, tos y enfermedades respiratorias.",
+      "Pruebas de flu y COVID y tratamiento de enfermedades respiratorias en Spencer Hwy, South Houston. Sin cita previa.",
     shortDescriptionEn:
-      "Influenza (flu) and COVID detection testing, plus treatment of flu, cough and respiratory illnesses.",
+      "Flu and COVID testing and respiratory illness treatment on Spencer Hwy, South Houston. Walk-ins welcome.",
     description:
       "Pruebas de flu y COVID y tratamiento de enfermedades respiratorias en Spencer Hwy, South Houston. Sin cita previa.",
     descriptionEn:
@@ -771,9 +771,9 @@ ${AREAS_EN}`,
     title: "Chequeos Físicos Escolares y Deportivos",
     titleEn: "School & Sports Physical Exams",
     shortDescription:
-      "Exámenes físicos para la escuela y los deportes, rápidos y con los formularios completados.",
+      "Chequeos físicos escolares y deportivos en Spencer Hwy, South Houston. Rápidos. Consulta sin cita y sin complicaciones.",
     shortDescriptionEn:
-      "Physical exams for school and sports, fast and with the forms completed.",
+      "School and sports physical exams on Spencer Hwy, South Houston. Fast. Visits without appointments or hassle.",
     description:
       "Chequeos físicos escolares y deportivos en Spencer Hwy, South Houston. Rápidos. Consulta sin cita y sin complicaciones.",
     descriptionEn:
@@ -1009,9 +1009,9 @@ ${AREAS_EN}`,
     title: "Examen y Diagnóstico de Embarazo",
     titleEn: "Pregnancy Testing & Confirmation",
     shortDescription:
-      "Pruebas de embarazo confiables y orientación sobre tus siguientes pasos, en español.",
+      "Examen y diagnóstico de embarazo en Spencer Hwy, South Houston. Pruebas confiables y orientación. Servicio en español a precios que sí se pueden pagar.",
     shortDescriptionEn:
-      "Reliable pregnancy tests and guidance on your next steps, in Spanish.",
+      "Pregnancy testing and confirmation on Spencer Hwy, South Houston. Reliable tests and guidance. Service in Spanish at prices you can actually afford.",
     description:
       "Examen y diagnóstico de embarazo en Spencer Hwy, South Houston. Pruebas confiables y orientación. Servicio en español a precios que sí se pueden pagar.",
     descriptionEn:
@@ -1112,9 +1112,9 @@ ${AREAS_EN}`,
     title: "Tratamientos Anticonceptivos",
     titleEn: "Contraceptive Methods",
     shortDescription:
-      "Orientación y métodos anticonceptivos (pastillas, inyección y más) para decidir con información, en español.",
+      "Tratamientos anticonceptivos en Spencer Hwy, South Houston: orientación, pastillas e inyección. Servicio en español a precios que sí se pueden pagar.",
     shortDescriptionEn:
-      "Guidance and contraceptive methods (pills, injection and more) to decide with clear information, in Spanish.",
+      "Contraceptive methods on Spencer Hwy, South Houston: guidance, pills and injection. Service in Spanish at prices you can actually afford.",
     description:
       "Tratamientos anticonceptivos en Spencer Hwy, South Houston: orientación, pastillas e inyección. Servicio en español a precios que sí se pueden pagar.",
     descriptionEn:
@@ -1215,9 +1215,9 @@ ${AREAS_EN}`,
     title: "Extracción de Implantes Subdérmicos",
     titleEn: "Subdermal Implant Removal",
     shortDescription:
-      "Retiro seguro de implantes anticonceptivos subdérmicos del brazo, por personal capacitado.",
+      "Extracción de implantes subdérmicos en Spencer Hwy, South Houston, procedimiento seguro. Servicio en español a precios que sí se pueden pagar.",
     shortDescriptionEn:
-      "Safe removal of subdermal arm contraceptive implants by trained staff.",
+      "Subdermal implant removal on Spencer Hwy, South Houston, a safe procedure. Service in Spanish at prices you can actually afford.",
     description:
       "Extracción de implantes subdérmicos en Spencer Hwy, South Houston, procedimiento seguro. Servicio en español a precios que sí se pueden pagar.",
     descriptionEn:
@@ -1319,9 +1319,9 @@ ${AREAS_EN}`,
     title: "Exámenes del Hombre: PSA y Perfil Hormonal",
     titleEn: "Men's Health Exams: PSA & Hormone Profile",
     shortDescription:
-      "Exámenes de salud del hombre: antígeno prostático (PSA), perfil hormonal y chequeo general, en español.",
+      "Exámenes del hombre en Pasadena, TX: PSA de próstata, perfil hormonal y chequeo general. Laboratorio y atención en español.",
     shortDescriptionEn:
-      "Men's health exams: prostate antigen (PSA), hormone profile and general checkup, in Spanish.",
+      "Men's health exams on Spencer Hwy, South Houston: prostate PSA, hormone profile and general checkup. Lab work and care.",
     description:
       "Exámenes del hombre en Pasadena, TX: PSA de próstata, perfil hormonal y chequeo general. Laboratorio y atención en español.",
     descriptionEn:
@@ -1423,9 +1423,9 @@ ${AREAS_EN}`,
     title: "Análisis y Exámenes de Sangre | Laboratorio",
     titleEn: "Blood Tests & Blood Work | Lab",
     shortDescription:
-      "Análisis de sangre completos con resultados rápidos e interpretación en español, sin cita previa.",
+      "Exámenes de sangre en Spencer Hwy, South Houston: biometría, química, glucosa, colesterol y más. Resultados.",
     shortDescriptionEn:
-      "Complete blood work with fast results and results explained in Spanish, no appointment needed.",
+      "Blood tests on Spencer Hwy, South Houston: CBC, chemistry, glucose, cholesterol and more. Results. Service in Spanish at prices you can actually afford.",
     description:
       "Exámenes de sangre en Spencer Hwy, South Houston: biometría, química, glucosa, colesterol y más. Resultados.",
     descriptionEn:
@@ -1674,9 +1674,9 @@ ${AREAS_EN}`,
     title: "Exámenes de Heces Fecales",
     titleEn: "Stool Tests",
     shortDescription:
-      "Análisis de heces fecales para detectar infecciones y problemas digestivos, en español.",
+      "Exámenes de heces fecales en Spencer Hwy, South Houston. Detección de parásitos e infecciones.",
     shortDescriptionEn:
-      "Stool analysis to detect infections and digestive problems, in Spanish.",
+      "Stool tests on Spencer Hwy, South Houston. Detection of parasites and infections.",
     description:
       "Exámenes de heces fecales en Spencer Hwy, South Houston. Detección de parásitos e infecciones.",
     descriptionEn:
@@ -1785,9 +1785,9 @@ ${AREAS_EN}`,
     title: "Prueba de Estreptococo (Strep Test)",
     titleEn: "Strep Test",
     shortDescription:
-      "Prueba rápida de estreptococo (strep) para el dolor de garganta, con resultado el mismo día.",
+      "Prueba de estreptococo (strep test) en Spencer Hwy, South Houston. Resultado rápido y tratamiento. Consulta sin cita y sin complicaciones.",
     shortDescriptionEn:
-      "Rapid strep test for sore throat, with same-day result.",
+      "Strep test on Spencer Hwy, South Houston. Fast result and treatment. Visits without appointments or hassle.",
     description:
       "Prueba de estreptococo (strep test) en Spencer Hwy, South Houston. Resultado rápido y tratamiento. Consulta sin cita y sin complicaciones.",
     descriptionEn:
@@ -1888,9 +1888,9 @@ ${AREAS_EN}`,
     title: "Examen de Tuberculosis (TB)",
     titleEn: "Tuberculosis (TB) Test",
     shortDescription:
-      "Prueba de tuberculosis (PPD) para trabajo, escuela o trámites, con lectura en español.",
+      "Examen de tuberculosis (TB/PPD) en Spencer Hwy, South Houston. Para trabajo y escuela.",
     shortDescriptionEn:
-      "Tuberculosis (PPD) test for work, school or paperwork, with reading in Spanish.",
+      "Tuberculosis (TB/PPD) test on Spencer Hwy, South Houston. For work and school.",
     description:
       "Examen de tuberculosis (TB/PPD) en Spencer Hwy, South Houston. Para trabajo y escuela.",
     descriptionEn:
@@ -1991,9 +1991,9 @@ ${AREAS_EN}`,
     title: "Pruebas de Enfermedades de Transmisión Sexual (STD)",
     titleEn: "Sexually Transmitted Disease (STD) Testing",
     shortDescription:
-      "Pruebas de enfermedades de transmisión sexual confidenciales y sin juicios, con tratamiento.",
+      "Pruebas de ETS/STD confidenciales en Spencer Hwy, South Houston. Resultados y tratamiento. Servicio en español a precios que sí se pueden pagar.",
     shortDescriptionEn:
-      "Confidential, judgment-free sexually transmitted disease testing, with treatment.",
+      "Confidential STD testing on Spencer Hwy, South Houston. Results and treatment. Service in Spanish at prices you can actually afford.",
     description:
       "Pruebas de ETS/STD confidenciales en Spencer Hwy, South Houston. Resultados y tratamiento. Servicio en español a precios que sí se pueden pagar.",
     descriptionEn:
@@ -2094,9 +2094,9 @@ ${AREAS_EN}`,
     title: "Exámenes de Alcohol y Drogas",
     titleEn: "Alcohol & Drug Testing",
     shortDescription:
-      "Pruebas de alcohol y drogas para trabajo y trámites, rápidas y con documentación.",
+      "Exámenes de alcohol y drogas en Spencer Hwy, South Houston. Para empleo y trámites. Consulta sin cita y sin complicaciones.",
     shortDescriptionEn:
-      "Alcohol and drug testing for work and paperwork, fast and with documentation.",
+      "Alcohol and drug testing on Spencer Hwy, South Houston. For employment and paperwork. Visits without appointments or hassle.",
     description:
       "Exámenes de alcohol y drogas en Spencer Hwy, South Houston. Para empleo y trámites. Consulta sin cita y sin complicaciones.",
     descriptionEn:
@@ -2197,9 +2197,9 @@ ${AREAS_EN}`,
     title: "Electrocardiograma (EKG)",
     titleEn: "Electrocardiogram (EKG)",
     shortDescription:
-      "Electrocardiograma (EKG) rápido y sin dolor para evaluar la salud de tu corazón, en español.",
+      "Electrocardiograma EKG en Spencer Hwy, South Houston, rápido y sin dolor. Resultados y atención. Servicio en español a precios que sí se pueden pagar.",
     shortDescriptionEn:
-      "Fast, painless electrocardiogram (EKG) to evaluate your heart health, in Spanish.",
+      "Electrocardiogram EKG on Spencer Hwy, South Houston, fast and painless. Results and care. Service in Spanish at prices you can actually afford.",
     description:
       "Electrocardiograma EKG en Spencer Hwy, South Houston, rápido y sin dolor. Resultados y atención. Servicio en español a precios que sí se pueden pagar.",
     descriptionEn:
@@ -2300,9 +2300,9 @@ ${AREAS_EN}`,
     title: "Ultrasonido y Ecografía",
     titleEn: "Ultrasound & Sonography",
     shortDescription:
-      "Ultrasonidos diagnósticos y de embarazo con equipo moderno y atención en español.",
+      "Ultrasonido y ecografía en Spencer Hwy, South Houston: abdominal, pélvico y de embarazo. Consulta sin cita y sin complicaciones.",
     shortDescriptionEn:
-      "Diagnostic and pregnancy ultrasounds with modern equipment and care in Spanish.",
+      "Ultrasound and sonography on Spencer Hwy, South Houston: abdominal, pelvic and pregnancy. Visits without appointments or hassle.",
     description:
       "Ultrasonido y ecografía en Spencer Hwy, South Houston: abdominal, pélvico y de embarazo. Consulta sin cita y sin complicaciones.",
     descriptionEn:
@@ -2414,9 +2414,9 @@ ${AREAS_EN}`,
     title: "Examen Físico DOT en Español - Licencia CDL",
     titleEn: "DOT Physical Exam - CDL License",
     shortDescription:
-      "Examen físico DOT para conductores comerciales (CDL), con certificado el mismo día.",
+      "Examen físico DOT en Spencer Hwy, South Houston para licencia CDL, certificado el mismo día.",
     shortDescriptionEn:
-      "DOT physical exam for commercial drivers (CDL), with same-day certificate.",
+      "DOT physical exam on Spencer Hwy, South Houston for CDL license, same-day certificate.",
     description:
       "Examen físico DOT en Spencer Hwy, South Houston para licencia CDL, certificado el mismo día.",
     descriptionEn:
@@ -2527,9 +2527,9 @@ ${AREAS_EN}`,
     title: "Examen Médico de Inmigración I-693",
     titleEn: "Immigration Medical Exam I-693",
     shortDescription:
-      "Examen médico de inmigración con médico autorizado por USCIS y el Formulario I-693 sellado.",
+      "Examen médico de inmigración I-693 en Spencer Hwy, South Houston con médico autorizado por USCIS. Vacunas y formulario sellado.",
     shortDescriptionEn:
-      "Immigration medical exam with a USCIS-authorized physician and the sealed Form I-693.",
+      "I-693 immigration medical exam on Spencer Hwy, South Houston with a USCIS-authorized physician. Vaccines and sealed form.",
     description:
       "Examen médico de inmigración I-693 en Spencer Hwy, South Houston con médico autorizado por USCIS. Vacunas y formulario sellado.",
     descriptionEn:
@@ -2638,9 +2638,9 @@ ${AREAS_EN}`,
     title: "Vacunas contra la Influenza y Toxoide Tetánico",
     titleEn: "Flu and Tetanus (Tdap) Vaccines",
     shortDescription:
-      "Vacuna contra la influenza (flu) y toxoide tetánico, aplicadas por personal médico, en español.",
+      "Vacunas de flu y toxoide tetánico en Spencer Hwy, South Houston. Aplicación por personal médico.",
     shortDescriptionEn:
-      "Influenza (flu) vaccine and tetanus toxoid, administered by medical staff, in Spanish.",
+      "Flu and tetanus vaccines on Spencer Hwy, South Houston. Administered by medical staff.",
     description:
       "Vacunas de flu y toxoide tetánico en Spencer Hwy, South Houston. Aplicación por personal médico.",
     descriptionEn:
@@ -2742,9 +2742,9 @@ ${AREAS_EN}`,
     seoTitle: "Suero de Vitamina B12 en Pasadena, TX: Cuánto Dura",
     titleEn: "Vitamin B12 IV Therapy",
     shortDescription:
-      "Suero intravenoso de vitamina B12, aplicado por personal médico.",
+      "Suero de vitamina B12 (terapia IV) en Pasadena, TX: la infusión dura de 30 a 60 minutos, con evaluación previa por personal médico. Sin cita y en español.",
     shortDescriptionEn:
-      "Intravenous vitamin B12 drip, administered by medical staff.",
+      "Vitamin B12 IV therapy on Spencer Hwy, South Houston. Service in Spanish at prices you can actually afford.",
     description:
       "Suero de vitamina B12 (terapia IV) en Pasadena, TX: la infusión dura de 30 a 60 minutos, con evaluación previa por personal médico. Sin cita y en español.",
     descriptionEn:
@@ -2845,9 +2845,9 @@ ${AREAS_EN}`,
     title: "Suturas de Heridas",
     titleEn: "Wound Suturing",
     shortDescription:
-      "Suturas (puntos) para cerrar heridas de forma segura, sin cita previa y en español.",
+      "Suturas de heridas en Spencer Hwy, South Houston. Cierre de cortes y heridas. Consulta sin cita y sin complicaciones.",
     shortDescriptionEn:
-      "Sutures (stitches) to close wounds safely, walk-ins welcome and in Spanish.",
+      "Wound suturing on Spencer Hwy, South Houston. Closing cuts and wounds. Visits without appointments or hassle.",
     description:
       "Suturas de heridas en Spencer Hwy, South Houston. Cierre de cortes y heridas. Consulta sin cita y sin complicaciones.",
     descriptionEn:
@@ -2948,9 +2948,9 @@ ${AREAS_EN}`,
     title: "Cura y Curación de Heridas",
     titleEn: "Wound Care",
     shortDescription:
-      "Limpieza, curación y cambio de vendajes de heridas para una buena cicatrización, en español.",
+      "Cura y curación de heridas en Spencer Hwy, South Houston. Limpieza y vendajes. Consulta sin cita y sin complicaciones.",
     shortDescriptionEn:
-      "Cleaning, wound care and dressing changes for proper healing, in Spanish.",
+      "Wound care on Spencer Hwy, South Houston. Cleaning and dressings. Visits without appointments or hassle.",
     description:
       "Cura y curación de heridas en Spencer Hwy, South Houston. Limpieza y vendajes. Consulta sin cita y sin complicaciones.",
     descriptionEn:
@@ -3051,9 +3051,9 @@ ${AREAS_EN}`,
     title: "Cirugías Menores",
     titleEn: "Minor Surgery",
     shortDescription:
-      "Procedimientos de cirugía menor ambulatoria (lunares, quistes, lipomas) con anestesia local.",
+      "Cirugías menores en Spencer Hwy, South Houston: lunares, quistes y lipomas. Procedimiento ambulatorio.",
     shortDescriptionEn:
-      "Minor outpatient surgical procedures (moles, cysts, lipomas) with local anesthesia.",
+      "Minor surgery on Spencer Hwy, South Houston: moles, cysts and lipomas. Outpatient procedure.",
     description:
       "Cirugías menores en Spencer Hwy, South Houston: lunares, quistes y lipomas. Procedimiento ambulatorio.",
     descriptionEn:
@@ -3154,9 +3154,9 @@ ${AREAS_EN}`,
     title: "Drenaje de Abscesos",
     titleEn: "Abscess Drainage",
     shortDescription:
-      "Drenaje de abscesos e infecciones de piel para aliviar el dolor y favorecer la curación.",
+      "Drenaje de abscesos en Spencer Hwy, South Houston. Tratamiento de infecciones de piel. Consulta sin cita y sin complicaciones.",
     shortDescriptionEn:
-      "Drainage of abscesses and skin infections to relieve pain and promote healing.",
+      "Abscess drainage on Spencer Hwy, South Houston. Treatment of skin infections. Visits without appointments or hassle.",
     description:
       "Drenaje de abscesos en Spencer Hwy, South Houston. Tratamiento de infecciones de piel. Consulta sin cita y sin complicaciones.",
     descriptionEn:
@@ -3257,9 +3257,9 @@ ${AREAS_EN}`,
     title: "Extracción de Uñas Encarnadas",
     titleEn: "Ingrown Toenail Removal",
     shortDescription:
-      "Tratamiento de uñas encarnadas para aliviar el dolor y prevenir infecciones, en español.",
+      "Extracción de uñas encarnadas en Spencer Hwy, South Houston. Procedimiento con anestesia local. Servicio en español a precios que sí se pueden pagar.",
     shortDescriptionEn:
-      "Ingrown toenail treatment to relieve pain and prevent infection, in Spanish.",
+      "Ingrown toenail removal on Spencer Hwy, South Houston. Procedure with local anesthesia. Service in Spanish at prices you can actually afford.",
     description:
       "Extracción de uñas encarnadas en Spencer Hwy, South Houston. Procedimiento con anestesia local. Servicio en español a precios que sí se pueden pagar.",
     descriptionEn:
