@@ -13,18 +13,18 @@ Español antes que inglés y, a igualdad, más impresiones primero. Las indexada
 26 no indexadas pedidas hace menos de 14 días quedan fuera hasta que se cumpla el plazo (la primera vuelve el 2026-12-26).
 <!-- /tandas:auto -->
 
-## Tanda 98 — cambios del 2026-12-25 (LinkedIn de empresa en el pie y sameAs)  📨 ENVIADA 25/12/2026
+## Tanda 98 — cambios del 2026-12-25 (LinkedIn de empresa en el pie y sameAs)  📨 ENVIADA 25/12/2026  ✅ PEDIDA 25/12/2026
 
-- [ ] https://www.clinicahispanans4.com/blog/mareo-al-levantarse-presion-baja-pasadena  — post nuevo 2026-12-25 (blog semanal)
-- [ ] https://www.clinicahispanans4.com/en/blog/mareo-al-levantarse-presion-baja-pasadena  — post nuevo 2026-12-25 (blog semanal)
-- [ ] https://www.clinicahispanans4.com/  — cambiada 2026-12-25
-- [ ] https://www.clinicahispanans4.com/en  — cambiada 2026-12-25
-- [ ] https://www.clinicahispanans4.com/promociones  — cambiada 2026-12-25
-- [ ] https://www.clinicahispanans4.com/en/promociones  — cambiada 2026-12-25
-- [ ] https://www.clinicahispanans4.com/services/condiciones-cronicas  — cambiada 2026-12-25
-- [ ] https://www.clinicahispanans4.com/services/alergias  — cambiada 2026-12-25
-- [ ] https://www.clinicahispanans4.com/en/services/alergias  — cambiada 2026-12-25
-- [ ] https://www.clinicahispanans4.com/services/farmacia  — cambiada 2026-12-25
+- [x] https://www.clinicahispanans4.com/blog/mareo-al-levantarse-presion-baja-pasadena  — post nuevo 2026-12-25 (blog semanal)
+- [x] https://www.clinicahispanans4.com/en/blog/mareo-al-levantarse-presion-baja-pasadena  — post nuevo 2026-12-25 (blog semanal)
+- [x] https://www.clinicahispanans4.com/  — cambiada 2026-12-25
+- [x] https://www.clinicahispanans4.com/en  — cambiada 2026-12-25
+- [x] https://www.clinicahispanans4.com/promociones  — cambiada 2026-12-25
+- [x] https://www.clinicahispanans4.com/en/promociones  — cambiada 2026-12-25
+- [x] https://www.clinicahispanans4.com/services/condiciones-cronicas  — cambiada 2026-12-25
+- [x] https://www.clinicahispanans4.com/services/alergias  — cambiada 2026-12-25
+- [x] https://www.clinicahispanans4.com/en/services/alergias  — cambiada 2026-12-25
+- [x] https://www.clinicahispanans4.com/services/farmacia  — cambiada 2026-12-25
 
 ## Tanda 101 — cambios del 2026-12-24 (títulos y metas propios, FAQ de portada y textos por orden de Randy)
 
