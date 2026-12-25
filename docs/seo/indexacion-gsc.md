@@ -40,7 +40,12 @@ Español antes que inglés y, a igualdad, más impresiones primero. Las indexada
 - [ ] https://www.clinicahispanans4.com/services/examenes-sangre  — cambiada 2026-12-25
 - [ ] https://www.clinicahispanans4.com/services/ginecologia  — cambiada 2026-12-25
 
-## Tanda 111
+## Tanda 118 — cambios del 2026-12-25 (texto propio en cada promoción)
+
+- [ ] https://www.clinicahispanans4.com/promociones  — cambiada 2026-12-25
+- [ ] https://www.clinicahispanans4.com/en/promociones  — cambiada 2026-12-25
+
+## Tanda 119
 
 - [ ] https://www.clinicahispanans4.com/services/tiroides  — cambiada 2026-12-25 · rastreada 2026-09-18 · indexada · pedida 2026-12-06 · 96 impr.
 - [ ] https://www.clinicahispanans4.com/services/extraccion-implantes  — cambiada 2026-12-25 · rastreada 2026-07-10 · indexada · pedida 2026-12-17 · 66 impr.
@@ -53,7 +58,7 @@ Español antes que inglés y, a igualdad, más impresiones primero. Las indexada
 - [ ] https://www.clinicahispanans4.com/services/examen-heces  — cambiada 2026-12-25 · rastreada 2026-07-08 · indexada · pedida 2026-12-20 · 14 impr.
 - [ ] https://www.clinicahispanans4.com/services/cirugias-menores  — cambiada 2026-12-25 · rastreada 2026-06-25 · indexada · pedida 2026-12-23 · 11 impr.
 
-## Tanda 112
+## Tanda 120
 
 - [ ] https://www.clinicahispanans4.com/services/anticonceptivos  — cambiada 2026-12-25 · rastreada 2026-07-05 · indexada · pedida 2026-12-20 · 7 impr.
 - [ ] https://www.clinicahispanans4.com/services/curacion-heridas  — cambiada 2026-12-25 · rastreada 2026-07-08 · indexada · pedida 2026-12-17 · 7 impr.
@@ -66,7 +71,7 @@ Español antes que inglés y, a igualdad, más impresiones primero. Las indexada
 - [ ] https://www.clinicahispanans4.com/services/prueba-strep  — cambiada 2026-12-25 · rastreada 2026-07-08 · indexada · pedida 2026-11-29 · 2 impr.
 - [ ] https://www.clinicahispanans4.com/services/prueba-embarazo  — cambiada 2026-12-25 · rastreada 2026-07-10 · indexada · pedida 2026-12-17 · 1 impr.
 
-## Tanda 113
+## Tanda 121
 
 - [ ] https://www.clinicahispanans4.com/services/unas-encarnadas  — cambiada 2026-12-25 · rastreada 2026-09-11 · indexada · pedida 2026-11-30 · 1 impr.
 - [ ] https://www.clinicahispanans4.com/en/services/cirugias-menores  — cambiada 2026-12-25 · rastreada 2026-07-17 · rastreada sin indexar · pedida 2026-11-19 · 12 impr.
@@ -79,7 +84,7 @@ Español antes que inglés y, a igualdad, más impresiones primero. Las indexada
 - [ ] https://www.clinicahispanans4.com/en/services/enfermedades-transmision-sexual  — cambiada 2026-12-25 · rastreada 2026-07-10 · indexada · pedida 2026-12-23 · 4 impr.
 - [ ] https://www.clinicahispanans4.com/en/services/ultrasonido  — cambiada 2026-12-25 · rastreada 2026-07-08 · indexada · pedida 2026-12-14 · 4 impr.
 
-## Tanda 114
+## Tanda 122
 
 - [ ] https://www.clinicahispanans4.com/en/services/farmacia  — cambiada 2026-12-25 · rastreada 2026-07-14 · indexada · pedida 2026-12-12 · 3 impr.
 - [ ] https://www.clinicahispanans4.com/en/services/prueba-tuberculosis  — cambiada 2026-12-25 · rastreada 2026-07-16 · indexada · pedida 2026-12-23 · 3 impr.
@@ -92,7 +97,7 @@ Español antes que inglés y, a igualdad, más impresiones primero. Las indexada
 - [ ] https://www.clinicahispanans4.com/en/services/prueba-embarazo  — cambiada 2026-12-25 · rastreada 2026-07-08 · indexada · pedida 2026-12-12 · 1 impr.
 - [ ] https://www.clinicahispanans4.com/en/services/anticonceptivos  — cambiada 2026-12-25 · rastreada 2026-07-10 · indexada · pedida 2026-12-23 · 0 impr.
 
-## Tanda 115
+## Tanda 123
 
 - [ ] https://www.clinicahispanans4.com/en/services/curacion-heridas  — cambiada 2026-12-25 · rastreada 2026-07-13 · indexada · pedida 2026-12-09 · 0 impr.
 - [ ] https://www.clinicahispanans4.com/en/services/electrocardiograma  — cambiada 2026-12-25 · rastreada 2026-07-10 · indexada · pedida 2026-12-09 · 0 impr.
@@ -105,7 +110,7 @@ Español antes que inglés y, a igualdad, más impresiones primero. Las indexada
 - [ ] https://www.clinicahispanans4.com/blog/antivirales-gripe-consultar-primeros-dias  — cambiada 2026-10-09 · sin datos de inspección · pedida 2026-12-11 · 0 impr.
 - [ ] https://www.clinicahispanans4.com/blog/caminar-despues-de-comer-bajar-azucar-pasadena  — cambiada 2026-12-04 · sin datos de inspección · pedida 2026-12-04 · 0 impr.
 
-## Tanda 116
+## Tanda 124
 
 - [ ] https://www.clinicahispanans4.com/blog/chequeo-antes-de-buscar-embarazo-pasadena  — cambiada 2026-11-20 · sin datos de inspección · pedida 2026-12-11 · 0 impr.
 - [ ] https://www.clinicahispanans4.com/blog/chorro-debil-goteo-orinar-hombre-pasadena  — cambiada 2026-11-27 · sin datos de inspección · pedida 2026-11-29 · 0 impr.
@@ -118,7 +123,7 @@ Español antes que inglés y, a igualdad, más impresiones primero. Las indexada
 - [ ] https://www.clinicahispanans4.com/en/blog/salud-mujer-pasadena-servicios-ginecologia  — cambiada 2026-09-12 · rastreada 2026-09-28 · rastreada sin indexar · 5 impr.
 - [ ] https://www.clinicahispanans4.com/en/blog/antivirales-gripe-consultar-primeros-dias  — cambiada 2026-10-09 · sin datos de inspección · pedida 2026-12-11 · 0 impr.
 
-## Tanda 117
+## Tanda 125
 
 - [ ] https://www.clinicahispanans4.com/en/blog/caminar-despues-de-comer-bajar-azucar-pasadena  — cambiada 2026-12-04 · sin datos de inspección · pedida 2026-12-04 · 0 impr.
 - [ ] https://www.clinicahispanans4.com/en/blog/chequeo-antes-de-buscar-embarazo-pasadena  — cambiada 2026-11-20 · sin datos de inspección · pedida 2026-11-21 · 0 impr.
