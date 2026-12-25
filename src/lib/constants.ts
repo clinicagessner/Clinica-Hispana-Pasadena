@@ -361,9 +361,9 @@ export const SERVICES: Service[] = [
     shortDescriptionEn:
       "Testing and management of diabetes, high blood pressure and dyslipidemia (cholesterol and triglycerides), with close follow-up.",
     description:
-      "Control de diabetes, hipertensión y dislipidemias en Pasadena, TX. Laboratorio y seguimiento en español, con precios accesibles.",
+      "Control de diabetes, hipertensión y dislipidemias en Spencer Hwy, South Houston. Laboratorio y seguimiento. Consulta sin cita y sin complicaciones.",
     descriptionEn:
-      "Diabetes, hypertension and dyslipidemia management in Pasadena, TX. Lab work and follow-up in Spanish, with affordable pricing.",
+      "Diabetes, hypertension and dyslipidemia management on Spencer Hwy, South Houston. Lab work and follow-up. Visits without appointments or hassle.",
     keywords: [
       "control de diabetes pasadena",
       "doctor diabetes español pasadena",
@@ -569,9 +569,9 @@ ${AREAS_EN}`,
     shortDescriptionEn:
       "Evaluation and treatment of seasonal, respiratory and skin allergies, with care in Spanish.",
     description:
-      "Exámenes y tratamiento de alergias en Pasadena, TX. Diagnóstico y manejo en español, con precios accesibles.",
+      "Exámenes y tratamiento de alergias en Spencer Hwy, South Houston. Diagnóstico y manejo.",
     descriptionEn:
-      "Allergy testing and treatment in Pasadena, TX. Diagnosis and management in Spanish, with affordable pricing.",
+      "Allergy testing and treatment on Spencer Hwy, South Houston. Diagnosis and management.",
     keywords: [
       "alergias pasadena",
       "tratamiento de alergias pasadena",
@@ -672,9 +672,9 @@ ${AREAS_EN}`,
     shortDescriptionEn:
       "Influenza (flu) and COVID detection testing, plus treatment of flu, cough and respiratory illnesses.",
     description:
-      "Pruebas de flu y COVID y tratamiento de enfermedades respiratorias en Pasadena, TX. Sin cita previa, en español.",
+      "Pruebas de flu y COVID y tratamiento de enfermedades respiratorias en Spencer Hwy, South Houston. Sin cita previa.",
     descriptionEn:
-      "Flu and COVID testing and respiratory illness treatment in Pasadena, TX. Walk-ins welcome, in Spanish.",
+      "Flu and COVID testing and respiratory illness treatment on Spencer Hwy, South Houston. Walk-ins welcome.",
     keywords: [
       "prueba de covid pasadena",
       "prueba de flu pasadena",
@@ -775,9 +775,9 @@ ${AREAS_EN}`,
     shortDescriptionEn:
       "Physical exams for school and sports, fast and with the forms completed.",
     description:
-      "Chequeos físicos escolares y deportivos en Pasadena, TX. Rápidos, en español y con precios accesibles.",
+      "Chequeos físicos escolares y deportivos en Spencer Hwy, South Houston. Rápidos. Consulta sin cita y sin complicaciones.",
     descriptionEn:
-      "School and sports physical exams in Pasadena, TX. Fast, in Spanish, with affordable pricing.",
+      "School and sports physical exams on Spencer Hwy, South Houston. Fast. Visits without appointments or hassle.",
     keywords: [
       "examen fisico escolar pasadena",
       "physical para la escuela pasadena",
@@ -1013,9 +1013,9 @@ ${AREAS_EN}`,
     shortDescriptionEn:
       "Reliable pregnancy tests and guidance on your next steps, in Spanish.",
     description:
-      "Examen y diagnóstico de embarazo en Pasadena, TX. Pruebas confiables y orientación en español, con precios accesibles.",
+      "Examen y diagnóstico de embarazo en Spencer Hwy, South Houston. Pruebas confiables y orientación. Servicio en español a precios que sí se pueden pagar.",
     descriptionEn:
-      "Pregnancy testing and confirmation in Pasadena, TX. Reliable tests and guidance in Spanish, with affordable pricing.",
+      "Pregnancy testing and confirmation on Spencer Hwy, South Houston. Reliable tests and guidance. Service in Spanish at prices you can actually afford.",
     keywords: [
       "prueba de embarazo pasadena",
       "examen de embarazo pasadena",
@@ -1116,9 +1116,9 @@ ${AREAS_EN}`,
     shortDescriptionEn:
       "Guidance and contraceptive methods (pills, injection and more) to decide with clear information, in Spanish.",
     description:
-      "Tratamientos anticonceptivos en Pasadena, TX: orientación, pastillas e inyección. En español, con precios accesibles.",
+      "Tratamientos anticonceptivos en Spencer Hwy, South Houston: orientación, pastillas e inyección. Servicio en español a precios que sí se pueden pagar.",
     descriptionEn:
-      "Contraceptive methods in Pasadena, TX: guidance, pills and injection. In Spanish, with affordable pricing.",
+      "Contraceptive methods on Spencer Hwy, South Houston: guidance, pills and injection. Service in Spanish at prices you can actually afford.",
     keywords: [
       "anticonceptivos pasadena",
       "metodos anticonceptivos pasadena",
@@ -1219,9 +1219,9 @@ ${AREAS_EN}`,
     shortDescriptionEn:
       "Safe removal of subdermal arm contraceptive implants by trained staff.",
     description:
-      "Extracción de implantes subdérmicos en Pasadena, TX, procedimiento seguro y en español. Con precios accesibles.",
+      "Extracción de implantes subdérmicos en Spencer Hwy, South Houston, procedimiento seguro. Servicio en español a precios que sí se pueden pagar.",
     descriptionEn:
-      "Subdermal implant removal in Pasadena, TX, a safe procedure in Spanish. With affordable pricing.",
+      "Subdermal implant removal on Spencer Hwy, South Houston, a safe procedure. Service in Spanish at prices you can actually afford.",
     keywords: [
       "extraccion de implante subdermico pasadena",
       "quitar implante del brazo pasadena",
@@ -1325,7 +1325,7 @@ ${AREAS_EN}`,
     description:
       "Exámenes del hombre en Pasadena, TX: PSA de próstata, perfil hormonal y chequeo general. Laboratorio y atención en español.",
     descriptionEn:
-      "Men's health exams in Pasadena, TX: prostate PSA, hormone profile and general checkup. Lab work and care in Spanish.",
+      "Men's health exams on Spencer Hwy, South Houston: prostate PSA, hormone profile and general checkup. Lab work and care.",
     keywords: [
       "examen del hombre pasadena",
       "prueba psa pasadena",
@@ -1427,9 +1427,9 @@ ${AREAS_EN}`,
     shortDescriptionEn:
       "Complete blood work with fast results and results explained in Spanish, no appointment needed.",
     description:
-      "Exámenes de sangre en Pasadena, TX: biometría, química, glucosa, colesterol y más. Resultados en español, con precios accesibles.",
+      "Exámenes de sangre en Spencer Hwy, South Houston: biometría, química, glucosa, colesterol y más. Resultados.",
     descriptionEn:
-      "Blood tests in Pasadena, TX: CBC, chemistry, glucose, cholesterol and more. Results in Spanish, with affordable pricing.",
+      "Blood tests on Spencer Hwy, South Houston: CBC, chemistry, glucose, cholesterol and more. Results. Service in Spanish at prices you can actually afford.",
     keywords: [
       "examenes de sangre pasadena",
       "analisis de sangre pasadena",
@@ -1678,9 +1678,9 @@ ${AREAS_EN}`,
     shortDescriptionEn:
       "Stool analysis to detect infections and digestive problems, in Spanish.",
     description:
-      "Exámenes de heces fecales en Pasadena, TX. Detección de parásitos e infecciones, en español, con precios accesibles.",
+      "Exámenes de heces fecales en Spencer Hwy, South Houston. Detección de parásitos e infecciones.",
     descriptionEn:
-      "Stool tests in Pasadena, TX. Detection of parasites and infections, in Spanish, with affordable pricing.",
+      "Stool tests on Spencer Hwy, South Houston. Detection of parasites and infections.",
     keywords: [
       "examen de heces pasadena",
       "analisis de heces fecales pasadena",
@@ -1789,9 +1789,9 @@ ${AREAS_EN}`,
     shortDescriptionEn:
       "Rapid strep test for sore throat, with same-day result.",
     description:
-      "Prueba de estreptococo (strep test) en Pasadena, TX. Resultado rápido y tratamiento en español, con precios accesibles.",
+      "Prueba de estreptococo (strep test) en Spencer Hwy, South Houston. Resultado rápido y tratamiento. Consulta sin cita y sin complicaciones.",
     descriptionEn:
-      "Strep test in Pasadena, TX. Fast result and treatment in Spanish, with affordable pricing.",
+      "Strep test on Spencer Hwy, South Houston. Fast result and treatment. Visits without appointments or hassle.",
     keywords: [
       "prueba de estreptococo pasadena",
       "strep test pasadena",
@@ -1892,9 +1892,9 @@ ${AREAS_EN}`,
     shortDescriptionEn:
       "Tuberculosis (PPD) test for work, school or paperwork, with reading in Spanish.",
     description:
-      "Examen de tuberculosis (TB/PPD) en Pasadena, TX. Para trabajo y escuela, en español, con precios accesibles.",
+      "Examen de tuberculosis (TB/PPD) en Spencer Hwy, South Houston. Para trabajo y escuela.",
     descriptionEn:
-      "Tuberculosis (TB/PPD) test in Pasadena, TX. For work and school, in Spanish, with affordable pricing.",
+      "Tuberculosis (TB/PPD) test on Spencer Hwy, South Houston. For work and school.",
     keywords: [
       "examen de tuberculosis pasadena",
       "prueba ppd pasadena",
@@ -1995,9 +1995,9 @@ ${AREAS_EN}`,
     shortDescriptionEn:
       "Confidential, judgment-free sexually transmitted disease testing, with treatment.",
     description:
-      "Pruebas de ETS/STD confidenciales en Pasadena, TX. Resultados y tratamiento en español, con precios accesibles.",
+      "Pruebas de ETS/STD confidenciales en Spencer Hwy, South Houston. Resultados y tratamiento. Servicio en español a precios que sí se pueden pagar.",
     descriptionEn:
-      "Confidential STD testing in Pasadena, TX. Results and treatment in Spanish, with affordable pricing.",
+      "Confidential STD testing on Spencer Hwy, South Houston. Results and treatment. Service in Spanish at prices you can actually afford.",
     keywords: [
       "prueba std pasadena",
       "examen de transmision sexual pasadena",
@@ -2098,9 +2098,9 @@ ${AREAS_EN}`,
     shortDescriptionEn:
       "Alcohol and drug testing for work and paperwork, fast and with documentation.",
     description:
-      "Exámenes de alcohol y drogas en Pasadena, TX. Para empleo y trámites, en español, con precios accesibles.",
+      "Exámenes de alcohol y drogas en Spencer Hwy, South Houston. Para empleo y trámites. Consulta sin cita y sin complicaciones.",
     descriptionEn:
-      "Alcohol and drug testing in Pasadena, TX. For employment and paperwork, in Spanish, with affordable pricing.",
+      "Alcohol and drug testing on Spencer Hwy, South Houston. For employment and paperwork. Visits without appointments or hassle.",
     keywords: [
       "examen de drogas pasadena",
       "prueba de alcohol y drogas pasadena",
@@ -2201,9 +2201,9 @@ ${AREAS_EN}`,
     shortDescriptionEn:
       "Fast, painless electrocardiogram (EKG) to evaluate your heart health, in Spanish.",
     description:
-      "Electrocardiograma EKG en Pasadena, TX, rápido y sin dolor. Resultados y atención en español, con precios accesibles.",
+      "Electrocardiograma EKG en Spencer Hwy, South Houston, rápido y sin dolor. Resultados y atención. Servicio en español a precios que sí se pueden pagar.",
     descriptionEn:
-      "Electrocardiogram EKG in Pasadena, TX, fast and painless. Results and care in Spanish, with affordable pricing.",
+      "Electrocardiogram EKG on Spencer Hwy, South Houston, fast and painless. Results and care. Service in Spanish at prices you can actually afford.",
     keywords: [
       "electrocardiograma pasadena",
       "ekg pasadena español",
@@ -2304,9 +2304,9 @@ ${AREAS_EN}`,
     shortDescriptionEn:
       "Diagnostic and pregnancy ultrasounds with modern equipment and care in Spanish.",
     description:
-      "Ultrasonido y ecografía en Pasadena, TX: abdominal, pélvico y de embarazo. En español, con precios accesibles.",
+      "Ultrasonido y ecografía en Spencer Hwy, South Houston: abdominal, pélvico y de embarazo. Consulta sin cita y sin complicaciones.",
     descriptionEn:
-      "Ultrasound and sonography in Pasadena, TX: abdominal, pelvic and pregnancy. In Spanish, with affordable pricing.",
+      "Ultrasound and sonography on Spencer Hwy, South Houston: abdominal, pelvic and pregnancy. Visits without appointments or hassle.",
     keywords: [
       "ultrasonido pasadena",
       "ecografia pasadena español",
@@ -2418,9 +2418,9 @@ ${AREAS_EN}`,
     shortDescriptionEn:
       "DOT physical exam for commercial drivers (CDL), with same-day certificate.",
     description:
-      "Examen físico DOT en Pasadena, TX para licencia CDL, certificado el mismo día y en español. Con precios accesibles.",
+      "Examen físico DOT en Spencer Hwy, South Houston para licencia CDL, certificado el mismo día.",
     descriptionEn:
-      "DOT physical exam in Pasadena, TX for CDL license, same-day certificate, in Spanish. With affordable pricing.",
+      "DOT physical exam on Spencer Hwy, South Houston for CDL license, same-day certificate.",
     keywords: [
       "examen dot pasadena",
       "examen fisico dot pasadena español",
@@ -2531,9 +2531,9 @@ ${AREAS_EN}`,
     shortDescriptionEn:
       "Immigration medical exam with a USCIS-authorized physician and the sealed Form I-693.",
     description:
-      "Examen médico de inmigración I-693 en Pasadena, TX con médico autorizado por USCIS. Vacunas y formulario sellado.",
+      "Examen médico de inmigración I-693 en Spencer Hwy, South Houston con médico autorizado por USCIS. Vacunas y formulario sellado.",
     descriptionEn:
-      "I-693 immigration medical exam in Pasadena, TX with a USCIS-authorized physician. Vaccines and sealed form.",
+      "I-693 immigration medical exam on Spencer Hwy, South Houston with a USCIS-authorized physician. Vaccines and sealed form.",
     keywords: [
       "examen de inmigracion pasadena",
       "examen medico i-693 pasadena",
@@ -2642,9 +2642,9 @@ ${AREAS_EN}`,
     shortDescriptionEn:
       "Influenza (flu) vaccine and tetanus toxoid, administered by medical staff, in Spanish.",
     description:
-      "Vacunas de flu y toxoide tetánico en Pasadena, TX. Aplicación por personal médico en español, con precios accesibles.",
+      "Vacunas de flu y toxoide tetánico en Spencer Hwy, South Houston. Aplicación por personal médico.",
     descriptionEn:
-      "Flu and tetanus vaccines in Pasadena, TX. Administered by medical staff in Spanish, with affordable pricing.",
+      "Flu and tetanus vaccines on Spencer Hwy, South Houston. Administered by medical staff.",
     keywords: [
       "vacuna de la flu pasadena",
       "vacuna contra la influenza pasadena",
@@ -2748,7 +2748,7 @@ ${AREAS_EN}`,
     description:
       "Suero de vitamina B12 (terapia IV) en Pasadena, TX: la infusión dura de 30 a 60 minutos, con evaluación previa por personal médico. Sin cita y en español.",
     descriptionEn:
-      "Vitamin B12 IV therapy in Pasadena, TX. In Spanish, with affordable pricing.",
+      "Vitamin B12 IV therapy on Spencer Hwy, South Houston. Service in Spanish at prices you can actually afford.",
     keywords: [
       "sueros vitaminados pasadena",
       "terapia iv pasadena",
@@ -2849,9 +2849,9 @@ ${AREAS_EN}`,
     shortDescriptionEn:
       "Sutures (stitches) to close wounds safely, walk-ins welcome and in Spanish.",
     description:
-      "Suturas de heridas en Pasadena, TX. Cierre de cortes y heridas en español, con precios accesibles.",
+      "Suturas de heridas en Spencer Hwy, South Houston. Cierre de cortes y heridas. Consulta sin cita y sin complicaciones.",
     descriptionEn:
-      "Wound suturing in Pasadena, TX. Closing cuts and wounds in Spanish, with affordable pricing.",
+      "Wound suturing on Spencer Hwy, South Houston. Closing cuts and wounds. Visits without appointments or hassle.",
     keywords: [
       "suturas pasadena",
       "puntos para herida pasadena",
@@ -2952,9 +2952,9 @@ ${AREAS_EN}`,
     shortDescriptionEn:
       "Cleaning, wound care and dressing changes for proper healing, in Spanish.",
     description:
-      "Cura y curación de heridas en Pasadena, TX. Limpieza y vendajes en español, con precios accesibles.",
+      "Cura y curación de heridas en Spencer Hwy, South Houston. Limpieza y vendajes. Consulta sin cita y sin complicaciones.",
     descriptionEn:
-      "Wound care in Pasadena, TX. Cleaning and dressings in Spanish, with affordable pricing.",
+      "Wound care on Spencer Hwy, South Houston. Cleaning and dressings. Visits without appointments or hassle.",
     keywords: [
       "curacion de heridas pasadena",
       "cura de heridas pasadena",
@@ -3055,9 +3055,9 @@ ${AREAS_EN}`,
     shortDescriptionEn:
       "Minor outpatient surgical procedures (moles, cysts, lipomas) with local anesthesia.",
     description:
-      "Cirugías menores en Pasadena, TX: lunares, quistes y lipomas. Procedimiento ambulatorio en español, con precios accesibles.",
+      "Cirugías menores en Spencer Hwy, South Houston: lunares, quistes y lipomas. Procedimiento ambulatorio.",
     descriptionEn:
-      "Minor surgery in Pasadena, TX: moles, cysts and lipomas. Outpatient procedure in Spanish, with affordable pricing.",
+      "Minor surgery on Spencer Hwy, South Houston: moles, cysts and lipomas. Outpatient procedure.",
     keywords: [
       "cirugia menor pasadena",
       "quitar lunar pasadena",
@@ -3158,9 +3158,9 @@ ${AREAS_EN}`,
     shortDescriptionEn:
       "Drainage of abscesses and skin infections to relieve pain and promote healing.",
     description:
-      "Drenaje de abscesos en Pasadena, TX. Tratamiento de infecciones de piel en español, con precios accesibles.",
+      "Drenaje de abscesos en Spencer Hwy, South Houston. Tratamiento de infecciones de piel. Consulta sin cita y sin complicaciones.",
     descriptionEn:
-      "Abscess drainage in Pasadena, TX. Treatment of skin infections in Spanish, with affordable pricing.",
+      "Abscess drainage on Spencer Hwy, South Houston. Treatment of skin infections. Visits without appointments or hassle.",
     keywords: [
       "drenaje de absceso pasadena",
       "drenar absceso pasadena",
@@ -3261,9 +3261,9 @@ ${AREAS_EN}`,
     shortDescriptionEn:
       "Ingrown toenail treatment to relieve pain and prevent infection, in Spanish.",
     description:
-      "Extracción de uñas encarnadas en Pasadena, TX. Procedimiento con anestesia local en español, con precios accesibles.",
+      "Extracción de uñas encarnadas en Spencer Hwy, South Houston. Procedimiento con anestesia local. Servicio en español a precios que sí se pueden pagar.",
     descriptionEn:
-      "Ingrown toenail removal in Pasadena, TX. Procedure with local anesthesia in Spanish, with affordable pricing.",
+      "Ingrown toenail removal on Spencer Hwy, South Houston. Procedure with local anesthesia. Service in Spanish at prices you can actually afford.",
     keywords: [
       "uña encarnada pasadena",
       "extraccion de uña encarnada pasadena",
