@@ -15,6 +15,8 @@ Español antes que inglés y, a igualdad, más impresiones primero. Las indexada
 
 ## Tanda 98 — cambios del 2026-12-25 (LinkedIn de empresa en el pie y sameAs)  📨 ENVIADA 25/12/2026
 
+- [ ] https://www.clinicahispanans4.com/blog/mareo-al-levantarse-presion-baja-pasadena  — post nuevo 2026-12-25 (blog semanal)
+- [ ] https://www.clinicahispanans4.com/en/blog/mareo-al-levantarse-presion-baja-pasadena  — post nuevo 2026-12-25 (blog semanal)
 - [ ] https://www.clinicahispanans4.com/  — cambiada 2026-12-25
 - [ ] https://www.clinicahispanans4.com/en  — cambiada 2026-12-25
 - [ ] https://www.clinicahispanans4.com/promociones  — cambiada 2026-12-25
@@ -23,8 +25,6 @@ Español antes que inglés y, a igualdad, más impresiones primero. Las indexada
 - [ ] https://www.clinicahispanans4.com/services/alergias  — cambiada 2026-12-25
 - [ ] https://www.clinicahispanans4.com/en/services/alergias  — cambiada 2026-12-25
 - [ ] https://www.clinicahispanans4.com/services/farmacia  — cambiada 2026-12-25
-- [ ] https://www.clinicahispanans4.com/blog/vitamina-b12-beneficios-inyecciones-pasadena  — cambiada 2026-12-24
-- [ ] https://www.clinicahispanans4.com/services/ultrasonido  — cambiada 2026-12-24
 
 ## Tanda 101 — cambios del 2026-12-24 (títulos y metas propios, FAQ de portada y textos por orden de Randy)
 
@@ -35,6 +35,11 @@ Español antes que inglés y, a igualdad, más impresiones primero. Las indexada
 - [ ] https://www.clinicahispanans4.com/services/examen-fisico-escolar  — cambiada 2026-12-24
 - [ ] https://www.clinicahispanans4.com/blog/atencion-medica-sin-seguro-pasadena  — cambiada 2026-12-24
 - [ ] https://www.clinicahispanans4.com/en/services/sueros-vitaminados  — cambiada 2026-12-24
+
+## Tanda 103 — cambios del 2026-12-25 (devueltas de la tanda enviada hoy por el post del blog semanal)
+
+- [ ] https://www.clinicahispanans4.com/blog/vitamina-b12-beneficios-inyecciones-pasadena  — cambiada 2026-12-25
+- [ ] https://www.clinicahispanans4.com/services/ultrasonido  — cambiada 2026-12-25
 
 ## Tanda 102
 
