@@ -161,7 +161,7 @@ const ALL_PROMOTIONS: Promotion[] = [
     order: 1,
     title: "Chequeo General Completo",
     blurb:
-      "Cuídate hoy, vive mejor mañana. Chequeo general completo por $99 (valor regular $250), con consulta médica gratis y atención en español.",
+      "En Spencer Hwy, South Houston, el chequeo general completo baja de $250 a $99. La consulta médica es gratis y te explicamos todo en español.",
     includes: [
       "Examen general de sangre",
       "A1C (hemoglobina glicosilada)",
@@ -171,7 +171,7 @@ const ALL_PROMOTIONS: Promotion[] = [
     alt: "Flyer de la promoción Chequeo General Completo por $99 en Clínica Hispana Nueva Salud Pasadena: examen general de sangre, A1C, examen general de orina y consulta médica gratis.",
     titleEn: "Complete General Checkup",
     blurbEn:
-      "Take care of yourself today, live better tomorrow. Complete general checkup for $99 (regular value $250), with a free medical consultation and care in Spanish.",
+      "On Spencer Hwy in South Houston, the complete general checkup drops from $250 to $99. The medical consultation is free and everything is explained in Spanish.",
     includesEn: [
       "Complete blood panel",
       "A1C (glycated hemoglobin)",
@@ -207,7 +207,7 @@ const ALL_PROMOTIONS: Promotion[] = [
     order: 3,
     title: "General de Sangre + Vitamina B12",
     blurb:
-      "Examen general de sangre acompañado de una inyección de vitamina B12, para apoyar tu energía y bienestar. Resultados claros y atención en tu idioma.",
+      "Sal con dos cosas hechas: tu examen general de sangre y una inyección de vitamina B12 que apoya tu energía. Los resultados se te explican claro y en tu idioma.",
     includes: [
       "Examen general de sangre",
       "Inyección de vitamina B12",
@@ -216,7 +216,7 @@ const ALL_PROMOTIONS: Promotion[] = [
     alt: "Flyer de la promoción especial Examen General de Sangre más Vitamina B12 por $99 en Clínica Hispana Nueva Salud Pasadena.",
     titleEn: "Blood Panel + Vitamin B12",
     blurbEn:
-      "A complete blood panel paired with a vitamin B12 injection to support your energy and well-being. Clear results and care in your language.",
+      "Leave with two things done: your general blood test and a vitamin B12 injection that supports your energy. Results are explained clearly and in your language.",
     includesEn: [
       "Complete blood panel",
       "Vitamin B12 injection",
@@ -255,7 +255,7 @@ const ALL_PROMOTIONS: Promotion[] = [
     order: 5,
     title: "Revisa tu Testosterona",
     blurb:
-      "¿Cansancio, poca energía, menos deseo sexual o dificultad con la erección? Revisa tu nivel de testosterona por $79 (precio regular $220), con consulta médica gratis y atención en español.",
+      "Poca energía, cansancio, menos deseo o problemas de erección son motivo para medir la testosterona. Aquí cuesta $79 en lugar de $220, la consulta médica es gratis y te atendemos en español.",
     includes: [
       "Examen de testosterona",
       "Examen de orina",
@@ -264,7 +264,7 @@ const ALL_PROMOTIONS: Promotion[] = [
     alt: "Flyer de la promoción Revisa tu Testosterona por $79 en Clínica Hispana Nueva Salud Pasadena: examen de testosterona, examen de orina y consulta médica gratis.",
     titleEn: "Check Your Testosterone",
     blurbEn:
-      "Tired, low on energy, low sex drive or trouble with erections? Check your testosterone level for $79 (regular price $220), with a free medical consultation and care in Spanish.",
+      "Low energy, tiredness, less desire or erection trouble are reasons to measure testosterone. Here it is $79 instead of $220, the medical consultation is free and we see you in Spanish.",
     includesEn: [
       "Testosterone test",
       "Urine test",
@@ -279,7 +279,7 @@ const ALL_PROMOTIONS: Promotion[] = [
     order: 6,
     title: "Chequeo Completo de la Mujer",
     blurb:
-      "Cuida tu salud con un chequeo completo de la mujer por $179 (precio regular $300): ultrasonido pélvico, papanicolaou y examen de orina, con consulta médica gratis y atención en español.",
+      "Chequeo de la mujer en la clínica de Spencer Hwy: papanicolaou, ultrasonido pélvico y examen de orina por $179 (regular $300). La consulta médica es gratis y en español.",
     includes: [
       "Ultrasonido pélvico",
       "Papanicolaou",
@@ -289,7 +289,7 @@ const ALL_PROMOTIONS: Promotion[] = [
     alt: "Flyer de la promoción Chequeo Completo de la Mujer por $179 en Clínica Hispana Nueva Salud Pasadena: ultrasonido pélvico, papanicolaou, examen de orina y consulta médica gratis.",
     titleEn: "Complete Women's Checkup",
     blurbEn:
-      "Take care of your health with a complete women's checkup for $179 (regular price $300): pelvic ultrasound, Pap smear and urine test, with a free medical consultation and care in Spanish.",
+      "A women's checkup at the Spencer Hwy clinic: Pap smear, pelvic ultrasound and urine test for $179 (regularly $300). The medical consultation is free and in Spanish.",
     includesEn: [
       "Pelvic ultrasound",
       "Pap smear",
