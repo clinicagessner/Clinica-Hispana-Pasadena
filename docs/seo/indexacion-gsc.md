@@ -13,18 +13,18 @@ Español antes que inglés y, a igualdad, más impresiones primero. Las indexada
 4 no indexadas pedidas hace menos de 14 días quedan fuera hasta que se cumpla el plazo (la primera vuelve el 2027-01-08).
 <!-- /tandas:auto -->
 
-## Tanda 101 — cambios del 2026-12-24 (títulos y metas propios, FAQ de portada y textos por orden de Randy)  📨 ENVIADA 26/12/2026
+## Tanda 101 — cambios del 2026-12-24 (títulos y metas propios, FAQ de portada y textos por orden de Randy)  📨 ENVIADA 26/12/2026  ✅ PEDIDA 26/12/2026
 
-- [ ] https://www.clinicahispanans4.com/en/blog/vitamina-b12-beneficios-inyecciones-pasadena  — cambiada 2026-12-24
-- [ ] https://www.clinicahispanans4.com/en/services/examenes-inmigracion  — cambiada 2026-12-24
-- [ ] https://www.clinicahispanans4.com/services/enfermedades-transmision-sexual  — cambiada 2026-12-24
-- [ ] https://www.clinicahispanans4.com/blog/medicos-autorizados-uscis-pasadena-civil-surgeon  — cambiada 2026-12-24
-- [ ] https://www.clinicahispanans4.com/services/examen-fisico-escolar  — cambiada 2026-12-24
-- [ ] https://www.clinicahispanans4.com/blog/atencion-medica-sin-seguro-pasadena  — cambiada 2026-12-24
-- [ ] https://www.clinicahispanans4.com/en/services/sueros-vitaminados  — cambiada 2026-12-24
-- [ ] https://www.clinicahispanans4.com/blog/vitamina-b12-beneficios-inyecciones-pasadena  — cambiada 2026-12-25
-- [ ] https://www.clinicahispanans4.com/services/ultrasonido  — cambiada 2026-12-25
-- [ ] https://www.clinicahispanans4.com/walk-in  — cambiada 2026-12-25
+- [x] https://www.clinicahispanans4.com/en/blog/vitamina-b12-beneficios-inyecciones-pasadena  — cambiada 2026-12-24
+- [x] https://www.clinicahispanans4.com/en/services/examenes-inmigracion  — cambiada 2026-12-24
+- [x] https://www.clinicahispanans4.com/services/enfermedades-transmision-sexual  — cambiada 2026-12-24
+- [x] https://www.clinicahispanans4.com/blog/medicos-autorizados-uscis-pasadena-civil-surgeon  — cambiada 2026-12-24
+- [x] https://www.clinicahispanans4.com/services/examen-fisico-escolar  — cambiada 2026-12-24
+- [x] https://www.clinicahispanans4.com/blog/atencion-medica-sin-seguro-pasadena  — cambiada 2026-12-24
+- [x] https://www.clinicahispanans4.com/en/services/sueros-vitaminados  — cambiada 2026-12-24
+- [x] https://www.clinicahispanans4.com/blog/vitamina-b12-beneficios-inyecciones-pasadena  — cambiada 2026-12-25
+- [x] https://www.clinicahispanans4.com/services/ultrasonido  — cambiada 2026-12-25
+- [x] https://www.clinicahispanans4.com/walk-in  — cambiada 2026-12-25
 
 ## Tanda 104 — cambios del 2026-12-25 (texto propio por clínica (tarjetas, walk-in, plantilla) y metas)
 
