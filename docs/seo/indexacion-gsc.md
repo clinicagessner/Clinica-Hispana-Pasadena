@@ -6,27 +6,14 @@ poner `✅ PEDIDA dd/mm/aaaa` en su encabezado. Límite: 10 peticiones al día p
 Propiedad: `https://www.clinicahispanans4.com/`, cuenta **clinicamolina04@gmail.com** (confirmada por el usuario, 2026-10-05). Token `pasadena` reautorizado el 2026-09-25 (app de Cloud ya en producción).
 
 <!-- tandas:auto -->
-**Estado (actualizado 2026-12-26; URL Inspection API, datos ANTIGUOS del 2026-12-21: antiguos (2026-12-21): --sin-fetch):** 78 de 114 URLs del sitemap indexadas · 36 sin indexar (34 rastreada sin indexar · 2 sin datos).
+**Estado (actualizado 2026-12-27; URL Inspection API, datos ANTIGUOS del 2026-12-21: antiguos (2026-12-21): --sin-fetch):** 78 de 114 URLs del sitemap indexadas · 36 sin indexar (34 rastreada sin indexar · 2 sin datos).
 
 **Orden** (`playbook/toolkit/indexacion-tandas.py`): primero las 48 páginas cambiadas en git después del último rastreo de Google y no pedidas desde el cambio; después las 0 no indexadas no pedidas en los últimos 14 días.
 Español antes que inglés y, a igualdad, más impresiones primero. Las indexadas sin cambios no entran; las tandas fijas (`📨 ENVIADA`, "cambios del …") van primero tal cual y las `✅ PEDIDA` pasan al historial.
 4 no indexadas pedidas hace menos de 14 días quedan fuera hasta que se cumpla el plazo (la primera vuelve el 2027-01-08).
 <!-- /tandas:auto -->
 
-## Tanda 101 — cambios del 2026-12-24 (títulos y metas propios, FAQ de portada y textos por orden de Randy)  📨 ENVIADA 26/12/2026  ✅ PEDIDA 26/12/2026
-
-- [x] https://www.clinicahispanans4.com/en/blog/vitamina-b12-beneficios-inyecciones-pasadena  — cambiada 2026-12-24
-- [x] https://www.clinicahispanans4.com/en/services/examenes-inmigracion  — cambiada 2026-12-24
-- [x] https://www.clinicahispanans4.com/services/enfermedades-transmision-sexual  — cambiada 2026-12-24
-- [x] https://www.clinicahispanans4.com/blog/medicos-autorizados-uscis-pasadena-civil-surgeon  — cambiada 2026-12-24
-- [x] https://www.clinicahispanans4.com/services/examen-fisico-escolar  — cambiada 2026-12-24
-- [x] https://www.clinicahispanans4.com/blog/atencion-medica-sin-seguro-pasadena  — cambiada 2026-12-24
-- [x] https://www.clinicahispanans4.com/en/services/sueros-vitaminados  — cambiada 2026-12-24
-- [x] https://www.clinicahispanans4.com/blog/vitamina-b12-beneficios-inyecciones-pasadena  — cambiada 2026-12-25
-- [x] https://www.clinicahispanans4.com/services/ultrasonido  — cambiada 2026-12-25
-- [x] https://www.clinicahispanans4.com/walk-in  — cambiada 2026-12-25
-
-## Tanda 104 — cambios del 2026-12-25 (texto propio por clínica (tarjetas, walk-in, plantilla) y metas)
+## Tanda 104 — cambios del 2026-12-25 (texto propio por clínica (tarjetas, walk-in, plantilla) y metas)  📨 ENVIADA 27/12/2026
 
 - [ ] https://www.clinicahispanans4.com/en/walk-in  — cambiada 2026-12-25
 - [ ] https://www.clinicahispanans4.com/services  — cambiada 2026-12-25
@@ -34,13 +21,13 @@ Español antes que inglés y, a igualdad, más impresiones primero. Las indexada
 - [ ] https://www.clinicahispanans4.com/services/sueros-vitaminados  — cambiada 2026-12-25
 - [ ] https://www.clinicahispanans4.com/services/examenes-sangre  — cambiada 2026-12-25
 - [ ] https://www.clinicahispanans4.com/services/ginecologia  — cambiada 2026-12-25
-
-## Tanda 119
-
 - [ ] https://www.clinicahispanans4.com/services/tiroides  — cambiada 2026-12-25 · rastreada 2026-12-11 · indexada · pedida 2026-12-06 · 443 impr.
 - [ ] https://www.clinicahispanans4.com/services/infecciones-urinarias  — cambiada 2026-12-25 · rastreada 2026-12-16 · indexada · pedida 2026-11-19 · 224 impr.
 - [ ] https://www.clinicahispanans4.com/services/examen-dot  — cambiada 2026-12-25 · rastreada 2026-11-30 · indexada · pedida 2026-11-24 · 186 impr.
 - [ ] https://www.clinicahispanans4.com/services/salud-hombre  — cambiada 2026-12-25 · rastreada 2026-11-18 · indexada · pedida 2026-11-29 · 104 impr.
+
+## Tanda 105
+
 - [ ] https://www.clinicahispanans4.com/services/suturas-heridas  — cambiada 2026-12-25 · rastreada 2026-09-30 · indexada · pedida 2026-11-30 · 73 impr.
 - [ ] https://www.clinicahispanans4.com/services/extraccion-implantes  — cambiada 2026-12-25 · rastreada 2026-07-10 · rastreada sin indexar · pedida 2026-12-17 · 71 impr.
 - [ ] https://www.clinicahispanans4.com/services/enfermedades-respiratorias  — cambiada 2026-12-25 · rastreada 2026-12-10 · indexada · pedida 2026-11-24 · 70 impr.
@@ -48,7 +35,7 @@ Español antes que inglés y, a igualdad, más impresiones primero. Las indexada
 - [ ] https://www.clinicahispanans4.com/services/curacion-heridas  — cambiada 2026-12-25 · rastreada 2026-07-08 · rastreada sin indexar · pedida 2026-12-17 · 15 impr.
 - [ ] https://www.clinicahispanans4.com/services/unas-encarnadas  — cambiada 2026-12-25 · rastreada 2026-12-15 · indexada · pedida 2026-11-30 · 13 impr.
 
-## Tanda 120
+## Tanda 106
 
 - [ ] https://www.clinicahispanans4.com/services/examen-heces  — cambiada 2026-12-25 · rastreada 2026-07-08 · rastreada sin indexar · pedida 2026-12-20 · 12 impr.
 - [ ] https://www.clinicahispanans4.com/services/anticonceptivos  — cambiada 2026-12-25 · rastreada 2026-07-05 · rastreada sin indexar · pedida 2026-12-20 · 10 impr.
@@ -61,7 +48,7 @@ Español antes que inglés y, a igualdad, más impresiones primero. Las indexada
 - [ ] https://www.clinicahispanans4.com/services/prueba-embarazo  — cambiada 2026-12-25 · rastreada 2026-07-10 · rastreada sin indexar · pedida 2026-12-17 · 3 impr.
 - [ ] https://www.clinicahispanans4.com/services/drenaje-abscesos  — cambiada 2026-12-25 · rastreada 2026-07-10 · rastreada sin indexar · pedida 2026-12-17 · 1 impr.
 
-## Tanda 121
+## Tanda 107
 
 - [ ] https://www.clinicahispanans4.com/services/examen-alcohol-drogas  — cambiada 2026-12-25 · rastreada 2026-07-08 · rastreada sin indexar · pedida 2026-12-17 · 0 impr.
 - [ ] https://www.clinicahispanans4.com/en/services/cirugias-menores  — cambiada 2026-12-25 · rastreada 2026-10-10 · indexada · pedida 2026-11-19 · 24 impr.
@@ -74,7 +61,7 @@ Español antes que inglés y, a igualdad, más impresiones primero. Las indexada
 - [ ] https://www.clinicahispanans4.com/en/services/examen-dot  — cambiada 2026-12-25 · rastreada 2026-07-15 · rastreada sin indexar · pedida 2026-12-23 · 6 impr.
 - [ ] https://www.clinicahispanans4.com/en/services/suturas-heridas  — cambiada 2026-12-25 · rastreada 2026-09-20 · indexada · pedida 2026-11-30 · 6 impr.
 
-## Tanda 122
+## Tanda 108
 
 - [ ] https://www.clinicahispanans4.com/en/services/enfermedades-transmision-sexual  — cambiada 2026-12-25 · rastreada 2026-07-10 · rastreada sin indexar · pedida 2026-12-23 · 3 impr.
 - [ ] https://www.clinicahispanans4.com/en/services/examenes-sangre  — cambiada 2026-12-25 · rastreada 2026-07-08 · rastreada sin indexar · pedida 2026-12-12 · 3 impr.
@@ -87,7 +74,7 @@ Español antes que inglés y, a igualdad, más impresiones primero. Las indexada
 - [ ] https://www.clinicahispanans4.com/en/services/unas-encarnadas  — cambiada 2026-12-25 · rastreada 2026-07-08 · rastreada sin indexar · pedida 2026-12-14 · 2 impr.
 - [ ] https://www.clinicahispanans4.com/en/services/vacunas  — cambiada 2026-12-25 · rastreada 2026-10-12 · rastreada sin indexar · pedida 2026-12-14 · 2 impr.
 
-## Tanda 123
+## Tanda 109
 
 - [ ] https://www.clinicahispanans4.com/en/services/anticonceptivos  — cambiada 2026-12-25 · rastreada 2026-07-10 · rastreada sin indexar · pedida 2026-12-23 · 1 impr.
 - [ ] https://www.clinicahispanans4.com/en/services/curacion-heridas  — cambiada 2026-12-25 · rastreada 2026-07-21 · rastreada sin indexar · pedida 2026-12-09 · 1 impr.
@@ -472,3 +459,16 @@ Español antes que inglés y, a igualdad, más impresiones primero. Las indexada
 - [x] https://www.clinicahispanans4.com/services/alergias  — cambiada 2026-12-25
 - [x] https://www.clinicahispanans4.com/en/services/alergias  — cambiada 2026-12-25
 - [x] https://www.clinicahispanans4.com/services/farmacia  — cambiada 2026-12-25
+
+## Tanda 101 — cambios del 2026-12-24 (títulos y metas propios, FAQ de portada y textos por orden de Randy)  📨 ENVIADA 26/12/2026  ✅ PEDIDA 26/12/2026
+
+- [x] https://www.clinicahispanans4.com/en/blog/vitamina-b12-beneficios-inyecciones-pasadena  — cambiada 2026-12-24
+- [x] https://www.clinicahispanans4.com/en/services/examenes-inmigracion  — cambiada 2026-12-24
+- [x] https://www.clinicahispanans4.com/services/enfermedades-transmision-sexual  — cambiada 2026-12-24
+- [x] https://www.clinicahispanans4.com/blog/medicos-autorizados-uscis-pasadena-civil-surgeon  — cambiada 2026-12-24
+- [x] https://www.clinicahispanans4.com/services/examen-fisico-escolar  — cambiada 2026-12-24
+- [x] https://www.clinicahispanans4.com/blog/atencion-medica-sin-seguro-pasadena  — cambiada 2026-12-24
+- [x] https://www.clinicahispanans4.com/en/services/sueros-vitaminados  — cambiada 2026-12-24
+- [x] https://www.clinicahispanans4.com/blog/vitamina-b12-beneficios-inyecciones-pasadena  — cambiada 2026-12-25
+- [x] https://www.clinicahispanans4.com/services/ultrasonido  — cambiada 2026-12-25
+- [x] https://www.clinicahispanans4.com/walk-in  — cambiada 2026-12-25
