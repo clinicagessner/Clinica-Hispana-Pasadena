@@ -13,18 +13,18 @@ Español antes que inglés y, a igualdad, más impresiones primero. Las indexada
 4 no indexadas pedidas hace menos de 14 días quedan fuera hasta que se cumpla el plazo (la primera vuelve el 2027-01-08).
 <!-- /tandas:auto -->
 
-## Tanda 104 — cambios del 2026-12-25 (texto propio por clínica (tarjetas, walk-in, plantilla) y metas)  📨 ENVIADA 27/12/2026
+## Tanda 104 — cambios del 2026-12-25 (texto propio por clínica (tarjetas, walk-in, plantilla) y metas)  📨 ENVIADA 27/12/2026  ✅ PEDIDA 27/12/2026
 
-- [ ] https://www.clinicahispanans4.com/en/walk-in  — cambiada 2026-12-25
-- [ ] https://www.clinicahispanans4.com/services  — cambiada 2026-12-25
-- [ ] https://www.clinicahispanans4.com/en/services  — cambiada 2026-12-25
-- [ ] https://www.clinicahispanans4.com/services/sueros-vitaminados  — cambiada 2026-12-25
-- [ ] https://www.clinicahispanans4.com/services/examenes-sangre  — cambiada 2026-12-25
-- [ ] https://www.clinicahispanans4.com/services/ginecologia  — cambiada 2026-12-25
-- [ ] https://www.clinicahispanans4.com/services/tiroides  — cambiada 2026-12-25 · rastreada 2026-12-11 · indexada · pedida 2026-12-06 · 443 impr.
-- [ ] https://www.clinicahispanans4.com/services/infecciones-urinarias  — cambiada 2026-12-25 · rastreada 2026-12-16 · indexada · pedida 2026-11-19 · 224 impr.
-- [ ] https://www.clinicahispanans4.com/services/examen-dot  — cambiada 2026-12-25 · rastreada 2026-11-30 · indexada · pedida 2026-11-24 · 186 impr.
-- [ ] https://www.clinicahispanans4.com/services/salud-hombre  — cambiada 2026-12-25 · rastreada 2026-11-18 · indexada · pedida 2026-11-29 · 104 impr.
+- [x] https://www.clinicahispanans4.com/en/walk-in  — cambiada 2026-12-25
+- [x] https://www.clinicahispanans4.com/services  — cambiada 2026-12-25
+- [x] https://www.clinicahispanans4.com/en/services  — cambiada 2026-12-25
+- [x] https://www.clinicahispanans4.com/services/sueros-vitaminados  — cambiada 2026-12-25
+- [x] https://www.clinicahispanans4.com/services/examenes-sangre  — cambiada 2026-12-25
+- [x] https://www.clinicahispanans4.com/services/ginecologia  — cambiada 2026-12-25
+- [x] https://www.clinicahispanans4.com/services/tiroides  — cambiada 2026-12-25 · rastreada 2026-12-11 · indexada · pedida 2026-12-06 · 443 impr.
+- [x] https://www.clinicahispanans4.com/services/infecciones-urinarias  — cambiada 2026-12-25 · rastreada 2026-12-16 · indexada · pedida 2026-11-19 · 224 impr.
+- [x] https://www.clinicahispanans4.com/services/examen-dot  — cambiada 2026-12-25 · rastreada 2026-11-30 · indexada · pedida 2026-11-24 · 186 impr.
+- [x] https://www.clinicahispanans4.com/services/salud-hombre  — cambiada 2026-12-25 · rastreada 2026-11-18 · indexada · pedida 2026-11-29 · 104 impr.
 
 ## Tanda 105
 
