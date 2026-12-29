@@ -4,6 +4,26 @@
 
 @custom-variant dark (&:is(.dark *));
 
+/* Letra provisional mientras cargan Fraunces y Plus Jakarta Sans (src/fonts). Times New
+   Roman y Arial con las medidas que ponía next/font/google, para que el texto no salte
+   al llegar la fuente. */
+@font-face {
+  font-family: "Fraunces Fallback";
+  src: local("Times New Roman");
+  ascent-override: 84.71%;
+  descent-override: 22.09%;
+  line-gap-override: 0%;
+  size-adjust: 115.45%;
+}
+@font-face {
+  font-family: "Plus Jakarta Sans Fallback";
+  src: local("Arial");
+  ascent-override: 98.88%;
+  descent-override: 21.15%;
+  line-gap-override: 0%;
+  size-adjust: 104.98%;
+}
+
 /* ────────────────────────────────────────────────────────────
    Paleta de marca Clínica Hispana Nueva Salud Pasadena
    (derivada del logo: azul "Nueva Salud" + rojo "Clínica Hispana")
