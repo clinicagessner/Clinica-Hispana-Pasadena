@@ -13,18 +13,18 @@ Español antes que inglés y, a igualdad, más impresiones primero. Las indexada
 2 no indexadas pedidas hace menos de 14 días quedan fuera hasta que se cumpla el plazo (la primera vuelve el 2027-01-08).
 <!-- /tandas:auto -->
 
-## Tanda 105  📨 ENVIADA 28/12/2026
+## Tanda 105  📨 ENVIADA 28/12/2026  ✅ PEDIDA 28/12/2026
 
-- [ ] https://www.clinicahispanans4.com/services/suturas-heridas  — cambiada 2026-12-25 · rastreada 2026-12-23 · indexada · pedida 2026-11-30 · 91 impr.
-- [ ] https://www.clinicahispanans4.com/services/prueba-strep  — cambiada 2026-12-25 · rastreada 2026-11-19 · indexada · pedida 2026-11-29 · 79 impr.
-- [ ] https://www.clinicahispanans4.com/services/enfermedades-respiratorias  — cambiada 2026-12-25 · rastreada 2026-12-10 · indexada · pedida 2026-11-24 · 74 impr.
-- [ ] https://www.clinicahispanans4.com/services/extraccion-implantes  — cambiada 2026-12-25 · rastreada 2026-07-10 · rastreada sin indexar · pedida 2026-12-17 · 68 impr.
-- [ ] https://www.clinicahispanans4.com/services/unas-encarnadas  — cambiada 2026-12-25 · rastreada 2026-12-23 · indexada · pedida 2026-11-30 · 14 impr.
-- [ ] https://www.clinicahispanans4.com/services/curacion-heridas  — cambiada 2026-12-25 · rastreada 2026-07-08 · rastreada sin indexar · pedida 2026-12-17 · 10 impr.
-- [ ] https://www.clinicahispanans4.com/services/examen-heces  — cambiada 2026-12-25 · rastreada 2026-07-08 · rastreada sin indexar · pedida 2026-12-20 · 10 impr.
-- [ ] https://www.clinicahispanans4.com/services/anticonceptivos  — cambiada 2026-12-25 · rastreada 2026-07-05 · rastreada sin indexar · pedida 2026-12-20 · 8 impr.
-- [ ] https://www.clinicahispanans4.com/services/examenes-inmigracion  — cambiada 2026-12-25 · rastreada 2026-07-09 · rastreada sin indexar · pedida 2026-12-14 · 6 impr.
-- [ ] https://www.clinicahispanans4.com/services/vacunas  — cambiada 2026-12-25 · rastreada 2026-07-08 · rastreada sin indexar · pedida 2026-12-14 · 6 impr.
+- [x] https://www.clinicahispanans4.com/services/suturas-heridas  — cambiada 2026-12-25 · rastreada 2026-12-23 · indexada · pedida 2026-11-30 · 91 impr.
+- [x] https://www.clinicahispanans4.com/services/prueba-strep  — cambiada 2026-12-25 · rastreada 2026-11-19 · indexada · pedida 2026-11-29 · 79 impr.
+- [x] https://www.clinicahispanans4.com/services/enfermedades-respiratorias  — cambiada 2026-12-25 · rastreada 2026-12-10 · indexada · pedida 2026-11-24 · 74 impr.
+- [x] https://www.clinicahispanans4.com/services/extraccion-implantes  — cambiada 2026-12-25 · rastreada 2026-07-10 · rastreada sin indexar · pedida 2026-12-17 · 68 impr.
+- [x] https://www.clinicahispanans4.com/services/unas-encarnadas  — cambiada 2026-12-25 · rastreada 2026-12-23 · indexada · pedida 2026-11-30 · 14 impr.
+- [x] https://www.clinicahispanans4.com/services/curacion-heridas  — cambiada 2026-12-25 · rastreada 2026-07-08 · rastreada sin indexar · pedida 2026-12-17 · 10 impr.
+- [x] https://www.clinicahispanans4.com/services/examen-heces  — cambiada 2026-12-25 · rastreada 2026-07-08 · rastreada sin indexar · pedida 2026-12-20 · 10 impr.
+- [x] https://www.clinicahispanans4.com/services/anticonceptivos  — cambiada 2026-12-25 · rastreada 2026-07-05 · rastreada sin indexar · pedida 2026-12-20 · 8 impr.
+- [x] https://www.clinicahispanans4.com/services/examenes-inmigracion  — cambiada 2026-12-25 · rastreada 2026-07-09 · rastreada sin indexar · pedida 2026-12-14 · 6 impr.
+- [x] https://www.clinicahispanans4.com/services/vacunas  — cambiada 2026-12-25 · rastreada 2026-07-08 · rastreada sin indexar · pedida 2026-12-14 · 6 impr.
 
 ## Tanda 106
 
