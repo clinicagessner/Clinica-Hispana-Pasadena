@@ -6,14 +6,14 @@ poner `✅ PEDIDA dd/mm/aaaa` en su encabezado. Límite: 10 peticiones al día p
 Propiedad: `https://www.clinicahispanans4.com/`, cuenta **clinicamolina04@gmail.com** (confirmada por el usuario, 2026-10-05). Token `pasadena` reautorizado el 2026-09-25 (app de Cloud ya en producción).
 
 <!-- tandas:auto -->
-**Estado (actualizado 2026-12-30; URL Inspection API, datos ANTIGUOS del 2026-12-28: antiguos (2026-12-28): --sin-fetch):** 81 de 114 URLs del sitemap indexadas · 33 sin indexar (32 rastreada sin indexar · 1 desconocida).
+**Estado (actualizado 2026-12-31; URL Inspection API, datos ANTIGUOS del 2026-12-28: antiguos (2026-12-28): --sin-fetch):** 81 de 114 URLs del sitemap indexadas · 33 sin indexar (32 rastreada sin indexar · 1 desconocida).
 
 **Orden** (`playbook/toolkit/indexacion-tandas.py`): primero las 23 páginas cambiadas en git después del último rastreo de Google y no pedidas desde el cambio; después las 0 no indexadas no pedidas en los últimos 14 días.
 Español antes que inglés y, a igualdad, más impresiones primero. Las indexadas sin cambios no entran; las tandas fijas (`📨 ENVIADA`, "cambios del …") van primero tal cual y las `✅ PEDIDA` pasan al historial.
 8 no indexadas pedidas hace menos de 14 días quedan fuera hasta que se cumpla el plazo (la primera vuelve el 2027-01-08).
 <!-- /tandas:auto -->
 
-## Tanda 110 — cambios del 2026-12-31 (devueltas por error de GSC el 30/12)
+## Tanda 110 — cambios del 2026-12-31 (devueltas por error de GSC el 30/12)  📨 ENVIADA 31/12/2026
 
 - [ ] https://www.clinicahispanans4.com/en/services/salud-hombre  — cambiada 2026-12-31
 - [ ] https://www.clinicahispanans4.com/en/services/tiroides  — cambiada 2026-12-31
@@ -23,24 +23,11 @@ Español antes que inglés y, a igualdad, más impresiones primero. Las indexada
 - [ ] https://www.clinicahispanans4.com/services/examen-alcohol-drogas  — cambiada 2026-12-31
 - [ ] https://www.clinicahispanans4.com/services/prueba-embarazo  — cambiada 2026-12-31
 - [ ] https://www.clinicahispanans4.com/services/prueba-tuberculosis  — cambiada 2026-12-31
-
-## Tanda 106  📨 ENVIADA 30/12/2026  ✅ PEDIDA 30/12/2026
-
-- [x] https://www.clinicahispanans4.com/services/prueba-tuberculosis  — cambiada 2026-12-25 · rastreada 2026-07-16 · rastreada sin indexar · pedida 2026-12-17 · 5 impr.
-- [x] https://www.clinicahispanans4.com/services/electrocardiograma  — cambiada 2026-12-25 · rastreada 2026-07-08 · rastreada sin indexar · pedida 2026-12-20 · 4 impr.
-- [x] https://www.clinicahispanans4.com/services/prueba-embarazo  — cambiada 2026-12-25 · rastreada 2026-07-10 · rastreada sin indexar · pedida 2026-12-17 · 3 impr.
-- [x] https://www.clinicahispanans4.com/services/cirugias-menores  — cambiada 2026-12-25 · desconocida · pedida 2026-12-23 · 2 impr.
-- [x] https://www.clinicahispanans4.com/services/drenaje-abscesos  — cambiada 2026-12-25 · rastreada 2026-07-10 · rastreada sin indexar · pedida 2026-12-17 · 1 impr.
-- [x] https://www.clinicahispanans4.com/services/examen-alcohol-drogas  — cambiada 2026-12-25 · rastreada 2026-07-08 · rastreada sin indexar · pedida 2026-12-17 · 0 impr.
-- [x] https://www.clinicahispanans4.com/en/services/cirugias-menores  — cambiada 2026-12-25 · rastreada 2026-10-10 · indexada · pedida 2026-11-19 · 24 impr.
-- [x] https://www.clinicahispanans4.com/en/blog  — cambiada 2026-12-24 · rastreada 2026-12-10 · indexada · pedida 2026-11-04 · 18 impr.
-- [x] https://www.clinicahispanans4.com/en/services/tiroides  — cambiada 2026-12-25 · rastreada 2026-10-31 · indexada · pedida 2026-12-06 · 12 impr.
-- [x] https://www.clinicahispanans4.com/en/services/salud-hombre  — cambiada 2026-12-25 · rastreada 2026-10-12 · indexada · pedida 2026-11-29 · 11 impr.
-
-## Tanda 107
-
 - [ ] https://www.clinicahispanans4.com/en/services/examen-alcohol-drogas  — cambiada 2026-12-25 · rastreada 2026-10-11 · indexada · pedida 2026-12-11 · 10 impr.
 - [ ] https://www.clinicahispanans4.com/en/services/prueba-strep  — cambiada 2026-12-25 · rastreada 2026-09-22 · indexada · pedida 2026-11-29 · 9 impr.
+
+## Tanda 111
+
 - [ ] https://www.clinicahispanans4.com/en/services/suturas-heridas  — cambiada 2026-12-25 · rastreada 2026-09-20 · indexada · pedida 2026-11-30 · 8 impr.
 - [ ] https://www.clinicahispanans4.com/en/services/prueba-tuberculosis  — cambiada 2026-12-25 · rastreada 2026-07-17 · rastreada sin indexar · pedida 2026-12-23 · 7 impr.
 - [ ] https://www.clinicahispanans4.com/en/services/examen-dot  — cambiada 2026-12-25 · rastreada 2026-07-15 · rastreada sin indexar · pedida 2026-12-23 · 6 impr.
@@ -50,7 +37,7 @@ Español antes que inglés y, a igualdad, más impresiones primero. Las indexada
 - [ ] https://www.clinicahispanans4.com/en/services/drenaje-abscesos  — cambiada 2026-12-25 · rastreada 2026-07-08 · rastreada sin indexar · pedida 2026-12-23 · 2 impr.
 - [ ] https://www.clinicahispanans4.com/en/services/examen-fisico-escolar  — cambiada 2026-12-25 · rastreada 2026-07-10 · rastreada sin indexar · pedida 2026-12-23 · 2 impr.
 
-## Tanda 108
+## Tanda 112
 
 - [ ] https://www.clinicahispanans4.com/en/services/examenes-sangre  — cambiada 2026-12-25 · rastreada 2026-07-08 · rastreada sin indexar · pedida 2026-12-12 · 2 impr.
 - [ ] https://www.clinicahispanans4.com/en/services/farmacia  — cambiada 2026-12-25 · rastreada 2026-07-22 · rastreada sin indexar · pedida 2026-12-12 · 2 impr.
@@ -63,7 +50,7 @@ Español antes que inglés y, a igualdad, más impresiones primero. Las indexada
 - [ ] https://www.clinicahispanans4.com/en/services/prueba-embarazo  — cambiada 2026-12-25 · rastreada 2026-07-08 · rastreada sin indexar · pedida 2026-12-12 · 1 impr.
 - [ ] https://www.clinicahispanans4.com/en/services/ultrasonido  — cambiada 2026-12-25 · rastreada 2026-07-08 · rastreada sin indexar · pedida 2026-12-14 · 1 impr.
 
-## Tanda 109
+## Tanda 113
 
 - [ ] https://www.clinicahispanans4.com/en/services/enfermedades-respiratorias  — cambiada 2026-12-25 · rastreada 2026-07-13 · rastreada sin indexar · pedida 2026-12-09 · 0 impr.
 - [ ] https://www.clinicahispanans4.com/en/services/examen-heces  — cambiada 2026-12-25 · rastreada 2026-07-21 · rastreada sin indexar · pedida 2026-12-09 · 0 impr.
@@ -482,3 +469,16 @@ Español antes que inglés y, a igualdad, más impresiones primero. Las indexada
 - [x] https://www.clinicahispanans4.com/services/anticonceptivos  — cambiada 2026-12-25 · rastreada 2026-07-05 · rastreada sin indexar · pedida 2026-12-20 · 8 impr.
 - [x] https://www.clinicahispanans4.com/services/examenes-inmigracion  — cambiada 2026-12-25 · rastreada 2026-07-09 · rastreada sin indexar · pedida 2026-12-14 · 6 impr.
 - [x] https://www.clinicahispanans4.com/services/vacunas  — cambiada 2026-12-25 · rastreada 2026-07-08 · rastreada sin indexar · pedida 2026-12-14 · 6 impr.
+
+## Tanda 106  📨 ENVIADA 30/12/2026  ✅ PEDIDA 30/12/2026
+
+- [x] https://www.clinicahispanans4.com/services/prueba-tuberculosis  — cambiada 2026-12-25 · rastreada 2026-07-16 · rastreada sin indexar · pedida 2026-12-17 · 5 impr.
+- [x] https://www.clinicahispanans4.com/services/electrocardiograma  — cambiada 2026-12-25 · rastreada 2026-07-08 · rastreada sin indexar · pedida 2026-12-20 · 4 impr.
+- [x] https://www.clinicahispanans4.com/services/prueba-embarazo  — cambiada 2026-12-25 · rastreada 2026-07-10 · rastreada sin indexar · pedida 2026-12-17 · 3 impr.
+- [x] https://www.clinicahispanans4.com/services/cirugias-menores  — cambiada 2026-12-25 · desconocida · pedida 2026-12-23 · 2 impr.
+- [x] https://www.clinicahispanans4.com/services/drenaje-abscesos  — cambiada 2026-12-25 · rastreada 2026-07-10 · rastreada sin indexar · pedida 2026-12-17 · 1 impr.
+- [x] https://www.clinicahispanans4.com/services/examen-alcohol-drogas  — cambiada 2026-12-25 · rastreada 2026-07-08 · rastreada sin indexar · pedida 2026-12-17 · 0 impr.
+- [x] https://www.clinicahispanans4.com/en/services/cirugias-menores  — cambiada 2026-12-25 · rastreada 2026-10-10 · indexada · pedida 2026-11-19 · 24 impr.
+- [x] https://www.clinicahispanans4.com/en/blog  — cambiada 2026-12-24 · rastreada 2026-12-10 · indexada · pedida 2026-11-04 · 18 impr.
+- [x] https://www.clinicahispanans4.com/en/services/tiroides  — cambiada 2026-12-25 · rastreada 2026-10-31 · indexada · pedida 2026-12-06 · 12 impr.
+- [x] https://www.clinicahispanans4.com/en/services/salud-hombre  — cambiada 2026-12-25 · rastreada 2026-10-12 · indexada · pedida 2026-11-29 · 11 impr.
