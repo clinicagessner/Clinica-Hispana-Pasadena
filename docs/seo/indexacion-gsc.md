@@ -13,18 +13,18 @@ Español antes que inglés y, a igualdad, más impresiones primero. Las indexada
 8 no indexadas pedidas hace menos de 14 días quedan fuera hasta que se cumpla el plazo (la primera vuelve el 2027-01-08).
 <!-- /tandas:auto -->
 
-## Tanda 110 — cambios del 2026-12-31 (devueltas por error de GSC el 30/12)  📨 ENVIADA 31/12/2026
+## Tanda 110 — cambios del 2026-12-31 (devueltas por error de GSC el 30/12)  📨 ENVIADA 31/12/2026  ✅ PEDIDA 31/12/2026
 
-- [ ] https://www.clinicahispanans4.com/en/services/salud-hombre  — cambiada 2026-12-31
-- [ ] https://www.clinicahispanans4.com/en/services/tiroides  — cambiada 2026-12-31
-- [ ] https://www.clinicahispanans4.com/services/cirugias-menores  — cambiada 2026-12-31
-- [ ] https://www.clinicahispanans4.com/services/drenaje-abscesos  — cambiada 2026-12-31
-- [ ] https://www.clinicahispanans4.com/services/electrocardiograma  — cambiada 2026-12-31
-- [ ] https://www.clinicahispanans4.com/services/examen-alcohol-drogas  — cambiada 2026-12-31
-- [ ] https://www.clinicahispanans4.com/services/prueba-embarazo  — cambiada 2026-12-31
-- [ ] https://www.clinicahispanans4.com/services/prueba-tuberculosis  — cambiada 2026-12-31
-- [ ] https://www.clinicahispanans4.com/en/services/examen-alcohol-drogas  — cambiada 2026-12-25 · rastreada 2026-10-11 · indexada · pedida 2026-12-11 · 10 impr.
-- [ ] https://www.clinicahispanans4.com/en/services/prueba-strep  — cambiada 2026-12-25 · rastreada 2026-09-22 · indexada · pedida 2026-11-29 · 9 impr.
+- [x] https://www.clinicahispanans4.com/en/services/salud-hombre  — cambiada 2026-12-31
+- [x] https://www.clinicahispanans4.com/en/services/tiroides  — cambiada 2026-12-31
+- [x] https://www.clinicahispanans4.com/services/cirugias-menores  — cambiada 2026-12-31
+- [x] https://www.clinicahispanans4.com/services/drenaje-abscesos  — cambiada 2026-12-31
+- [x] https://www.clinicahispanans4.com/services/electrocardiograma  — cambiada 2026-12-31
+- [x] https://www.clinicahispanans4.com/services/examen-alcohol-drogas  — cambiada 2026-12-31
+- [x] https://www.clinicahispanans4.com/services/prueba-embarazo  — cambiada 2026-12-31
+- [x] https://www.clinicahispanans4.com/services/prueba-tuberculosis  — cambiada 2026-12-31
+- [x] https://www.clinicahispanans4.com/en/services/examen-alcohol-drogas  — cambiada 2026-12-25 · rastreada 2026-10-11 · indexada · pedida 2026-12-11 · 10 impr.
+- [x] https://www.clinicahispanans4.com/en/services/prueba-strep  — cambiada 2026-12-25 · rastreada 2026-09-22 · indexada · pedida 2026-11-29 · 9 impr.
 
 ## Tanda 111
 
