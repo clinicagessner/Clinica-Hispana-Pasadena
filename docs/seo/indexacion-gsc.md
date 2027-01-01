@@ -13,6 +13,11 @@ Español antes que inglés y, a igualdad, más impresiones primero. Las indexada
 8 no indexadas pedidas hace menos de 14 días quedan fuera hasta que se cumpla el plazo (la primera vuelve el 2027-01-08).
 <!-- /tandas:auto -->
 
+## Tanda 114 — cambios del 2026-12-31 (descripción de portada: I-693 en pausa)
+
+- [ ] https://www.clinicahispanans4.com/  — cambiada 2026-12-31
+- [ ] https://www.clinicahispanans4.com/en  — cambiada 2026-12-31
+
 ## Tanda 110 — cambios del 2026-12-31 (devueltas por error de GSC el 30/12)  📨 ENVIADA 31/12/2026  ✅ PEDIDA 31/12/2026
 
 - [x] https://www.clinicahispanans4.com/en/services/salud-hombre  — cambiada 2026-12-31
