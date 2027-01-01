@@ -24,12 +24,33 @@ export async function generateMetadata({
 }): Promise<Metadata> {
   const { locale } = await params;
   const isEn = locale === "en";
+  // Solo para la portada: SITE_CONFIG.description también alimenta el JSON-LD,
+  // llms.txt, el manifest y las etiquetas sociales de otras páginas.
+  const description = isEn
+    ? "Hispanic clinic in Pasadena, TX (1101 Spencer Hwy): primary care, blood tests, gynecology and immigration exams (paused). Walk-ins, 7 days 9 AM to 9 PM."
+    : "Clínica hispana en Pasadena, TX (1101 Spencer Hwy): médico primario, análisis de sangre, ginecología e inmigración (en pausa). Sin cita, 7 días, 9 AM a 9 PM.";
+  // Next no combina openGraph ni twitter con los del layout: van completos.
+  const socialTitle = `${SITE_CONFIG.name} · ${isEn ? SITE_CONFIG.taglineEn : SITE_CONFIG.tagline}`;
   return {
     title: isEn
       ? "Clínica Hispana Nueva Salud Pasadena, TX - Care in Spanish"
       : "Clínica Hispana Nueva Salud Pasadena, TX · En Español",
-    description: isEn ? SITE_CONFIG.descriptionEn : SITE_CONFIG.description,
+    description,
     alternates: buildAlternates("/", locale as Locale),
+    openGraph: {
+      type: "website",
+      siteName: SITE_CONFIG.name,
+      locale: isEn ? "en_US" : "es_US",
+      title: socialTitle,
+      description,
+      images: [{ url: SITE_CONFIG.ogImage, width: 1200, height: 630 }],
+    },
+    twitter: {
+      card: "summary_large_image",
+      title: socialTitle,
+      description,
+      images: [SITE_CONFIG.ogImage],
+    },
   };
 }
 
