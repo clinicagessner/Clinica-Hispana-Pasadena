@@ -15,6 +15,8 @@ Español antes que inglés y, a igualdad, más impresiones primero. Las indexada
 
 ## Tanda 114 — cambios del 2026-12-31 (descripción de portada: I-693 en pausa)  📨 ENVIADA 01/01/2027
 
+- [ ] https://www.clinicahispanans4.com/blog/acidez-reflujo-de-noche-dormir-pasadena  — post nuevo 2027-01-01 (blog semanal)
+- [ ] https://www.clinicahispanans4.com/en/blog/acidez-reflujo-de-noche-dormir-pasadena  — post nuevo 2027-01-01 (blog semanal)
 - [ ] https://www.clinicahispanans4.com/  — cambiada 2026-12-31
 - [ ] https://www.clinicahispanans4.com/en  — cambiada 2026-12-31
 - [ ] https://www.clinicahispanans4.com/en/services/suturas-heridas  — cambiada 2026-12-25 · rastreada 2026-09-20 · indexada · pedida 2026-11-30 · 8 impr.
@@ -23,8 +25,10 @@ Español antes que inglés y, a igualdad, más impresiones primero. Las indexada
 - [ ] https://www.clinicahispanans4.com/en/services/condiciones-cronicas  — cambiada 2026-12-25 · rastreada 2026-10-11 · indexada · pedida 2026-11-21 · 5 impr.
 - [ ] https://www.clinicahispanans4.com/en/services/enfermedades-transmision-sexual  — cambiada 2026-12-25 · rastreada 2026-07-10 · rastreada sin indexar · pedida 2026-12-23 · 3 impr.
 - [ ] https://www.clinicahispanans4.com/en/services/extraccion-implantes  — cambiada 2026-12-25 · rastreada 2026-10-05 · rastreada sin indexar · pedida 2026-12-12 · 3 impr.
-- [ ] https://www.clinicahispanans4.com/en/services/drenaje-abscesos  — cambiada 2026-12-25 · rastreada 2026-07-08 · rastreada sin indexar · pedida 2026-12-23 · 2 impr.
-- [ ] https://www.clinicahispanans4.com/en/services/examen-fisico-escolar  — cambiada 2026-12-25 · rastreada 2026-07-10 · rastreada sin indexar · pedida 2026-12-23 · 2 impr.
+## Tanda 118 — cambios del 2027-01-01 (devueltas de la tanda enviada el 01/01 para dejar sitio al post nuevo)
+
+- [ ] https://www.clinicahispanans4.com/en/services/drenaje-abscesos  — cambiada 2027-01-01
+- [ ] https://www.clinicahispanans4.com/en/services/examen-fisico-escolar  — cambiada 2027-01-01
 
 ## Tanda 115
 
