@@ -13,10 +13,10 @@ Español antes que inglés y, a igualdad, más impresiones primero. Las indexada
 20 no indexadas pedidas hace menos de 14 días quedan fuera hasta que se cumpla el plazo (la primera vuelve el 2027-01-08).
 <!-- /tandas:auto -->
 
-## Tanda 118 — cambios del 2027-01-01 (devueltas de la tanda enviada el 01/01 para dejar sitio al post nuevo)  📨 ENVIADA 02/01/2027
+## Tanda 118 — cambios del 2027-01-01 (devueltas de la tanda enviada el 01/01 para dejar sitio al post nuevo)  📨 ENVIADA 02/01/2027  ✅ PEDIDA 02/01/2027
 
-- [ ] https://www.clinicahispanans4.com/en/services/drenaje-abscesos  — cambiada 2027-01-01
-- [ ] https://www.clinicahispanans4.com/en/services/examen-fisico-escolar  — cambiada 2027-01-01
+- [x] https://www.clinicahispanans4.com/en/services/drenaje-abscesos  — cambiada 2027-01-01
+- [x] https://www.clinicahispanans4.com/en/services/examen-fisico-escolar  — cambiada 2027-01-01
 
 ## Tanda 119
 
